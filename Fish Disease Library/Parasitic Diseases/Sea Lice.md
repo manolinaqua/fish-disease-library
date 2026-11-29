@@ -1,13 +1,25 @@
 ---
 title: Sea Lice
-description: Discover comprehensive insights on sea lice, parasitic copepods affecting farmed and wild salmon. Learn about their impact on fish health, symptoms, causes, and effective treatment and prevention strategies to combat sea lice infestations in aquaculture.
+type: disease
+aliases:
+  - Sea Lice Infestation
+  - Salmon Lice
+  - Lakselus
+pathogen: Lepeophtheirus salmonis
+category: Parasitic
+description: Discover comprehensive insights on sea lice, parasitic copepods affecting farmed and wild salmon. Learn about their impact on fish health, clinical signs, causes, and effective treatment and prevention strategies to combat sea lice infestations in aquaculture.
 tags:
   - SeaLice
-  - parasite
-  - parasiticdisease
+  - LepeophtheirusSalmonis
+  - CaligusElongatus
+  - CaligusRogercresseyi
+  - ParasiticDiseases
+  - Parasite
   - Salmonids
   - Salmon
   - AtlanticSalmon
+  - PinkSalmon
+  - ChumSalmon
   - Trout
   - RainbowTrout
   - SalmonLice
@@ -75,8 +87,8 @@ For more information on managing fish diseases and enhancing fish health, subscr
 ##### Other Parasitic Diseases
 [[Amoebic Gill Disease (AGD)]]
 [[Caligidosis (Caligus rogercresseyi)]]
-[[Paranucleosporosis]]
-[[Parvicapsulosis]]
+[[Paranucleospora theridion]]
+[[Parvicapsulosis (Parvicapsula pseudobranchicola)]]
 [[Proliferative Gill Disease]]
 
 **Citations:**
@@ -100,3 +112,4 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [9] https://chonos.ifop.cl/wiki/glosario/caligus-rogercresseyi/
 - - - 
 
+[14] Salmon Business. (2024, April 9). *How does Norway's traffic light system for salmon farming work?* https://www.salmonbusiness.com/how-does-norways-traffic-light-system-for-salmon-farming-work/
