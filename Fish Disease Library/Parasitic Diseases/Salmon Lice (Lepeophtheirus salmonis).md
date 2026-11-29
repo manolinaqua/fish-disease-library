@@ -16,9 +16,7 @@ tags:
 ## Overview
 
 ### What are Salmon Lice?
-Sea lice are parasitic copepods—small crustaceans that infest marine farmed and wild fish [15](https://www.vetinst.no/en/diseases/salmon-lice). In northern waters, infestations in aquaculture primarily involve species from two distinct genera: _**Lepeophtheirus**_ and **_Caligus_** [16](https://www.sciencedirect.com/science/article/abs/pii/S0044848619331680). The dominant and most economically damaging parasite affecting salmonids in the Northern Hemisphere is the **salmon louse (_Lepeophtheirus salmonis_)** [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html)[2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388)[15](https://www.vetinst.no/en/diseases/salmon-lice). Another common species, **_Caligus elongatus_**, often occurs alongside _L. salmonis_. It is smaller and less host-specific than the salmon louse and has been recorded on more than 80 other fish species, including Atlantic cod [17](https://snl.no/lakselus). 
-Sea lice attach to the skin, fins, and gills of fish, feeding on their mucus, skin, and blood, leading to lesions, stress, disrupt salt balance and secondary infections [4](https://thefishsite.com/disease-guide/sea-lice). In addition to Atlantic salmon, sea lice infestations can affect other wild salmonids, including, sea trout (_Salmo trutta_), and sea-run Arctic char (_Salvelinus alpinus_), during their marine phase, and Pacific salmon species like pink salmon (_Oncorhynchus gorbuscha_) and chum salmon (_Oncorhynchus keta_) [2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388)[15](https://www.vetinst.no/en/diseases/salmon-lice). Due to the massive expansion of open-cage farming, elevated parasite loads create significant environmental pressure on wild salmonid stocks [15](https://www.vetinst.no/en/diseases/salmon-lice). To manage these risks, major salmon-producing countries, like Norway and Scotland, require sea lice monitoring and apply regulatory thresholds for control measures [15](https://www.vetinst.no/en/diseases/salmon-lice).
-
+Salmon lice (_Lepeophtheirus salmonis_) are natural ectoparasitic copepods belonging to the family Caligidae that infest marine wild and farmed salmonid fish across the Northern Hemisphere, causing significant health issues and economic losses in the aquaculture industry [2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388) [15](https://www.vetinst.no/en/diseases/salmon-lice). Salmon lice attach to the skin, fins, and gills of fish, feeding on their mucus, skin, and blood, leading to lesions, stress, and secondary infections [4](https://thefishsite.com/disease-guide/sea-lice). 
 ## Clinical Signs of Salmon Lice Infestation
 
 ### Common Signs
@@ -48,11 +46,11 @@ The clinical progression of salmon lice infestation correlates directly with par
 
 **Etiology**
 
-- **Causative Agents:** *Lepeophtheirus salmonis* and *Caligus elongatus* [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html)[2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388).
+- **Causative Agents:** *Lepeophtheirus salmonis* [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html)[2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388).
 
 - **Transmission Methods:**
     - **Direct Contact:** Spread between infested and healthy fish through close proximity.
-    - **Waterborne:** Larval stages of sea lice can disperse through water currents, spreading infestations across farms and to wild populations [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html)[2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388).
+    - **Waterborne:** Larval stages of salmon lice can disperse through water currents, spreading infestations across farms and to wild populations [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html)[2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388).
 
 
 **Risk Factors**
