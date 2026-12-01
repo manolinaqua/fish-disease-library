@@ -10,7 +10,7 @@ aliases:
   - PRV-3
 pathogen: Orthoreovirus piscis
 category: Viral
-description: Piscine orthoreovirus (PRV) is a salmonid virus with three genotypes that cause different diseases in different hosts, including HSMI in Atlantic salmon, jaundice syndrome in Chinook salmon and EIBS in coho salmon. Learn its genotypes, host range, transmission and global distribution.
+description: Piscine orthoreovirus (PRV) is a salmonid virus with three genotypes that cause different diseases in different hosts, including HSMI in Atlantic salmon, jaundice syndrome in Chinook and coho salmon and EIBS in coho salmon. Learn its genotypes, host range, transmission and global distribution.
 tags:
   - PiscineOrthoreovirus
   - HeartAndSkeletalMuscleInflammation
@@ -38,7 +38,7 @@ tags:
 ### What is Piscine orthoreovirus?
 Piscine orthoreovirus (PRV) is a non-enveloped, double-stranded RNA virus of salmonid fish. Its official species name is *Orthoreovirus piscis*, in the genus *Orthoreovirus*, family *Spinareoviridae*.[2](https://doi.org/10.3390/v17101372) PRV was first identified in 2010 in farmed Atlantic salmon (*Salmo salar*) in Norway with heart and skeletal muscle inflammation (HSMI), a disease that had been reported in Norwegian farms since 1999.[1](https://doi.org/10.1371/journal.pone.0011487)[2](https://doi.org/10.3390/v17101372) A challenge trial with purified virus later confirmed PRV as the cause of HSMI.[3](https://doi.org/10.1371/journal.pone.0183781)
 
-PRV does not cause a single disease. Its three genotypes cause different, separately named diseases depending on the genotype and the host species: HSMI in Atlantic salmon, jaundice syndrome in Chinook salmon, erythrocytic inclusion body syndrome (EIBS) in coho salmon and an HSMI-like disease in rainbow trout. Infection without disease is also common, so detecting PRV by PCR does not by itself mean that fish are sick.[2](https://doi.org/10.3390/v17101372)[4](https://doi.org/10.3390/pathogens9100823)
+PRV does not cause a single disease. Its three genotypes cause different, separately named diseases depending on the genotype and the host species: HSMI in Atlantic salmon, jaundice syndrome in Chinook salmon and in coho salmon in Chile, erythrocytic inclusion body syndrome (EIBS) in coho salmon and an HSMI-like disease in rainbow trout. Infection without disease is also common, so detecting PRV by PCR does not by itself mean that fish are sick.[2](https://doi.org/10.3390/v17101372)[4](https://doi.org/10.3390/pathogens9100823)
 
 The virus replicates mainly in red blood cells, which in fish keep their nucleus, and it has also been found in heart and skeletal muscle cells, liver cells and intestinal cells. PRV cannot yet be grown efficiently in cell culture, which has held back vaccine development, and no commercial vaccine is available.[2](https://doi.org/10.3390/v17101372)
 
@@ -86,6 +86,8 @@ PRV-1 is endemic in wild and farmed salmonids of the Northeast Pacific (Alaska, 
 ### Chile
 - Chile reported the first HSMI lesions with PRV in farmed Atlantic salmon outside Europe, and the first HSMI-like lesions with PRV in farmed coho salmon.[16](https://doi.org/10.1186/s12985-016-0554-y)
 - PRV from Chilean Atlantic salmon belonged to sub-genotype Ib (PRV-1), while PRV from coho salmon was more diverse and included both PRV-1 and the genotype later named PRV-3.[16](https://doi.org/10.1186/s12985-016-0554-y)[12](https://doi.org/10.1186/s12985-019-1148-2)
+- **Jaundice syndrome in coho salmon:** A jaundice syndrome (*síndrome ictérico*) has affected coho salmon farmed at sea in southern Chile since 1997.[18](https://doi.org/10.1186/s13567-024-01435-2) In 2006 it was reproduced in coho salmon with filtered tissue from diseased fish and described as an infectious haemolytic anaemia, probably viral, although no agent was identified.[17](https://doi.org/10.1111/j.1365-2761.2006.00766.x) A 2025 field study linked PRV-1b and PRV-3a to the same disease in Chilean coho salmon, with heart lesions, haemolytic anaemia and jaundice, and named it orthoreoviral cardiomyopathy and haemolytic jaundice (OCHJ). Because anaemia and jaundice can have other causes, it is not yet confirmed that the syndrome first described in 1997 and the current PRV-associated disease are the same.[18](https://doi.org/10.1186/s13567-024-01435-2)
+- **Official data (2025):** In coho salmon farmed at sea, infectious causes accounted for 8.9% of primary mortality. Within those, the two main causes were those classified as HSMI (36.5%) and jaundice syndrome (33.8%). PRV was the pathogen detected most often in passive surveillance, in both freshwater (36.9% of detections) and seawater farms (36.5%).[19](https://www.sernapesca.cl/app/uploads/2026/03/Informe-Situacion-Sanitaria-Salmonicultura-Ano-2025.pdf)
 
 ### Japan
 - PRV-2 has only been reported in Japan, where it is the probable cause of EIBS in farmed coho salmon.[9](https://doi.org/10.1371/journal.pone.0165424)[15](https://doi.org/10.3390/pathogens10010041)
@@ -94,30 +96,49 @@ PRV-1 is endemic in wild and farmed salmonids of the Northeast Pacific (Alaska, 
 - **Denmark:** PRV-3 was first detected in 2017 in farmed rainbow trout with severe disease. A 2017 to 2019 survey found the virus on 38 of 53 farms (71.7%), and archived samples showed it has been present since at least 1995. Disease outbreaks were only seen in recirculating aquaculture systems (RAS), and the virus was not detected in the wild Atlantic salmon and brown trout screened.[4](https://doi.org/10.3390/pathogens9100823)
 - **Rest of Europe:** PRV-3 has been associated with disease outbreaks in Germany and Scotland and with a similar outbreak in brown trout in France, and has been detected in brown trout without disease in Italy and the Czech Republic.[4](https://doi.org/10.3390/pathogens9100823)
 
+## Diseases Caused
+
+Each of these diseases has its own clinical signs, diagnosis and control, which belong in that disease's chapter. So far only HSMI has a chapter in this library.
+
+| Disease | Genotype | Main host | Reported in | Main signs and lesions |
+|---|---|---|---|---|
+| [[Heart and Muscle Inflammation (HSMI)]] | PRV-1 | Atlantic salmon | Norway, Scotland, Chile and Canada[6](https://doi.org/10.1139/facets-2018-0008) | Lethargy, loss of appetite, abnormal swimming and anaemia; inflammation of the heart (epicarditis, myocarditis) and of red skeletal muscle. Morbidity can reach 100%, with mortality generally 0 to 20%.[2](https://doi.org/10.3390/v17101372) |
+| Jaundice syndrome | PRV-1 | Chinook salmon | Canada (British Columbia) | Yellow discolouration of the abdomen and under the eye, preceded by anaemia; degenerative and necrotic lesions in the kidney and liver.[6](https://doi.org/10.1139/facets-2018-0008) |
+| Erythrocytic inclusion body syndrome (EIBS) | PRV-2 | Coho salmon | Japan | Inclusion bodies in red blood cells, severe anaemia, pale gills and heart, yellowish liver.[2](https://doi.org/10.3390/v17101372)[9](https://doi.org/10.1371/journal.pone.0165424) |
+| HSMI-like disease | PRV-3 | Rainbow trout | Norway, Denmark and other European countries | Anaemia, jaundice and pale gills; inflammation of the heart (epicarditis, endocarditis, myocarditis).[2](https://doi.org/10.3390/v17101372)[4](https://doi.org/10.3390/pathogens9100823)[10](https://doi.org/10.1371/journal.pone.0131638) |
+| HSMI-like disease and jaundice syndrome (OCHJ) | PRV-1 and PRV-3 | Coho salmon | Chile | Haemolytic anaemia and jaundice; inflammation of the spongy layer of the heart, mild red muscle inflammation and severe liver necrosis.[16](https://doi.org/10.1186/s12985-016-0554-y)[18](https://doi.org/10.1186/s13567-024-01435-2) |
+
 ## Research and References
 
 ### Latest Research Findings
 
-Recent studies on PRV in salmonids have focused on various aspects of the disease, including its prevention, control, and economic impact. Here are some notable recent research findings:
+1. **"PRV-1 virulence in Atlantic salmon is affected by host genotype"**  
+    Authors: Polinski, M., Gross, L., Groman, D., Alarcón, M., Braceland, M., Booman, M., Ditlecadet, D., May, S., Gagné, N., & Garver, K.  
+    Reference: Polinski, M., Gross, L., Groman, D., Alarcón, M., Braceland, M., Booman, M., Ditlecadet, D., May, S., Gagné, N., & Garver, K. (2025). PRV-1 virulence in Atlantic salmon is affected by host genotype. *Viruses*, *17*(2), 285. https://doi.org/10.3390/v17020285  
+    Key findings: Three PRV-1 isolates (PRV-1a from the eastern Pacific and western Atlantic, PRV-1b from Norway) were tested in three Atlantic salmon stocks. Heart inflammation depended on the salmon stock as well as the isolate, so the presence of PRV-1a or PRV-1b alone does not reliably predict HSMI.  
+    [Link to study](https://doi.org/10.3390/v17020285)
 
-1. **"Consequences of Piscine orthoreovirus genotype 1 (PRV-1) infections in Chinook salmon, coho salmon and rainbow trout"**  
+2. **"Piscine orthoreovirus (PRV)-3, but not PRV-2, cross-protects against PRV-1 and heart and skeletal muscle inflammation in Atlantic salmon"**  
+    Authors: Malik, M. S., Teige, L. H., Braaen, S., Olsen, A. B., Nordberg, M., Amundsen, M. M., Dhamotharan, K., Svenning, S., Edholm, E. S., Takano, T., Jørgensen, J. B., Wessel, Ø., Rimstad, E., & Dahle, M. K.  
+    Reference: Malik, M. S., Teige, L. H., Braaen, S., Olsen, A. B., Nordberg, M., Amundsen, M. M., Dhamotharan, K., Svenning, S., Edholm, E. S., Takano, T., Jørgensen, J. B., Wessel, Ø., Rimstad, E., & Dahle, M. K. (2021). Piscine orthoreovirus (PRV)-3, but not PRV-2, cross-protects against PRV-1 and heart and skeletal muscle inflammation in Atlantic salmon. *Vaccines*, *9*(3), 230. https://doi.org/10.3390/vaccines9030230  
+    Key findings: A prior PRV-3 infection completely blocked later PRV-1 infection and HSMI in Atlantic salmon, while PRV-2 gave only partial protection. Infection with a replicating PRV genotype that does not cause disease in salmon could be a future way to protect against HSMI.  
+    [Link to study](https://doi.org/10.3390/vaccines9030230)
+
+3. **"Consequences of Piscine orthoreovirus genotype 1 (PRV-1) infections in Chinook salmon (*Oncorhynchus tshawytscha*), coho salmon (*O. kisutch*) and rainbow trout (*O. mykiss*)"**  
     Authors: Purcell, M. K., Powers, R. L., Taksdal, T., McKenney, D., Conway, C. M., Elliott, D. G., Polinski, M., Garver, K., & Winton, J.  
-    Reference: Purcell, M. K., et al. (2020). Journal of Fish Diseases, 43(7), 719–728. https://doi.org/10.1111/jfd.13182  
-    [Link to study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7384080/)[3](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7384080/)
+    Reference: Purcell, M. K., Powers, R. L., Taksdal, T., McKenney, D., Conway, C. M., Elliott, D. G., Polinski, M., Garver, K., & Winton, J. (2020). Consequences of *Piscine orthoreovirus* genotype 1 (PRV-1) infections in Chinook salmon (*Oncorhynchus tshawytscha*), coho salmon (*O. kisutch*) and rainbow trout (*O. mykiss*). *Journal of Fish Diseases*, *43*(7), 719–728. https://doi.org/10.1111/jfd.13182  
+    Key findings: PRV-1 from Atlantic salmon replicated in all three Pacific species after injection, but mortality was negligible, no anaemia was seen and no heart lesions were consistent with HSMI.  
+    [Link to study](https://doi.org/10.1111/jfd.13182)
 
-    PRV-1 replicated in all three Pacific salmonid species tested but caused no notable disease or HSMI-consistent lesions, suggesting the Pacific strain poses lower disease risk than virulent Norwegian strains.
-2. **"High-load reovirus infections do not imply physiological impairment in salmon"**  
+4. **"High-load reovirus infections do not imply physiological impairment in salmon"**  
     Authors: Zhang, Y., Polinski, M. P., Morrison, P. R., Brauner, C. J., Farrell, A. P., & Garver, K. A.  
-    Reference: Zhang, Y., et al. (2019). Frontiers in Physiology, 10, 114. https://doi.org/10.3389/fphys.2019.00114  
-    [Link to study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6425399/)[6](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6425399/)
-
-    Atlantic salmon with extremely high PRV viral loads showed no sustained impairment in respiratory capacity, indicating viral detection alone does not imply disease.
-
-These studies represent advancements in understanding the prevention, control, and economic impact of PRV in various regions, particularly in Norway and other countries with significant salmon farming industries.
+    Reference: Zhang, Y., Polinski, M. P., Morrison, P. R., Brauner, C. J., Farrell, A. P., & Garver, K. A. (2019). High-load reovirus infections do not imply physiological impairment in salmon. *Frontiers in Physiology*, *10*, 114. https://doi.org/10.3389/fphys.2019.00114  
+    Key findings: Atlantic salmon infected with a low-virulence PRV strain from Pacific Canada had severe viraemia but no change in the oxygen-carrying capacity of their red blood cells or in their respiratory performance. A high viral load is not always a reliable predictor of disease.  
+    [Link to study](https://doi.org/10.3389/fphys.2019.00114)
 
 ## Conclusion
 
-Piscine Reovirus (PRV) remains a significant challenge for aquaculture, necessitating diligent management and preventive measures. By implementing robust biosecurity protocols, investing in ongoing research, and fostering industry-wide cooperation, fish health managers and veterinarians can mitigate the impact of PRV and ensure the sustainability of aquaculture operations. This comprehensive guide aims to provide the necessary information and resources to effectively manage PRV and support the health and welfare of farmed fish.
+Piscine orthoreovirus is common in farmed and wild salmonids in most salmon-farming regions, but infection does not always mean disease. Which disease develops, if any, depends on the PRV genotype and the host species.[2](https://doi.org/10.3390/v17101372)[4](https://doi.org/10.3390/pathogens9100823) There is no commercial vaccine, and control relies on biosecurity and farm management.[2](https://doi.org/10.3390/v17101372) Because the virus has moved between countries with egg shipments, the health status of eggs and broodstock matters for keeping new strains out.[12](https://doi.org/10.1186/s12985-019-1148-2) For the clinical side of each disease, see [[Heart and Muscle Inflammation (HSMI)]] and the Diseases Caused table above.
 
 ### Call to Action
 
@@ -170,18 +191,8 @@ For more information on managing fish diseases and enhancing fish health, subscr
 
 [16] Godoy, M. G., Kibenge, M. J. T., Wang, Y., Suarez, R., Leiva, C., Vallejos, F., & Kibenge, F. S. B. (2016). First description of clinical presentation of piscine orthoreovirus (PRV) infections in salmonid aquaculture in Chile and identification of a second genotype (Genotype II) of PRV. *Virology Journal*, *13*, 98. https://doi.org/10.1186/s12985-016-0554-y
 
-<!-- TEMPORARY (#126): legacy references still cited by Latest Research until step 6 rebuilds it.
-[1] https://www.adfg.alaska.gov/static/species/disease/pdfs/fishdiseases/piscine_orthoreovirus.pdf
+[17] Smith, P. A., Larenas, J., Contreras, J., Cassigoli, J., Venegas, C., Rojas, M. E., Guajardo, A., Pérez, S., & Díaz, S. (2006). Infectious haemolytic anaemia causes jaundice outbreaks in seawater-cultured coho salmon, *Oncorhynchus kisutch* (Walbaum), in Chile. *Journal of Fish Diseases*, *29*(12), 709–715. https://doi.org/10.1111/j.1365-2761.2006.00766.x
 
-[2] https://www.dfo-mpo.gc.ca/science/aah-saa/species-especes/aq-health-sante/prv-rp-eng.html
+[18] Rozas-Serri, M., Ildefonso, R., Peña, A., Jaramillo, V., Correa, R., Barrientos, S., Muñoz, A., Maldonado, L., & Peñaloza, E. (2025). PRV-1b and PRV-3a infection is associated with the same clinical disease in coho salmon (*Oncorhynchus kisutch*) farmed in Chile: Unraveling the pathogenesis of the orthoreoviral cardiomyopathy and hemolytic jaundice (OCHJ). *Veterinary Research*, *56*, 17. https://doi.org/10.1186/s13567-024-01435-2
 
-[3] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7384080/
-
-[4] https://www.dnr.wa.gov/sites/default/files/publications/PRV%20whitepaper%20revised%20Sept%202017.pdf
-
-[5] https://virologyj.biomedcentral.com/articles/10.1186/s12985-019-1148-2
-
-[6] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6425399/
-
-[7] https://www.nature.com/articles/s41598-019-40025-7
--->
+[19] Servicio Nacional de Pesca y Acuicultura. (2026). *Informe situación sanitaria salmonicultura año 2025*. SERNAPESCA. https://www.sernapesca.cl/app/uploads/2026/03/Informe-Situacion-Sanitaria-Salmonicultura-Ano-2025.pdf
