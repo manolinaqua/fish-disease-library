@@ -125,6 +125,10 @@ Today, SRS is responsible for over $700 million USD in annual losses in Chile [4
 
 **Differential Diagnosis**
 
+- **[[Francisellosis (Francisella noatunensis)|Francisellosis]]:** The genus *Francisella* is closely related to *P. salmonis*, both morphologically and in how it causes disease, and *P. salmonis* infections can present in a similar way to francisellosis, a systemic, chronic, granulomatous disease with white nodules in the spleen, kidney and liver [32](https://doi.org/10.1186/1297-9716-42-47).
+
+- **[[Infectious Salmon Anemia (ISA)|Infectious salmon anaemia (ISA)]]:** The two diseases can occur in the same fish. The first Chilean ISA outbreak (2007) occurred in Atlantic salmon recovering from piscirickettsiosis, and the authors could not rule out that SRS contributed to the pathology observed. High mortalities from amoebic gill disease and flexibacteriosis at nearby sites added to the diagnostic confusion [33](https://doi.org/10.1186/1746-6148-4-28).
+
 - **Chilean Case Definition of Tenacibaculosis (Sernapesca Resolution Ex. DN 1606/2021):** In Chile, the official definition of tenacibaculosis requires the *Tenacibaculum* species to be identified by PCR, together with external signs (fin erosion, oral/rostral lesions with yellow pigmentation, gill ulcers with yellowish colouration), **and explicitly excludes cases showing evident lesions of Piscirickettsiosis or Renibacteriosis**. This keeps SRS and tenacibaculosis cases apart in official mortality classification [22](https://www.sernapesca.cl/noticias/sernapesca-actualiza-definicion-de-enfermedad-tenacibaculosis/).
 
 - **Differentiating Clinical Signs:**
@@ -367,3 +371,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 
 
 [31] Moldal, T., Wiik-Nielsen, J., Oliveira, V. H. S., Svendsen, J. C., & Sommerset, I. (2025). *Norwegian fish health report 2024* (Report series No. 1b/2025). Norwegian Veterinary Institute. https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2025/norwegian-fish-health-report-2024
+
+[32] Colquhoun, D. J., & Duodu, S. (2011). *Francisella* infections in farmed and wild aquatic organisms. *Veterinary Research*, *42*(1), 47. https://doi.org/10.1186/1297-9716-42-47
+
+[33] Godoy, M. G., Aedo, A., Kibenge, M. J. T., Groman, D. B., Yason, C. V., Grothusen, H., Lisperguer, A., Calbucura, M., Avendaño, F., Imilán, M., Jarpa, M., & Kibenge, F. S. B. (2008). First detection, isolation and molecular characterization of infectious salmon anaemia virus associated with clinical disease in farmed Atlantic salmon (*Salmo salar*) in Chile. *BMC Veterinary Research*, *4*(1), 28. https://doi.org/10.1186/1746-6148-4-28
