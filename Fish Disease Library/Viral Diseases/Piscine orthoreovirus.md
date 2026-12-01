@@ -44,7 +44,7 @@ The virus replicates mainly in red blood cells, which in fish keep their nucleus
 
 ## Taxonomy and Genotypes
 
-The PRV genome has 10 segments of double-stranded RNA: three large (L1 to L3), three medium (M1 to M3) and four small (S1 to S4).[2](https://doi.org/10.3390/v17101372) Early whole-genome work placed PRV in a new genus within the family then called *Reoviridae*;[5](https://doi.org/10.1186/1743-422x-10-230) it is now classified in the genus *Orthoreovirus*.[2](https://doi.org/10.3390/v17101372)
+The PRV genome has 10 segments of double-stranded RNA: three large (L1 to L3), three medium (M1 to M3) and four small (S1 to S4).[2](https://doi.org/10.3390/v17101372) Early whole-genome work placed PRV in a new genus within the family then called *Reoviridae*;[5](https://doi.org/10.1186/1743-422X-10-230) it is now classified in the genus *Orthoreovirus*.[2](https://doi.org/10.3390/v17101372)
 
 Full-genome sequencing separates PRV into three genotypes. PRV-1 shares about 90% amino acid identity with PRV-3 but only about 80% with PRV-2. Older studies that classified PRV by segment S1 alone used a different naming system, in which sub-genotypes Ia and Ib correspond to PRV-1, IIa to PRV-3 and IIb to PRV-2.[2](https://doi.org/10.3390/v17101372) PRV-3 has also been called PRV-Om and PRV-II in earlier papers.[6](https://doi.org/10.1139/facets-2018-0008)
 
@@ -146,11 +146,11 @@ For more information on managing fish diseases and enhancing fish health, subscr
 
 ---
 
-**Last Modified:** 2024-07-26
+**Last Modified:** 2026-12-01
 
-**Tags:** #PiscineReovirus, #PRV, #HSMI, #Salmonids, #Salmon, #AtlanticSalmon, #Trout, #RainbowTrout, #Norway, #Chile, #Canada, #Scotland, #FaroeIslands, #ViralDisease, #Virus 
+**Tags:** #PiscineOrthoreovirus, #HeartAndSkeletalMuscleInflammation, #JaundiceSyndrome, #ErythrocyticInclusionBodySyndrome, #Virus, #Salmonids, #Salmon, #AtlanticSalmon, #ChinookSalmon, #CohoSalmon, #Trout, #RainbowTrout, #BrownTrout, #Norway, #Canada, #UnitedStates, #Chile, #Japan, #Denmark, #ViralDiseases
 
-##### Viral Diseases
+##### Other Viral Diseases
 [[Cardiomyopathy Syndrome (CMS)]]
 [[Heart and Muscle Inflammation (HSMI)]]
 [[Infectious Pancreatic Necrosis (IPN)]]
