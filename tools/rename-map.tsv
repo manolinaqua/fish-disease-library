@@ -10,7 +10,7 @@ Fish Disease Library/Viral Diseases/Heart and Muscle Inflammation (HSMI).md	Fish
 Fish Disease Library/Viral Diseases/Infectious Pancreatic Necrosis (IPN).md	(unchanged)	exception 2 in CONVENTIONS.md
 Fish Disease Library/Viral Diseases/Infectious Salmon Anemia (ISA).md	(unchanged, pending locale decision)	exception 2 in CONVENTIONS.md
 Fish Disease Library/Viral Diseases/Pancreas Disease (PD).md	Fish Disease Library/Viral Diseases/Pancreas Disease (Salmonid alphavirus).md	add alias PD
-Fish Disease Library/Viral Diseases/Piscine Reovirus (PRV).md	(split, do not rename directly)	SPLIT: becomes a type:pathogen "Piscine orthoreovirus" page plus rescued Jaundice Syndrome and EIBS chapters; fix sea-lice-treatment error and off-topic research section during the split, not after
+Fish Disease Library/Viral Diseases/Piscine orthoreovirus.md	(done)	renamed 2026-12-01 from Piscine Reovirus (PRV).md as type:pathogen page (#126); Jaundice Syndrome and EIBS chapters still to be created
 Fish Disease Library/Parasitic Diseases/Amoebic Gill Disease (AGD).md	Fish Disease Library/Parasitic Diseases/Amoebic Gill Disease (Neoparamoeba perurans).md	VERIFY current genus (Neoparamoeba vs Paramoeba) before renaming
 Fish Disease Library/Parasitic Diseases/Gyrodactylus salaris.md	Fish Disease Library/Parasitic Diseases/Gyrodactylosis (Gyrodactylus salaris).md	also fix 2 broken wikilinks in this file (Salmon Lice -> Sea Lice, remove/replace Proliferative Kidney Disease (PKD))
 Fish Disease Library/Parasitic Diseases/Paranucleosporosis.md	Fish Disease Library/Parasitic Diseases/Paranucleospora theridion.md	done in PR #120; titled after the agent because "Paranucleosporosis" is not a term in use; Paranucleosporosis kept as alias

@@ -196,7 +196,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [[Infectious Pancreatic Necrosis (IPN)]]
 [[Infectious Salmon Anemia (ISA)]]
 [[Pancreas Disease (PD)]]
-[[Piscine Reovirus (PRV)]]
+[[Piscine orthoreovirus]]
 
 **Citations:**
 
