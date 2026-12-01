@@ -367,7 +367,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [[Furunculosis (Aeromonas salmonicida)]]
 [[Moritella Viscosa]]
 [[Pasteurellosis]]
-[[Salmonid Rickettsial Septicaemia (SRS)]]
+[[Salmonid Rickettsial Septicaemia (Piscirickettsia salmonis)]]
 [[Tenacibaculosis (Tenacibaculum spp.)]]
 [[Winter Wounds]]
 [[Yersiniosis (enteric redmouth disease)]]

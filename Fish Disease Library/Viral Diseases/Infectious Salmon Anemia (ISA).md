@@ -99,7 +99,7 @@ Clinical disease is essentially limited to Atlantic salmon. Other salmonids can 
 
 **Differential Diagnosis**
 
-- **Concurrent diseases:** In the first Chilean outbreak, the affected fish were recovering from [[Salmonid Rickettsial Septicaemia (SRS)]], and high mortalities from [[Amoebic Gill Disease (AGD)]] and flexibacteriosis ([[Tenacibaculosis (Tenacibaculum spp.)]]) at nearby sites added to the diagnostic confusion. Infectious haematopoietic necrosis and viral haemorrhagic septicaemia were ruled out by ELISA [6](https://doi.org/10.1186/1746-6148-4-28).
+- **Concurrent diseases:** In the first Chilean outbreak, the affected fish were recovering from [[Salmonid Rickettsial Septicaemia (Piscirickettsia salmonis)]], and high mortalities from [[Amoebic Gill Disease (AGD)]] and flexibacteriosis ([[Tenacibaculosis (Tenacibaculum spp.)]]) at nearby sites added to the diagnostic confusion. Infectious haematopoietic necrosis and viral haemorrhagic septicaemia were ruled out by ELISA [6](https://doi.org/10.1186/1746-6148-4-28).
 
 ### Treatment and Prevention
 
