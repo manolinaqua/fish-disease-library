@@ -24,11 +24,13 @@ tags:
   - CohoSalmon
   - Trout
   - RainbowTrout
+  - BrownTrout
   - Norway
   - Canada
   - UnitedStates
   - Chile
   - Japan
+  - Denmark
   - ViralDiseases
 ---
 ## Overview
@@ -65,40 +67,32 @@ PRV mainly infects salmonids, and each genotype has its own main host:[2](https:
 - **Eggs and vertical transmission:** PRV RNA has been detected in eggs from infected broodfish. PRV in Atlantic salmon that escaped from a farm in Washington State matched strains from Iceland, where the farm's eggs came from, which is direct evidence that PRV can move between countries with egg shipments. Whether the virus is transmitted vertically to the offspring is still unclear.[12](https://doi.org/10.1186/s12985-019-1148-2)
 - **Between farmed and wild fish:** Identical PRV-1 variants occur in farmed and wild salmon in the Northeast Pacific, which is evidence that the virus moves between the two groups.[7](https://doi.org/10.1093/ve/veaf033)
 
-## Data Insights
-### Disease Impact by Country
-#### Canada
+## Geographic Distribution
 
-- **PRV Incidence in Canada:**
-    - PRV has been detected in both farmed and wild salmon populations in Canada, particularly in British Columbia [4](https://www.dnr.wa.gov/sites/default/files/publications/PRV%20whitepaper%20revised%20Sept%202017.pdf)[2](https://www.dfo-mpo.gc.ca/science/aah-saa/species-especes/aq-health-sante/prv-rp-eng.html)[6](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6425399/).
+PRV-1 is endemic in wild and farmed salmonids of the Northeast Pacific (Alaska, British Columbia and Washington State), the North Atlantic (eastern Canada, Iceland, the Faroe Islands and the North Sea countries) and Chile.[7](https://doi.org/10.1093/ve/veaf033) PRV-2 has only been reported in Japan, and PRV-3 mainly in Europe, with additional findings in Chile.[2](https://doi.org/10.3390/v17101372)[15](https://doi.org/10.3390/pathogens10010041)[16](https://doi.org/10.1186/s12985-016-0554-y)
 
-- **Geographical Spread:**
-    - The virus is prevalent along the Pacific coast, with widespread distribution in various salmon species [2](https://www.dfo-mpo.gc.ca/science/aah-saa/species-especes/aq-health-sante/prv-rp-eng.html)[6](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6425399/).
+### Norway
+- PRV was first identified in Norway, in farmed Atlantic salmon with HSMI.[1](https://doi.org/10.1371/journal.pone.0011487) PRV-1 is found in nearly every cohort of farmed Atlantic salmon studied in the sea phase,[4](https://doi.org/10.3390/pathogens9100823) and HSMI is one of the most prevalent viral diseases of farmed Atlantic salmon in Norway.[13](https://doi.org/10.1111/jfd.12785) Case numbers are in [[Heart and Muscle Inflammation (HSMI)]].
+- **Wild salmon:** Of 419 adult Atlantic salmon caught at sea on their return to rivers in northern Norway, 8% of wild fish carried PRV, compared with 86% of farm escapees.[13](https://doi.org/10.1111/jfd.12785)
+- **PRV-3:** First detected in 2013 in farmed rainbow trout with an HSMI-like disease.[10](https://doi.org/10.1371/journal.pone.0131638)
 
-- **Economic Impact:**
-    - PRV outbreaks have led to economic losses in the Canadian salmon farming industry, though the impact is considered lower compared to other regions due to the lower virulence of the virus in some cases [2](https://www.dfo-mpo.gc.ca/science/aah-saa/species-especes/aq-health-sante/prv-rp-eng.html)[6](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6425399/).
+### Canada and the United States
+- **Long-term presence:** PRV-1 has been in the Northeast Pacific for at least 47 years. Partial virus sequences were recovered from steelhead trout tissue collected in British Columbia in 1977.[7](https://doi.org/10.1093/ve/veaf033) Only the PRV-1a subtype occurs in the region; PRV-1b has not been found in Canada or the United States.[7](https://doi.org/10.1093/ve/veaf033)[15](https://doi.org/10.3390/pathogens10010041)
+- **Farmed and wild salmon in British Columbia:** PRV was detected in 95% of farmed Atlantic salmon tested, in 37 to 45% of wild Pacific salmon from areas highly exposed to salmon farms and in 5% of wild salmon from the areas furthest from farms.[14](https://doi.org/10.1371/journal.pone.0188793)
+- **Low virulence in Atlantic salmon:** Despite this high prevalence, PRV-1 from Pacific Canada showed high infectivity but low virulence in Atlantic salmon in challenge trials.[8](https://doi.org/10.1038/s41598-019-40025-7)
+- **Chinook salmon:** PRV-1 is associated with jaundice syndrome in farmed Chinook salmon in British Columbia.[6](https://doi.org/10.1139/facets-2018-0008)
+- **Washington State escape (2017):** About 253,000 farmed Atlantic salmon escaped from the Cypress Island facility in August 2017. PRV prevalence in the source farm was estimated at 95% or more, and the virus was a PRV-1 strain very similar to PRV from farmed salmon in Iceland, the origin of the farm's eggs.[12](https://doi.org/10.1186/s12985-019-1148-2)
 
-- **Treatment & Management:**
-    - Canadian salmon farms have adopted biosecurity measures and treatments to manage PRV, with ongoing research into vaccine development and other preventive strategies [2](https://www.dfo-mpo.gc.ca/science/aah-saa/species-especes/aq-health-sante/prv-rp-eng.html)[6](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6425399/).
+### Chile
+- Chile reported the first HSMI lesions with PRV in farmed Atlantic salmon outside Europe, and the first HSMI-like lesions with PRV in farmed coho salmon.[16](https://doi.org/10.1186/s12985-016-0554-y)
+- PRV from Chilean Atlantic salmon belonged to sub-genotype Ib (PRV-1), while PRV from coho salmon was more diverse and included both PRV-1 and the genotype later named PRV-3.[16](https://doi.org/10.1186/s12985-016-0554-y)[12](https://doi.org/10.1186/s12985-019-1148-2)
 
-#### Norway
+### Japan
+- PRV-2 has only been reported in Japan, where it is the probable cause of EIBS in farmed coho salmon.[9](https://doi.org/10.1371/journal.pone.0165424)[15](https://doi.org/10.3390/pathogens10010041)
 
-- **PRV Incidence in Norway:**
-    - PRV was first identified in Norway in the 1990s and has since been a significant concern in the aquaculture industry [4](https://www.dnr.wa.gov/sites/default/files/publications/PRV%20whitepaper%20revised%20Sept%202017.pdf)[1](https://www.adfg.alaska.gov/static/species/disease/pdfs/fishdiseases/piscine_orthoreovirus.pdf).
-    - Significant outbreaks of Heart and Skeletal Muscle Inflammation (HSMI) caused by PRV have been reported, impacting farmed Atlantic salmon [4](https://www.dnr.wa.gov/sites/default/files/publications/PRV%20whitepaper%20revised%20Sept%202017.pdf)[1](https://www.adfg.alaska.gov/static/species/disease/pdfs/fishdiseases/piscine_orthoreovirus.pdf).
-
-- **Geographical Spread:**
-    - PRV has been detected throughout Norway, affecting various regions where salmon farming is prevalent [1](https://www.adfg.alaska.gov/static/species/disease/pdfs/fishdiseases/piscine_orthoreovirus.pdf)[2](https://www.dfo-mpo.gc.ca/science/aah-saa/species-especes/aq-health-sante/prv-rp-eng.html).
-    - The virus has been found in both farmed and wild salmon populations, indicating widespread distribution [2](https://www.dfo-mpo.gc.ca/science/aah-saa/species-especes/aq-health-sante/prv-rp-eng.html).
-
-- **Economic Impact:**
-    - PRV-related diseases, particularly HSMI, have led to substantial economic losses in the Norwegian salmon farming industry due to increased mortality and reduced fish health [1](https://www.dnr.wa.gov/sites/default/files/publications/PRV%20whitepaper%20revised%20Sept%202017.pdf)[4](https://www.adfg.alaska.gov/static/species/disease/pdfs/fishdiseases/piscine_orthoreovirus.pdf).
-    - The costs associated with managing outbreaks and implementing biosecurity measures have also added to the economic burden [1](https://www.adfg.alaska.gov/static/species/disease/pdfs/fishdiseases/piscine_orthoreovirus.pdf).
-
-- **Treatment & Management:**
-    - There are no specific antiviral treatments for PRV; the Norwegian industry instead relies on early detection and biosecurity protocols to limit spread[1](https://www.adfg.alaska.gov/static/species/disease/pdfs/fishdiseases/piscine_orthoreovirus.pdf)[2](https://www.dfo-mpo.gc.ca/science/aah-saa/species-especes/aq-health-sante/prv-rp-eng.html).
-    - Research is ongoing to develop vaccines and other preventive strategies to mitigate the impact of PRV [4](https://www.dnr.wa.gov/sites/default/files/publications/PRV%20whitepaper%20revised%20Sept%202017.pdf)[1](https://www.adfg.alaska.gov/static/species/disease/pdfs/fishdiseases/piscine_orthoreovirus.pdf).
-
+### Denmark and Other European Countries
+- **Denmark:** PRV-3 was first detected in 2017 in farmed rainbow trout with severe disease. A 2017 to 2019 survey found the virus on 38 of 53 farms (71.7%), and archived samples showed it has been present since at least 1995. Disease outbreaks were only seen in recirculating aquaculture systems (RAS), and the virus was not detected in the wild Atlantic salmon and brown trout screened.[4](https://doi.org/10.3390/pathogens9100823)
+- **Rest of Europe:** PRV-3 has been associated with disease outbreaks in Germany and Scotland and with a similar outbreak in brown trout in France, and has been detected in brown trout without disease in Italy and the Czech Republic.[4](https://doi.org/10.3390/pathogens9100823)
 
 ## Research and References
 
@@ -168,7 +162,15 @@ For more information on managing fish diseases and enhancing fish health, subscr
 
 [12] Kibenge, M. J. T., Wang, Y., Gayeski, N., Morton, A., Beardslee, K., McMillan, B., & Kibenge, F. S. B. (2019). Piscine orthoreovirus sequences in escaped farmed Atlantic salmon in Washington and British Columbia. *Virology Journal*, *16*, 41. https://doi.org/10.1186/s12985-019-1148-2
 
-<!-- TEMPORARY (#126): legacy references still cited by Data Insights and Latest Research until steps 5-6 rebuild them.
+[13] Madhun, A. S., Isachsen, C. H., Omdal, L. M., Einen, A. C. B., Mæhle, S., Wennevik, V., Niemelä, E., Svåsand, T., & Karlsbakk, E. (2018). Prevalence of piscine orthoreovirus and salmonid alphavirus in sea-caught returning adult Atlantic salmon (*Salmo salar* L.) in northern Norway. *Journal of Fish Diseases*, *41*(5), 797–803. https://doi.org/10.1111/jfd.12785
+
+[14] Morton, A., Routledge, R., Hrushowy, S., Kibenge, M., & Kibenge, F. (2017). The effect of exposure to farmed salmon on piscine orthoreovirus infection and fitness in wild Pacific salmon in British Columbia, Canada. *PLoS ONE*, *12*(12), e0188793. https://doi.org/10.1371/journal.pone.0188793
+
+[15] Godoy, M., Medina, D. A., Suarez, R., Valenzuela, S., Romero, J., Kibenge, M., Wang, Y., & Kibenge, F. (2021). Extensive phylogenetic analysis of piscine orthoreovirus genomic sequences shows the robustness of subgenotype classification. *Pathogens*, *10*(1), 41. https://doi.org/10.3390/pathogens10010041
+
+[16] Godoy, M. G., Kibenge, M. J. T., Wang, Y., Suarez, R., Leiva, C., Vallejos, F., & Kibenge, F. S. B. (2016). First description of clinical presentation of piscine orthoreovirus (PRV) infections in salmonid aquaculture in Chile and identification of a second genotype (Genotype II) of PRV. *Virology Journal*, *13*, 98. https://doi.org/10.1186/s12985-016-0554-y
+
+<!-- TEMPORARY (#126): legacy references still cited by Latest Research until step 6 rebuilds it.
 [1] https://www.adfg.alaska.gov/static/species/disease/pdfs/fishdiseases/piscine_orthoreovirus.pdf
 
 [2] https://www.dfo-mpo.gc.ca/science/aah-saa/species-especes/aq-health-sante/prv-rp-eng.html
