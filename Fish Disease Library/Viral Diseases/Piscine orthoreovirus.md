@@ -1,20 +1,35 @@
 ---
-title: Piscine Reovirus (PRV)
-description: Learn about Piscine Reovirus (PRV) in aquaculture fish like Atlantic salmon. Characterized by heart and skeletal muscle inflammation and jaundice syndrome, PRV affects salmonid species and leads to severe economic losses. Discover symptoms, causes, diagnosis, treatment, and prevention strategies for better fish health.
+title: Piscine orthoreovirus
+type: pathogen
+aliases:
+  - PRV
+  - Piscine Reovirus
+  - Piscine Reovirus (PRV)
+  - PRV-1
+  - PRV-2
+  - PRV-3
+pathogen: Orthoreovirus piscis
+category: Viral
+description: Piscine orthoreovirus (PRV) is a salmonid virus with three genotypes that cause different diseases in different hosts, including HSMI in Atlantic salmon, jaundice syndrome in Chinook salmon and EIBS in coho salmon. Learn its genotypes, host range, transmission and global distribution.
 tags:
-  - PiscineReovirus
+  - PiscineOrthoreovirus
+  - HeartAndSkeletalMuscleInflammation
+  - JaundiceSyndrome
+  - ErythrocyticInclusionBodySyndrome
   - Virus
-  - ViralDisease
   - Salmonids
   - Salmon
   - AtlanticSalmon
   - ChinookSalmon
+  - CohoSalmon
   - Trout
   - RainbowTrout
+  - Norway
   - Canada
-  - Scotland
+  - UnitedStates
   - Chile
   - Japan
+  - ViralDiseases
 ---
 ## Overview
 
