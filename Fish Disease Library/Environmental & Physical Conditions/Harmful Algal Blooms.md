@@ -10,16 +10,23 @@ category: Environmental & Physical
 description: Harmful algal blooms (HABs) are among the largest causes of acute mass mortality in marine salmonid farming. Learn about the main fish-killing species, clinical signs, causes, diagnosis, mitigation and case studies from Chile, Norway and other regions.
 tags:
   - HarmfulAlgalBlooms
-  - environmentalconditions
+  - EnvironmentalConditions
   - Salmonids
   - Salmon
   - AtlanticSalmon
+  - RainbowTrout
+  - ChinookSalmon
   - Norway
   - Chile
+  - Scotland
+  - Canada
+  - UnitedStates
+  - NewZealand
+  - Spain
 ---
 ## Overview
 
-### What are Harmful Algal Blooms (HABs)?
+### What are Harmful Algal Blooms?
 
 - HABs (in Spanish, *floraciones algales nocivas*, FAN) are proliferations of microalgae that harm fish through toxins, gill damage or oxygen depletion. They are a non-infectious, environmental cause of mortality.
 - They are sporadic but can kill whole sites within days. Fish-killing blooms are considered the greatest danger to the Chilean salmon industry [3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10458688/).
@@ -30,7 +37,7 @@ tags:
     - Dinoflagellates: *Karenia* spp. (including *K. mikimotoi*) [6](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10892511/) [17](https://pmc.ncbi.nlm.nih.gov/articles/PMC11768604/)
     - Haptophytes: *Chrysochromulina leadbeateri*, *Prymnesium parvum*, *Phaeocystis pouchetii* [9](https://www.sciencedirect.com/science/article/pii/S1568988322001159) [12](https://doi.org/10.1139/f91-272) [11](https://pmc.ncbi.nlm.nih.gov/articles/PMC13331527/)
 
-## Clinical Signs
+## Clinical Signs of Harmful Algal Blooms
 
 ### Common Signs
 
@@ -47,7 +54,7 @@ tags:
 - **Secondary infection:**
     - *Tenacibaculum maritimum* was isolated from Chilean Atlantic salmon mortalities associated with a *Pseudochattonella* bloom [8](https://www.tandfonline.com/doi/abs/10.1080/08997659.2017.1339643).
 
-### Causes
+### Causes of Harmful Algal Blooms
 
 - **Non-infectious.** The cause is exposure to ichthyotoxic microalgae at sufficient cell density.
 - **Climate and oceanography:**
@@ -139,13 +146,15 @@ tags:
 
 ## Conclusion
 
-- TODO
+*No data currently available. Want to edit this section? [Start here](https://github.com/manolinaqua/fish-disease-library/blob/main/CONTRIBUTING.md).*
 
 ### Call to Action
 
 For more information on managing fish diseases and enhancing fish health, subscribe to our [newsletter](https://content.manolinaqua.com/manolin-newsletter-sign-up) and follow our latest research updates.
 
 ---
+
+**Last Modified:** 2026-12-01
 
 ##### Other Environmental & Physical Conditions
 [[Gas Bubble Disease]]
