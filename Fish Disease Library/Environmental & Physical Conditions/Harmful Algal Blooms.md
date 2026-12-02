@@ -95,11 +95,20 @@ tags:
 
 ### Case Studies
 
+- **Chile 2002 and 2009, *Alexandrium catenella*:** blooms killed salmon over a wide area of southern Chile [34](https://doi.org/10.1016/j.hal.2018.05.004).
 - **Chile 2016, *Pseudochattonella* cf. *verruculosa*:**
     - Worst farmed fish-killing HAB on record, in Los Lagos (Reloncaví Sound).
+    - High densities of *A. catenella* occurred at the same time. Mortality reached 27 million salmon and trout [34](https://doi.org/10.1016/j.hal.2018.05.004).
     - About 39,942 t of salmon lost, roughly 12% of Chilean production, with losses above US$800 million [1](https://www.nature.com/articles/s41598-018-19461-4) [2](https://www.sciencedirect.com/science/article/abs/pii/S0048969720379146) [3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10458688/).
 - **Chile 2021, *H. akashiwo*, Comau fjord:**
-    - Ten farms affected, about 6,000 t of salmon lost, with 70,000 to 210,000 cells per mL [4](https://i-mar.cl/wp-content/uploads/2023/01/2023_Diaz_etal_STOTEN.pdf).
+    - Ten farms affected, about 6,000 t of salmon lost, with 70,000 to 210,000 cells per mL [4](https://i-mar.cl/wp-content/uploads/2023/01/2023_Diaz_etal_STOTEN.pdf). Sernapesca recorded 4,512 t [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf).
+- **Chile 2021, Aysén:** blooms of *Leptocylindrus danicus*, *L. minimus*, *P.* cf. *verruculosa* and *Rhizosolenia setigera* killed about 2,900 t of salmon [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf).
+- **Chile 2026, *H. akashiwo*, Reloncaví Sound:**
+    - Present from March. By 8 April, 11 farms had activated their HAB contingency plans.
+    - Sernapesca authorised moving fish to other farms, harvests and longer holding at collection centres [36](https://www.sernapesca.cl/noticias/sernapesca-se-reune-con-el-sector-salmonero-para-coordinar-acciones-ante-contingencias-por-floraciones-algales/).
+- **Chile 2026, *L. minimus*, Magallanes:**
+    - A bloom above the reference harm limit hit two farms (Taraba 7 and 8) in October [37](https://www.sernapesca.cl/noticias/sernapesca-informo-activacion-de-planes-de-contingencia-por-floracion-algal-nociva-en-la-region-de-magallanes/).
+    - 917.79 t of fish died. Sernapesca authorised early harvest to limit further losses [38](https://www.sernapesca.cl/noticias/sernapesca-informo-el-termino-de-la-contingencia-de-mortalidades-masivas-por-fan-en-magallanes/).
 - **Norway 1988, *Chrysochromulina polylepis* (now *Prymnesium polylepis*), Skagerrak:**
     - Ecosystem-disruptive bloom in the Kattegat and Skagerrak [29](https://doi.org/10.1016/j.hal.2021.101989).
     - The first fish deaths were seen at a farm near Arendal on 13 May. About 800 t of farmed fish were lost, less than 1% of Norwegian production that year [30](https://www.uio.no/forskning/forskningsnytt/apollon/artikler/1998/algeoppblomstring.html).
@@ -129,10 +138,11 @@ tags:
 #### Chile
 
 - 2016 event: about 12% of national production lost [1](https://www.nature.com/articles/s41598-018-19461-4).
+- About 10% of salmonid mortality in 2021, and 20% in the first half of 2024, was linked to harmful microalgae in Sernapesca's records [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf).
 - Main ichthyotoxic species: *P. verruculosa*, *H. akashiwo*, *Karenia* spp. [3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10458688/).
 - Also affecting farms: *Leptocylindrus minimus* and *Alexandrium catenella*, with lower mortality [3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10458688/).
 - Fish kills in Patagonia were first reported after the salmon industry began in 1982 [6](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10892511/).
-- Recent events: 2017 *Karenia* (Gulf of Penas) [26](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12654718/), 2021 *H. akashiwo* (Comau) [4](https://i-mar.cl/wp-content/uploads/2023/01/2023_Diaz_etal_STOTEN.pdf).
+- Recent events: 2017 *Karenia* (Gulf of Penas) [26](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12654718/), 2021 *H. akashiwo* (Comau) [4](https://i-mar.cl/wp-content/uploads/2023/01/2023_Diaz_etal_STOTEN.pdf), 2026 *H. akashiwo* (Reloncaví) [36](https://www.sernapesca.cl/noticias/sernapesca-se-reune-con-el-sector-salmonero-para-coordinar-acciones-ante-contingencias-por-floraciones-algales/) and *L. minimus* (Magallanes) [38](https://www.sernapesca.cl/noticias/sernapesca-informo-el-termino-de-la-contingencia-de-mortalidades-masivas-por-fan-en-magallanes/).
 
 #### Norway
 
@@ -207,3 +217,8 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [31] Edvardsen, B., Eikrem, W., Shalchian-Tabrizi, K., Riisberg, I., Johnsen, G., Naustvoll, L., & Throndsen, J. (2007). *Verrucophora farcimen* gen. et sp. nov. (Dictyochophyceae, Heterokonta): A bloom-forming ichthyotoxic flagellate from the Skagerrak, Norway. *Journal of Phycology*, 43(5), 1054–1070. https://doi.org/10.1111/j.1529-8817.2007.00390.x
 [32] Sommerset, I., Walde, C. S., Bang Jensen, B., Bornø, G., Haukaas, A., & Brun, E. (Eds.). (2020). *The health situation in Norwegian aquaculture 2019* (Report 5b/2020). Norwegian Veterinary Institute. https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019
 [33] Moldal, T., Wiik-Nielsen, J., Oliveira, V. H. S., Svendsen, J. C., & Sommerset, I. (Eds.). (2026). *Norwegian fish health report 2025* (Report 5b/2025). Norwegian Veterinary Institute. https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025
+[34] Montes, R. M., Rojas, X., Artacho, P., Tello, A., & Quiñones, R. A. (2018). Quantifying harmful algal bloom thresholds for farmed salmon in southern Chile. *Harmful Algae*, 77, 55–65. https://doi.org/10.1016/j.hal.2018.05.004
+[35] Servicio Nacional de Pesca y Acuicultura. (2024). *Resolución Exenta N° DN-02200/2024: Declara prealerta acuícola y fija medidas que indica*. Sernapesca. https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf
+[36] Servicio Nacional de Pesca y Acuicultura. (2026, April 8). *Sernapesca se reúne con el sector salmonero para coordinar acciones ante contingencias por floraciones algales*. Sernapesca. https://www.sernapesca.cl/noticias/sernapesca-se-reune-con-el-sector-salmonero-para-coordinar-acciones-ante-contingencias-por-floraciones-algales/
+[37] Servicio Nacional de Pesca y Acuicultura. (2026, October 8). *Sernapesca informó activación de planes de contingencia por floración algal nociva en la región de Magallanes*. Sernapesca. https://www.sernapesca.cl/noticias/sernapesca-informo-activacion-de-planes-de-contingencia-por-floracion-algal-nociva-en-la-region-de-magallanes/
+[38] Servicio Nacional de Pesca y Acuicultura. (2026, October 14). *Sernapesca informó el término de la contingencia de mortalidades masivas por FAN en Magallanes*. Sernapesca. https://www.sernapesca.cl/noticias/sernapesca-informo-el-termino-de-la-contingencia-de-mortalidades-masivas-por-fan-en-magallanes/
