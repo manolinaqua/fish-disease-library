@@ -22,161 +22,32 @@ tags:
   - ChumSalmon
   - Trout
   - RainbowTrout
-  - Chile
-  - Norway
-  - Scotland
+  - SalmonLice
+  - LepeophtheirusSalmonis
+  - CaligusElongatus
+  - caligusrogercresseyi
 ---
 ## Overview
 
 ### What are Sea Lice?
-Sea lice are parasitic copepods that infest farmed and wild fish, notably Atlantic salmon (*Salmo salar*) and trout (*Oncorhynchus mykiss*), causing significant health issues and economic losses in the aquaculture industry. The most common species affecting these fish are *Lepeophtheirus salmonis* and *Caligus elongatus* [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html) [2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388). Sea lice attach to the skin, fins, and gills of fish, feeding on their mucus, skin, and blood, leading to lesions, stress, and secondary infections [4](https://thefishsite.com/disease-guide/sea-lice). In addition to salmon and trout, sea lice infestations can affect other species such as pink and chum salmon, which are particularly vulnerable due to their lack of scales [2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388).
+Sea lice are parasitic copepods—small crustaceans that infest marine farmed and wild fish [4](https://www.vetinst.no/en/diseases/salmon-lice). Worldwide, sea lice infestations in salmonid aquaculture are caused by species within two main genera: _**Lepeophtheirus**_ and **_Caligus_** [5](https://www.sciencedirect.com/science/article/abs/pii/S0044848619331680). The dominant and most economically damaging parasite affecting salmonids in the Northern Hemisphere is the **[[Parasitic Diseases/Salmon Lice (Lepeophtheirus salmonis)|Salmon Lice (Lepeophtheirus salmonis)]]** [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html)[2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388)[4](https://www.vetinst.no/en/diseases/salmon-lice). Another common species, **_Caligus elongatus_**, often occurs alongside _L. salmonis_. It is smaller and less host-specific than the salmon louse and has been recorded on more than 80 other fish species, including Atlantic cod [17](https://snl.no/lakselus). In Chile and the Southeast Pacific, sea lice infestations (known as **caligidosis**) are predominantly caused by _**[[Caligidosis (Caligus rogercresseyi)|Caligus rogercresseyi]]_** [5](https://www.sciencedirect.com/science/article/abs/pii/S0044848619331680).
 
-## Clinical Signs of Sea Lice Infestation
+Sea lice attach to the skin, fins, and gills of fish, feeding on their mucus, skin, and blood, leading to lesions, stress, disrupt salt balance and secondary infections [3](https://thefishsite.com/disease-guide/sea-lice). While delousing treatments—particularly non-medicinal mechanical and thermal methods—are regularly deployed to keep louse numbers low, these operations pose significant fish welfare challenges due to handling stress, physical trauma, and associated mortality risks [4](https://www.vetinst.no/en/diseases/salmon-lice). 
 
-### Common Signs
+Due to the massive expansion of open-cage farming, elevated parasite loads create significant environmental pressure on wild salmonid stocks [4](https://www.vetinst.no/en/diseases/salmon-lice). To manage these biological and environmental risks, major salmon-producing countries require continuous sea lice monitoring and enforce strict regulatory thresholds for intervention [4](https://www.vetinst.no/en/diseases/salmon-lice).
 
-- **Physical Signs:**
-    - **Skin Lesions:** Visible wounds and ulcerations on the skin, fins, and gills caused by lice attachment and feeding [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html) [4](https://thefishsite.com/disease-guide/sea-lice).
-    - **Scale Loss:** Areas of scale loss where lice have been feeding.
-    - **Inflammation:** Reddened and swollen areas around the attachment sites.
-    - **Secondary Infections:** Bacterial and fungal infections can develop at the sites of lice damage [3](https://www.theguardian.com/environment/2023/nov/03/sea-lice-outbreak-icelandic-salmon-farm-welfare-disaster-footage-shows).
+The table below summarises typical differences between **_Lepeophtheirus salmonis_**, **_Caligus elongatus_** and _**[[Caligidosis (Caligus rogercresseyi)|Caligus rogercresseyi]]_**:
 
-- **Behavioural Changes:**
-    - **Lethargy:** Reduced activity and swimming stamina due to stress and damage.
-    - **Loss of Appetite:** Decreased feeding behaviour and subsequent weight loss [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html).
-    - **Abnormal Swimming Patterns:** Fish may exhibit rubbing or flashing behaviour, where they scrape against surfaces to remove lice.
+| Trait                     | *Lepeophtheirus salmonis*                                                                                                                                                        | *Caligus elongatus*                                                                                                                                                                                                                                                                                                                                                                             | *Caligus rogercresseyi*                                                                                                                                                                              |
+| ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Common name**           | Salmon louse                                                                                                                                                                     | Skottelus (scottish lice) in Norwegian                                                                                                                                                                                                                                                                                                                                                          | Chilean sea louse (agent of caligidosis)                                                                                                                                                             |
+| **Distribution**          | Northern Hemisphere: North Atlantic and North Pacific [7](https://www.hi.no/en/hi/temasider/species/sea-lice)                                                                    | Widespread in boreal marine waters of the Northern Hemisphere [5](https://www.sciencedirect.com/science/article/abs/pii/S0044848619331680)                                                                                                                                                                                                                                                      | Southeast Pacific: Chile and southern Argentina [5](https://www.sciencedirect.com/science/article/abs/pii/S0044848619331680)                                                                         |
+| **Host range**            | Mainly salmonids (salmon, trout, char) [1](https://www.vetinst.no/en/diseases/salmon-lice)                                                                                       | Generalist: >80 fish species, e.g. lumpfish, cod, herring, saithe and salmonids [5](https://www.sciencedirect.com/science/article/abs/pii/S0044848619331680)                                                                                                                                                                                                                                    | Native wild fish (e.g. *Lotella rhacina*, *Eleginops maclovinus*) and farmed salmonids (Atlantic salmon, rainbow trout) [5](https://www.sciencedirect.com/science/article/abs/pii/S0044848619331680) |
+| **Adult Size**            | **Larger:** Females measure 8–11 mm; Males measure 5–6 mm [6](https://www.havbrukslare.no/lakselus).                                                                             | **Smaller:** Measure 5–6 mm [8](https://www.researchgate.net/profile/Pauline-Odonohoe/publication/237400548_National_Survey_of_Sea_lice_Lepeophtheirus_salmonis_Kroyer_and_Caligus_elongatus_Nordmann_on_Fish_Farms_in_Ireland-2002/links/552e43f70cf2acd38cb90d24/National-Survey-of-Sea-lice-Lepeophtheirus-salmonis-Kroyer-and-Caligus-elongatus-Nordmann-on-Fish-Farms-in-Ireland-2002.pdf) | **Smaller:** Measure ~4–5 mm [9](https://chonos.ifop.cl/wiki/glosario/caligus-rogercresseyi/)                                                                                                        |
+| **Life cycle (8 stages)** | Free-swiming: Nauplius I–II, copepodid Attached: Chalimus I & II Mobile: Pre-adult I & II, Adult [4](https://www.vetinst.no/en/diseases/salmon-lice)                             | Free-swiming: Nauplius I & II, copepodid Attached: Chalimus I–IV Mobile: Adult (no preadult) [5](https://www.sciencedirect.com/science/article/abs/pii/S0044848619331680)                                                                                                                                                                                                                       | Free-swiming: Nauplius I & II, copepodid  Attached: Chalimus I–IV Mobile: Adult (no preadult) [5](https://www.sciencedirect.com/science/article/abs/pii/S0044848619331680)                           |
+| **Main significance**     | Primary parasite in Northern Hemisphere salmonid farming; affects farmed and wild salmonids and a key driver of global aquaculture economic losses; strict regional regulations. | Secondary louse in the North Atlantic. More common in Northern- Norway. Common on other wild species (e.g lumpfish), which can carry it into salmon pens [5](https://www.sciencedirect.com/science/article/abs/pii/S0044848619331680) [7](https://www.hi.no/en/hi/temasider/species/sea-lice)                                                                                                   | Main sea lice problem in Chilean salmon farming.                                                                                                                                                     |
 
-**Progression of Clinical Signs**
-
-- **Early Stages:** Mild skin irritation and small, localized lesions.
-
-- **Advanced Stages:** Severe skin damage, extensive lesions, secondary infections, and increased mortality if not managed [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html) [3](https://www.theguardian.com/environment/2023/nov/03/sea-lice-outbreak-icelandic-salmon-farm-welfare-disaster-footage-shows).
-
-- **Impact on Fish Health:** Sea lice infestations compromise the skin barrier, leading to stress, reduced growth rates, and higher susceptibility to diseases [2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388) [4](https://thefishsite.com/disease-guide/sea-lice).
-
-### Causes of Sea Lice Infestation
-
-**Etiology**
-
-- **Causative Agents:** *Lepeophtheirus salmonis* and *Caligus elongatus* [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html) [2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388).
-
-- **Transmission Methods:**
-    - **Direct Contact:** Spread between infested and healthy fish through close proximity.
-    - **Waterborne:** Larval stages of sea lice can disperse through water currents, spreading infestations across farms and to wild populations [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html) [2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388).
-
-
-**Risk Factors**
-
-- **Environmental Factors:** High water temperatures and salinity levels can increase the proliferation and transmission of sea lice [5](https://doi.org/10.1111/jfd.12061).
-
-- **Farm Management Practices:** High stocking densities in salmon farms provide ideal conditions for sea lice reproduction and transmission [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html) [2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388).
-
-
-### Diagnosis
-
-**Diagnostic Methods**
-
-- **Clinical Examination:** Observation of physical signs, such as skin lesions and visible lice on the fish [4](https://thefishsite.com/disease-guide/sea-lice).
-
-- **Laboratory Tests:**
-    - **Microscopic Examination:** Identification and counting of lice on sampled fish [4](https://thefishsite.com/disease-guide/sea-lice).
-    - **Histopathology:** Microscopic examination of skin and gill tissues to assess the extent of damage and secondary infections.
-
-**Differential Diagnosis**
-
-- **Distinguishing Sea Lice from Other Conditions:** It is crucial to differentiate sea lice infestations from other skin conditions, such as fungal infections and parasitic infestations.
-### Treatment and Prevention
-
-**Treatment Options**
-
-- **Current Treatments:**
-    - **Chemical Treatments:** Use of chemotherapeutants such as emamectin benzoate (Slice) and hydrogen peroxide to kill lice [2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388) [4](https://thefishsite.com/disease-guide/sea-lice).
-    - **Mechanical Removal:** Technologies such as underwater, roofed spaces and snorkel-like tubes to reduce lice exposure [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html).
-    - **Biological Control:** Introduction of cleaner fish, such as wrasse and lumpfish, that feed on sea lice [4](https://thefishsite.com/disease-guide/sea-lice).
-
-- **Experimental Treatments:** Research into novel treatment methods, such as vaccines, is ongoing but with limited success so far [5](https://doi.org/10.1111/jfd.12061).
-
-**Preventive Measures**
-
-- **Biosecurity Protocols:**
-    - Implementing strict biosecurity measures to prevent the introduction and spread of sea lice.
-    - Regular monitoring of lice levels and fish health to detect and address early signs of infestation [4](https://thefishsite.com/disease-guide/sea-lice).
-
-- **Farm Management Practices:**
-    - Reducing stocking densities to decrease the risk of lice transmission [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html).
-    - Rotating and fallowing farm sites to break the life cycle of sea lice [4](https://thefishsite.com/disease-guide/sea-lice).
-    - Implementing integrated pest management strategies that combine chemical, mechanical, and biological control methods [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html) [4](https://thefishsite.com/disease-guide/sea-lice).
-
-### Case Studies
-
-**Real-World Examples**
-
-- **Notable Outbreaks:**
-	
-    - **Norway:** Sea lice are a persistent issue in Norwegian salmon farms, prompting ongoing research and management efforts [6](https://doi.org/10.1016/j.aquaculture.2023.740274).
-    - **Scotland:** Scottish fish farms have faced challenges with sea lice, leading to the development of innovative control strategies [2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388) [6](https://doi.org/10.1016/j.aquaculture.2023.740274).
-    - **Canada:** Canadian farms, particularly in British Columbia, have implemented various measures to manage sea lice, including the use of cleaner fish and advanced monitoring technologies [2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388).
-    - **Chile:** Sea louse infections on salmon farms are caused by the species *Caligus rogercresseyi*, covered in detail in [[Caligidosis (Caligus rogercresseyi)]] [7](https://nasco.int/document/drug-resistance-in-sea-lice-and-integrated-lice-management-strategies/).
-
-- **Response Strategies and Outcomes:**
-	
-    - **Norway:** Implementation of integrated pest management and advanced monitoring systems, including the use of mechanical methods to reduce medicine use [9](https://thefishsite.com/articles/solving-salmon-aquacultures-1-billion-question-sea-lice-jim-treasurer).
-    - **Scotland:** Development of national guidelines and collaborative research initiatives to combat sea lice, including policies to minimize sea lice abundance on cultured salmon in open net pens [6](https://doi.org/10.1016/j.aquaculture.2023.740274).
-    - **Canada:** Adoption of best practices for biosecurity, monitoring, and treatment to reduce the impact of sea lice, including the use of veterinary drugs like Slice [2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388).
-
-- **Lessons Learned:** The importance of early detection, robust biosecurity, and the use of multiple control methods to manage sea lice effectively. There's a growing emphasis on preventative methods, mechanical treatments, the use of cleaner fish, and exploration of new treatments such as functional feeds, vaccination, and genetic selection of sea lice resistant salmon families [9](https://thefishsite.com/articles/solving-salmon-aquacultures-1-billion-question-sea-lice-jim-treasurer).
-
-## Data Insights
-
-### Disease Impact by Country
-#### Chile
-
-- **Sea Lice Incidence in Chile:**
-    - Sea louse infections on salmon farms in Chile are caused by the species *Caligus rogercresseyi* [7](https://nasco.int/document/drug-resistance-in-sea-lice-and-integrated-lice-management-strategies/).
-
-- **Treatment & Management:**
-    - Chile has implemented synchronized sea lice treatments [6](https://doi.org/10.1016/j.aquaculture.2023.740274).
-#### Norway
-
-- **Sea Lice Incidene in Norway:**
-    - Sea louce infenctions on salmon farms are caused in Norway by the species lepeophtheirus salmonis.
-
-<div style="padding-top: 50px; padding-bottom: 50px;"><iframe title="Total Female Lice Pressure in Norway" aria-label="Interactive line chart" id="datawrapper-chart-7Nk3w" src="https://datawrapper.dwcdn.net/7Nk3w/2/" scrolling="no" frameborder="0" style="border: none;" width="800" height="672" data-external="1"></iframe></div>
-
-
-- **Economic Impact:**
-    - The economic impact includes treatment costs, reduced appetite, loss in biomass, and shortfall in production.
-    - The new traffic light system designations for 2024 could potentially provide 21,000 metric tons of growth in green zones [12](https://www.intrafish.com/salmon/norways-new-traffic-light-system-could-provide-21-000-metric-tons-of-growth/2-1-1608570).
-
-- **Treatment & Management:**
-    -  Norway implements a unique "[traffic light system](https://blog.manolinaqua.com/en/norway-sea-lice-traffic-light-2024)" to regulate Atlantic salmon production along its coast, aiming for predictable and sustainable growth in the aquaculture industry [14](https://www.salmonbusiness.com/how-does-norways-traffic-light-system-for-salmon-farming-work/).
-    - The system categorizes the Norwegian coastline into thirteen production zones, managed based on environmental indicators, primarily sea lice infestation levels [14](https://www.salmonbusiness.com/how-does-norways-traffic-light-system-for-salmon-farming-work/).
-    - Each zone is assigned one of three colors – green, yellow, or red – which determine production regulations [14](https://www.salmonbusiness.com/how-does-norways-traffic-light-system-for-salmon-farming-work/):
-        
-        - Green: Farmers permitted to expand production due to minimal impact on wild salmon from sea lice.
-        - Yellow: Production levels maintained, indicating moderate impact on wild salmon.
-        - Red: Production reductions due to high sea lice levels adversely affecting wild salmon.
-        
-    - Combination of preventative methods, mechanical treatments, use of cleaner fish, and exploration of new treatments such as functional feeds and potentially vaccination.
-    - The government employs various sampling methods to evaluate sea lice impact, including bait & net sampling, salmon trawling, and strategically placed cages [11](https://blog.manolinaqua.com/en/norway-sea-lice-traffic-light-2024).
-
-- **Recent Developments:**
-    - In 2024, six out of thirteen production areas were given a green light for increased production, five were yellow maintaining current levels, and two were red, where production will be reduced [13](https://hatcheryfm.com/fish/norway-sets-new-aquaculture-traffic-lights/) [14](https://www.salmonbusiness.com/how-does-norways-traffic-light-system-for-salmon-farming-work/).
-    - The overall female sea lice pressure across Norway's production areas did not surpass the 100 million threshold for the first time in six years (2019 - 2024) [11](https://blog.manolinaqua.com/en/norway-sea-lice-traffic-light-2024).
-    - However, a new report by Dr. Martin Jaffa challenges the efficacy of the Traffic Light System, asserting that it has failed to show any benefits for wild salmon and is flawed in its scientific basis [10](https://www.salmonbusiness.com/new-report-tears-into-norways-traffic-light-system-for-lice-control-finds-no-benefits-for-wild-fish/).
-
-<div style="padding-top: 50px; padding-bottom: 50px;"><iframe title="Norway Traffic Light &amp;amp; Sea Lice Mortality Exposure" aria-label="Table" id="datawrapper-chart-Oheyp" src="https://datawrapper.dwcdn.net/Oheyp/3/" scrolling="no" frameborder="0" style="border: none;" width="800" height="537" padding-top=”50” padding-bottom=”50” data-external="1"></iframe></div>
-
-#### Scotland
-
-- **Sea Lice Incidence in Scotland:**
-    - Changes in epidemiological patterns of sea lice infestation on farmed Atlantic salmon were observed between 1996 and 2006 [6](https://doi.org/10.1016/j.aquaculture.2023.740274).
-
-- **Economic Impact:**
-    - The global cost of sea lice control is estimated at around $1 billion US annually, including treatment costs, health input, medicines, and impact on salmon growth rates [9](https://thefishsite.com/articles/solving-salmon-aquacultures-1-billion-question-sea-lice-jim-treasurer).
-
-- **Treatment Regimes:**
-    - Use of emamectin benzoate against infestations of *Lepeophtheirus salmonis* on farmed Atlantic salmon from 2002–2006 [6](https://doi.org/10.1016/j.aquaculture.2023.740274).
+ For more information about the two sea lice species and the diseases they cause, treatment and more, see the pages on [[Parasitic Diseases/Salmon Lice (Lepeophtheirus salmonis)|Salmon Lice (Lepeophtheirus salmonis)]] and [[Caligidosis (Caligus rogercresseyi)]].
 
 ## Research and References
 
@@ -185,24 +56,24 @@ Sea lice are parasitic copepods that infest farmed and wild fish, notably Atlant
 Recent studies on sea lice in salmonids have focused on various aspects of the disease, including its prevention, control, and economic impact. Here are some notable recent research findings:
 
 1. **"Sea lice management measures for farmed Atlantic salmon (*Salmo salar*) in Scotland: Costs and effectiveness"**  
-    Authors: Boerlage, A. S., Shrestha, S., Leinonen, I., Jansen, M. D., Revie, C. W., Reeves, A., & Toma, L.  
-    Reference: Boerlage, A. S., Shrestha, S., Leinonen, I., Jansen, M. D., Revie, C. W., Reeves, A., & Toma, L. (2024). Sea lice management measures for farmed Atlantic salmon (*Salmo salar*) in Scotland: Costs and effectiveness. *Aquaculture*, *580*, 740274. https://doi.org/10.1016/j.aquaculture.2023.740274  
-    [Link to study](https://doi.org/10.1016/j.aquaculture.2023.740274)
-2. **"Considering elements of natural strategies to control salmon lice infestation in marine cage culture"**  
-    Authors: Stene, A., Carrozzo Hellevik, C., Fjørtoft, H. B., & Philis, G.  
-    Reference: Stene, A., Carrozzo Hellevik, C., Fjørtoft, H. B., & Philis, G. (2022). Considering elements of natural strategies to control salmon lice infestation in marine cage culture. *Aquaculture Environment Interactions*, *14*, 181–188. https://doi.org/10.3354/aei00436  
-    [Link to study](https://doi.org/10.3354/aei00436)
-3. **"A gap analysis on modelling of sea lice infection pressure from salmonid farms. II. Identifying and ranking knowledge gaps: output of an international workshop"**  
-    Authors: Murphy, J. M., et al.  
-    Reference: Murphy, J. M., Moriarty, M., Brooker, A. J., Waites, W., Revie, C. W., Adams, T. P., Lewis, M., Reinardy, H. C., Phelan, J. P., Coyle, J. P., Rabe, B., Ives, S. C., Armstrong, J. D., Sandvik, A. D., Asplin, L., Karlsen, Ø., Garnier, S., á Norði, G., Gillibrand, P. A., . . . Murray, A. G. (2024). A gap analysis on modelling of sea lice infection pressure from salmonid farms. II. Identifying and ranking knowledge gaps: Output of an international workshop. *Aquaculture Environment Interactions*, *16*, 27–42. https://doi.org/10.3354/aei00471  
-    [Link to study](https://doi.org/10.3354/aei00471)
+    Authors: Boerlage, A. S., et al.  
+    Reference: Boerlage, A. S., et al. (2024). Sea lice management measures for farmed Atlantic salmon (*Salmo salar*) in Scotland: Costs and effectiveness. Aquaculture, 576, 739768.  
+    [Link to study](https://www.sciencedirect.com/science/article/pii/S0044848623010487)
+2. **"Considering elements of natural strategies to control salmon lice in aquaculture"**  
+    Authors: Stene, A., Hellevik, C. C., Fjørtoft, H. B.,Philis, G.
+    Reference: (2022). Considering elements of natural strategies to control salmon lice in aquaculture. Aquaculture Environment Interactions, 14, 181-192.  
+    [Link to study](https://www.int-res.com/articles/aei2022/14/q014p181.pdf)
+3. **"A gap analysis on modelling of sea lice infection pressure from salmon farms"**  
+    Authors: Murphy, S., et al.  
+    Reference: Murphy, S., et al. (2024). A gap analysis on modelling of sea lice infection pressure from salmon farms. Aquaculture Environment Interactions, 16, 27-42.  
+    [Link to study](https://www.int-res.com/articles/aei2024/16/q016p027.pdf)
 
 These studies represent advancements in understanding the prevention, control, and economic impact of sea lice in various regions with significant salmon farming industries.
 
 
 ## Conclusion
 
-Sea lice remain a significant challenge for aquaculture, necessitating diligent management and preventive measures. By implementing robust biosecurity protocols, investing in ongoing research, and fostering industry-wide cooperation, fish health managers and veterinarians can mitigate the impact of sea lice and ensure the sustainability of aquaculture operations. This comprehensive guide aims to provide the necessary information and resources to effectively manage sea lice and support the health and welfare of farmed fish.
+Sea lice—primarily **Lepeophtheirus salmonis** and **Caligus** species—represent the most significant biological and economic barrier to sustainable salmonid aquaculture. While conventional reactive delousing methods effectively reduce parasite counts, mechanical and thermal treatments often carry severe fish welfare and mortality trade-offs [4](https://www.vetinst.no/en/diseases/salmon-lice). Ensuring the long-term sustainability of the industry requires a paradigm shift toward **proactive prevention**, leveraging physical barrier technologies (such as skirts, submerged cages, and closed containment), selective breeding, and integrated pest management [4](https://www.vetinst.no/en/diseases/salmon-lice). By combining robust biosecurity with proactive prevention, producers can safeguard farmed fish welfare, minimize environmental impacts on wild salmonid populations, and meet strict regulatory standards.
 
 ### Call to Action
 
@@ -210,10 +81,9 @@ For more information on managing fish diseases and enhancing fish health, subscr
 
 ---
 
-**Last Modified:** 2026-11-26
+**Last Modified:** 2026-11-29
 
-**Tags:** #SeaLice, #LepeophtheirusSalmonis, #CaligusElongatus, #CaligusRogercresseyi, #Salmonids, #Salmon, #AtlanticSalmon, #PinkSalmon, #ChumSalmon, #Trout, #RainbowTrout, #Chile, #Norway, #Scotland, #ParasiticDiseases, #Parasite
-
+**Tags:**  #SeaLice, #Salmonids, #Trout, #AtlanticSalmon, #Norway, #Scotland, #Chile, #CaligusElongatus, #parasiticdisease, #parasite, #lepeophtheirussalmonis, #caligusrogercresseyi
 ##### Other Parasitic Diseases
 [[Amoebic Gill Disease (AGD)]]
 [[Caligidosis (Caligus rogercresseyi)]]
@@ -223,30 +93,23 @@ For more information on managing fish diseases and enhancing fish health, subscr
 
 **Citations:**
 
-[1] Natural History Museum. (2018, April 27). *The problem of sea lice in salmon farms*. https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html
+[1] https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html
 
-[2] Alaska Department of Fish and Game. (n.d.). *Alaska Fish and Wildlife News* (Article 388). https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388
+[2] https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388
 
-[3] McVeigh, K. (2023, November 3). Sea-lice outbreak on Icelandic salmon farm a "welfare disaster", footage shows. *The Guardian*. https://www.theguardian.com/environment/2023/nov/03/sea-lice-outbreak-icelandic-salmon-farm-welfare-disaster-footage-shows
+[3] https://thefishsite.com/disease-guide/sea-lice
 
-[4] The Fish Site. (n.d.). *Sea lice*. https://thefishsite.com/disease-guide/sea-lice
+[4] https://www.vetinst.no/en/diseases/salmon-lice
 
-[5] Torrissen, O., Jones, S., Asche, F., Guttormsen, A., Skilbrei, O. T., Nilsen, F., Horsberg, T. E., & Jackson, D. (2013). Salmon lice – impact on wild salmonids and salmon aquaculture. *Journal of Fish Diseases*, *36*(3), 171–194. https://doi.org/10.1111/jfd.12061
+[5] https://www.sciencedirect.com/science/article/abs/pii/S0044848619331680
 
-[6] Boerlage, A. S., Shrestha, S., Leinonen, I., Jansen, M. D., Revie, C. W., Reeves, A., & Toma, L. (2024). Sea lice management measures for farmed Atlantic salmon (*Salmo salar*) in Scotland: Costs and effectiveness. *Aquaculture*, *580*, 740274. https://doi.org/10.1016/j.aquaculture.2023.740274
+[6] https://www.havbrukslare.no/lakselus
 
-[7] Sturm, A., & Bron, J. (2016). *Drug resistance in sea lice and integrated lice management strategies* (CNL(16)42). North Atlantic Salmon Conservation Organization. https://nasco.int/document/drug-resistance-in-sea-lice-and-integrated-lice-management-strategies/
+[7] https://www.hi.no/en/hi/temasider/species/sea-lice
 
-[8] Stene, A., Carrozzo Hellevik, C., Fjørtoft, H. B., & Philis, G. (2022). Considering elements of natural strategies to control salmon lice infestation in marine cage culture. *Aquaculture Environment Interactions*, *14*, 181–188. https://doi.org/10.3354/aei00436
+[8] https://www.researchgate.net/profile/Pauline-Odonohoe/publication/237400548_National_Survey_of_Sea_lice_Lepeophtheirus_salmonis_Kroyer_and_Caligus_elongatus_Nordmann_on_Fish_Farms_in_Ireland-2002/links/552e43f70cf2acd38cb90d24/National-Survey-of-Sea-lice-Lepeophtheirus-salmonis-Kroyer-and-Caligus-elongatus-Nordmann-on-Fish-Farms-in-Ireland-2002.pdf
 
-[9] Fletcher, R. (2023, January 4). Solving salmon aquaculture's $1 billion question. *The Fish Site*. https://thefishsite.com/articles/solving-salmon-aquacultures-1-billion-question-sea-lice-jim-treasurer
-
-[10] Salmon Business. (2024, April 30). *New report demolishes traffic light system for lice control; finds no benefits for wild fish*. https://www.salmonbusiness.com/new-report-tears-into-norways-traffic-light-system-for-lice-control-finds-no-benefits-for-wild-fish/
-
-[11] Manolin. (2024, March 17). *Norway sets new traffic light designations for 2024*. https://blog.manolinaqua.com/en/norway-sea-lice-traffic-light-2024
-
-[12] Nygård, A. E. D. (2024, March 6). Norway's new traffic light system could provide 21,000 metric tons of growth. *IntraFish*. https://www.intrafish.com/salmon/norways-new-traffic-light-system-could-provide-21-000-metric-tons-of-growth/2-1-1608570
-
-[13] Hatchery Feed & Management. (2024, March 6). *Norway sets new aquaculture traffic lights*. https://hatcheryfm.com/fish/norway-sets-new-aquaculture-traffic-lights/
+[9] https://chonos.ifop.cl/wiki/glosario/caligus-rogercresseyi/
+- - - 
 
 [14] Salmon Business. (2024, April 9). *How does Norway's traffic light system for salmon farming work?* https://www.salmonbusiness.com/how-does-norways-traffic-light-system-for-salmon-farming-work/
