@@ -16,6 +16,7 @@ tags:
   - AtlanticSalmon
   - RainbowTrout
   - ChinookSalmon
+  - CohoSalmon
   - Norway
   - Chile
   - Scotland
@@ -36,6 +37,8 @@ tags:
     - Dictyochophytes: *Pseudochattonella* spp. (including *P. verruculosa*), *Octactis speculum* [1](https://www.nature.com/articles/s41598-018-19461-4) [14](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10467100/)
     - Dinoflagellates: *Karenia* spp. (including *K. mikimotoi*) [6](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10892511/) [17](https://pmc.ncbi.nlm.nih.gov/articles/PMC11768604/)
     - Haptophytes: *Chrysochromulina leadbeateri*, *Prymnesium parvum*, *Phaeocystis pouchetii* [9](https://www.sciencedirect.com/science/article/pii/S1568988322001159) [12](https://doi.org/10.1139/f91-272) [11](https://pmc.ncbi.nlm.nih.gov/articles/PMC13331527/)
+    - Diatoms that damage the gills mechanically: *Chaetoceros* spp. (including *C. concavicornis* and *C. convolutus*), *Leptocylindrus minimus*, *L. danicus* and *Sundstroemia setigera* (ex *Rhizosolenia setigera*) [32](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019) [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf) [39](https://doi.org/10.1139/f94-248)
+- Chile's regulator classifies harmful species by mechanism: ichthyotoxic, physical gill damage, increased water viscosity (*Thalassiosira pseudonana*) and oxygen depletion (*Lepidodinium chlorophorum*) [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf).
 
 ## Clinical Signs of Harmful Algal Blooms
 
@@ -51,8 +54,12 @@ tags:
     - Not fully understood. For *P. verruculosa* in Chile 2016 the mechanism is unknown [1](https://www.nature.com/articles/s41598-018-19461-4).
     - *H. akashiwo*: likely high levels of polyunsaturated fatty acids (PUFA) at dense cell concentrations, combined with reactive oxygen species (ROS) [5](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9504362/). Another study found ROS were not the main cause of ichthyotoxicity [16](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6072012/).
     - In New Zealand, hypoxia was considered the primary cause in a *P. verruculosa* event, with inconclusive pathology [13](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9147682/).
+    - Mechanical damage: diatoms with sharp spines can injure the gills, causing excess mucus and, in the worst cases, suffocation [32](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019).
+    - *C. concavicornis* can kill fish at as few as 5 cells per mL. At lower densities it stresses salmon, increases gill goblet cells and depletes blood leucocytes [39](https://doi.org/10.1139/f94-248).
+    - Oxygen depletion: very dense blooms can lower dissolved oxygen, often near the end of the bloom as the algae decompose, or at night [32](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019).
 - **Secondary infection:**
     - *Tenacibaculum maritimum* was isolated from Chilean Atlantic salmon mortalities associated with a *Pseudochattonella* bloom [8](https://www.tandfonline.com/doi/abs/10.1080/08997659.2017.1339643).
+    - Gill damage from diatoms can leave fish open to secondary infection [32](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019). Salmon exposed to *C. concavicornis* became more susceptible to disease, including *Vibrio* infections [39](https://doi.org/10.1139/f94-248).
 
 ### Causes of Harmful Algal Blooms
 
@@ -222,3 +229,4 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [36] Servicio Nacional de Pesca y Acuicultura. (2026, April 8). *Sernapesca se reúne con el sector salmonero para coordinar acciones ante contingencias por floraciones algales*. Sernapesca. https://www.sernapesca.cl/noticias/sernapesca-se-reune-con-el-sector-salmonero-para-coordinar-acciones-ante-contingencias-por-floraciones-algales/
 [37] Servicio Nacional de Pesca y Acuicultura. (2026, October 8). *Sernapesca informó activación de planes de contingencia por floración algal nociva en la región de Magallanes*. Sernapesca. https://www.sernapesca.cl/noticias/sernapesca-informo-activacion-de-planes-de-contingencia-por-floracion-algal-nociva-en-la-region-de-magallanes/
 [38] Servicio Nacional de Pesca y Acuicultura. (2026, October 14). *Sernapesca informó el término de la contingencia de mortalidades masivas por FAN en Magallanes*. Sernapesca. https://www.sernapesca.cl/noticias/sernapesca-informo-el-termino-de-la-contingencia-de-mortalidades-masivas-por-fan-en-magallanes/
+[39] Yang, C. Z., & Albright, L. J. (1994). The harmful phytoplankter *Chaetoceros concavicornis* causes high mortalities and leucopenia in chinook salmon (*Oncorhynchus tshawytscha*) and coho salmon (*O. kisutch*). *Canadian Journal of Fisheries and Aquatic Sciences*, 51(11), 2493–2500. https://doi.org/10.1139/f94-248
