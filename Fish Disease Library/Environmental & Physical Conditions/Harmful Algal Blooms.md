@@ -28,7 +28,7 @@ tags:
     - Raphidophytes: *Heterosigma akashiwo* [5](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9504362/)
     - Dictyochophytes: *Pseudochattonella* spp. (including *P. verruculosa*), *Octactis speculum* [1](https://www.nature.com/articles/s41598-018-19461-4) [14](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10467100/)
     - Dinoflagellates: *Karenia* spp. (including *K. mikimotoi*) [6](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10892511/) [17](https://pmc.ncbi.nlm.nih.gov/articles/PMC11768604/)
-    - Haptophytes: *Chrysochromulina leadbeateri*, *Prymnesium parvum*, *Phaeocystis pouchetii* [9](https://www.sciencedirect.com/science/article/pii/S1568988322001159) [12](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10302719/) [11](https://pmc.ncbi.nlm.nih.gov/articles/PMC13331527/)
+    - Haptophytes: *Chrysochromulina leadbeateri*, *Prymnesium parvum*, *Phaeocystis pouchetii* [9](https://www.sciencedirect.com/science/article/pii/S1568988322001159) [12](https://doi.org/10.1139/f91-272) [11](https://pmc.ncbi.nlm.nih.gov/articles/PMC13331527/)
 
 ## Clinical Signs
 
@@ -98,7 +98,8 @@ tags:
     - About 14,500 t of farmed salmon lost, with losses up to 2.4 billion NOK (about US$220 million).
     - A cold-water ribotype caused both the 1991 and 2019 blooms [9](https://www.sciencedirect.com/science/article/pii/S1568988322001159) [22](https://www.sciencedirect.com/science/article/pii/S1568988324001422).
 - **Norway 1989, *P. parvum*, Sandsfjord:**
-    - About 750 t of Atlantic salmon and rainbow trout died in a brackish fjord system, with repeated blooms in later summers [12](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10302719/).
+    - About 750 t of Atlantic salmon and rainbow trout died in farms after a freshwater release from a hydroelectric plant spread the bloom through the brackish surface layer of the fjord [12](https://doi.org/10.1139/f91-272).
+    - Toxic blooms recurred in later years. In 2007 a bloom killed 135 t of caged fish [28](https://doi.org/10.1111/j.1752-1688.2009.00386.x).
 - **Norway 2025:** first farm affected by the northern Norway bloom, with *Phaeocystis pouchetii* and *C. leadbeateri* in water samples [11](https://pmc.ncbi.nlm.nih.gov/articles/PMC13331527/).
 - **British Columbia and Puget Sound:** *H. akashiwo* blooms recur yearly since the 1960s, with US$2 to 6 million per event [19](https://repository.library.noaa.gov/view/noaa/71988/noaa_71988_DS1.pdf).
 - **New Zealand 2010:** about 200 t of Chinook salmon died in Queen Charlotte Sound (*P. verruculosa*). Moving the pens to a bloom-free site saw surviving fish recover [13](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9147682/).
@@ -121,7 +122,7 @@ tags:
 
 - Largest recorded event: 2019, northern Norway, about 14,500 t [9](https://www.sciencedirect.com/science/article/pii/S1568988322001159).
 - Repeat events in 1991, 2019 and 2025 in the north [9](https://www.sciencedirect.com/science/article/pii/S1568988322001159) [11](https://pmc.ncbi.nlm.nih.gov/articles/PMC13331527/).
-- Brackish-water *P. parvum* blooms in Sandsfjord (south-west) since 1989 [12](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10302719/).
+- Brackish-water *P. parvum* blooms in Sandsfjord (south-west) since 1989 [12](https://doi.org/10.1139/f91-272) [28](https://doi.org/10.1111/j.1752-1688.2009.00386.x).
 
 #### Other regions
 
@@ -163,7 +164,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [9] Spatial and biological oceanographic insights into the massive fish-killing bloom of the haptophyte *Chrysochromulina leadbeateri* in northern Norway. *Harmful Algae* (2022). https://www.sciencedirect.com/science/article/pii/S1568988322001159
 [10] Otte, A., et al. (2025). High-resolution multiomics links nutrients and mixotrophy to toxicity in a harmful bloom of the haptophyte *Chrysochromulina leadbeateri*. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12190008/
 [11] Seem, J., et al. (2026). First strike: Description of the events at the first salmon farm affected by the 2025 algal bloom in northern Norway. https://pmc.ncbi.nlm.nih.gov/articles/PMC13331527/
-[12] Sobieraj, J., & Metelski, D. (2023). Insights into toxic *Prymnesium parvum* blooms as a cause of the ecological disaster on the Odra River. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10302719/
+[12] Kaartvedt, S., Johnsen, T. M., Aksnes, D. L., Lie, U., & Svendsen, H. (1991). Occurrence of the toxic phytoflagellate *Prymnesium parvum* and associated fish mortality in a Norwegian fjord system. *Canadian Journal of Fisheries and Aquatic Sciences*, 48(12), 2316–2323. https://doi.org/10.1139/f91-272
 [13] Rolton, A., et al. (2022). Effects of harmful algal blooms on fish and shellfish species: A case study of New Zealand in a changing environment. *Toxins*. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9147682/
 [14] Prego, R., et al. (2023). Oceanographical context of the first bloom of the silicoflagellate *Octactis speculum* recorded to cause salmon mortality in a Galician ria. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10467100/
 [15] Mehdizadeh Allaf, M., & Trick, C. G. (2023). Insights into cellular localization and environmental influences on the toxicity of marine fish-killing flagellate, *Heterosigma akashiwo*. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10299462/
@@ -179,3 +180,4 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [25] Protocols for monitoring harmful algal blooms for sustainable aquaculture and coastal fisheries in Chile. https://pmc.ncbi.nlm.nih.gov/articles/PMC7589761/
 [26] Díaz, P. A., et al. (2025). Unveiling the 2017 *Karenia* bloom in NW Chilean Patagonia by integrating remote sensing and field data. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12654718/
 [27] Madaro, A., et al. (2025). Clinical presentation and pathological effects of a hydrozoan bloom on farmed Atlantic salmon. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12368256/
+[28] Johnsen, T. M., Eikrem, W., Olseng, C. D., Tollefsen, K. E., & Bjerknes, V. (2010). *Prymnesium parvum*: The Norwegian experience. *Journal of the American Water Resources Association*, 46(1), 6–13. https://doi.org/10.1111/j.1752-1688.2009.00386.x
