@@ -100,14 +100,23 @@ tags:
     - About 39,942 t of salmon lost, roughly 12% of Chilean production, with losses above US$800 million [1](https://www.nature.com/articles/s41598-018-19461-4) [2](https://www.sciencedirect.com/science/article/abs/pii/S0048969720379146) [3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10458688/).
 - **Chile 2021, *H. akashiwo*, Comau fjord:**
     - Ten farms affected, about 6,000 t of salmon lost, with 70,000 to 210,000 cells per mL [4](https://i-mar.cl/wp-content/uploads/2023/01/2023_Diaz_etal_STOTEN.pdf).
-- **Norway 2019, *C. leadbeateri*:**
-    - Most devastating fish-killing bloom recorded in Norway, in Nordland and Troms (May to June).
-    - About 14,500 t of farmed salmon lost, with losses up to 2.4 billion NOK (about US$220 million).
-    - A cold-water ribotype caused both the 1991 and 2019 blooms [9](https://www.sciencedirect.com/science/article/pii/S1568988322001159) [22](https://www.sciencedirect.com/science/article/pii/S1568988324001422).
+- **Norway 1988, *Chrysochromulina polylepis* (now *Prymnesium polylepis*), Skagerrak:**
+    - Ecosystem-disruptive bloom in the Kattegat and Skagerrak [29](https://doi.org/10.1016/j.hal.2021.101989).
+    - The first fish deaths were seen at a farm near Arendal on 13 May. About 800 t of farmed fish were lost, less than 1% of Norwegian production that year [30](https://www.uio.no/forskning/forskningsnytt/apollon/artikler/1998/algeoppblomstring.html).
 - **Norway 1989, *P. parvum*, Sandsfjord:**
     - About 750 t of Atlantic salmon and rainbow trout died in farms after a freshwater release from a hydroelectric plant spread the bloom through the brackish surface layer of the fjord [12](https://doi.org/10.1139/f91-272).
     - Toxic blooms recurred in later years. In 2007 a bloom killed 135 t of caged fish [28](https://doi.org/10.1111/j.1752-1688.2009.00386.x).
-- **Norway 2025:** first farm affected by the northern Norway bloom, with *Phaeocystis pouchetii* and *C. leadbeateri* in water samples [11](https://pmc.ncbi.nlm.nih.gov/articles/PMC13331527/).
+- **Norway since 1998, *Pseudochattonella*, Skagerrak and North Sea:**
+    - First bloom in 1998, followed by recurrent spring blooms that killed farmed fish in some years [29](https://doi.org/10.1016/j.hal.2021.101989) [31](https://doi.org/10.1111/j.1529-8817.2007.00390.x).
+    - Spring 2025: a bloom of up to 10 million cells per litre caused high mortality on the Danish west coast and drifted towards southern Norway, without reaching fish-killing concentrations there [33](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025).
+- **Norway 2019, *C. leadbeateri*, Nordland and Troms:**
+    - Most harmful algal event ever recorded in the region (May to June) [9](https://www.sciencedirect.com/science/article/pii/S1568988322001159).
+    - About 8 million fish died, around 13,500 t worth 2.1 billion NOK [32](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019). Another study puts the loss at 14,500 t [22](https://www.sciencedirect.com/science/article/pii/S1568988324001422).
+    - Most of the first farms hit lost the majority of their fish. Moving fish out of the bloom area as fast as possible probably saved many [32](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019).
+    - A cold-water ribotype caused both the 1991 and 2019 blooms [22](https://www.sciencedirect.com/science/article/pii/S1568988324001422).
+- **Norway 2025, *C. leadbeateri* and *Phaeocystis*, northern Norway:**
+    - Bloom from late April to the end of May, with peak mortality on 10 to 12 May and about 2 million dead fish [33](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025).
+    - *Phaeocystis pouchetii* and *C. leadbeateri* were found in water samples at the first farm affected [11](https://pmc.ncbi.nlm.nih.gov/articles/PMC13331527/).
 - **British Columbia and Puget Sound:** *H. akashiwo* blooms recur yearly since the 1960s, with US$2 to 6 million per event [19](https://repository.library.noaa.gov/view/noaa/71988/noaa_71988_DS1.pdf).
 - **New Zealand 2010:** about 200 t of Chinook salmon died in Queen Charlotte Sound (*P. verruculosa*). Moving the pens to a bloom-free site saw surviving fish recover [13](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9147682/).
 - **Scotland 2001:** *K. mikimotoi* killed about 500,000 salmon in Shetland [17](https://pmc.ncbi.nlm.nih.gov/articles/PMC11768604/).
@@ -127,9 +136,12 @@ tags:
 
 #### Norway
 
-- Largest recorded event: 2019, northern Norway, about 14,500 t [9](https://www.sciencedirect.com/science/article/pii/S1568988322001159).
+- Main fish-killing genera in Norway: *Chrysochromulina*, *Prymnesium*, *Pseudochattonella* (as *Verrucophora*) and *Karenia* [32](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019).
+- Largest recorded event: 2019, northern Norway, about 8 million fish [32](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019).
 - Repeat events in 1991, 2019 and 2025 in the north [9](https://www.sciencedirect.com/science/article/pii/S1568988322001159) [11](https://pmc.ncbi.nlm.nih.gov/articles/PMC13331527/).
 - Brackish-water *P. parvum* blooms in Sandsfjord (south-west) since 1989 [12](https://doi.org/10.1139/f91-272) [28](https://doi.org/10.1111/j.1752-1688.2009.00386.x).
+- South coast: *C. polylepis* in 1988 [30](https://www.uio.no/forskning/forskningsnytt/apollon/artikler/1998/algeoppblomstring.html) and recurrent *Pseudochattonella* blooms since 1998 [29](https://doi.org/10.1016/j.hal.2021.101989).
+- In the 2025 national survey, fish health personnel ranked algae as the seventh most important health problem in farmed salmon (of 38), a clear increase from 2024. 23% of respondents reported algae as a cause of mortality [33](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025).
 
 #### Other regions
 
@@ -190,3 +202,8 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [26] Díaz, P. A., et al. (2025). Unveiling the 2017 *Karenia* bloom in NW Chilean Patagonia by integrating remote sensing and field data. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12654718/
 [27] Madaro, A., et al. (2025). Clinical presentation and pathological effects of a hydrozoan bloom on farmed Atlantic salmon. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12368256/
 [28] Johnsen, T. M., Eikrem, W., Olseng, C. D., Tollefsen, K. E., & Bjerknes, V. (2010). *Prymnesium parvum*: The Norwegian experience. *Journal of the American Water Resources Association*, 46(1), 6–13. https://doi.org/10.1111/j.1752-1688.2009.00386.x
+[29] Karlson, B., Andersen, P., Arneborg, L., Cembella, A., Eikrem, W., John, U., West, J. J., Klemm, K., Kobos, J., Lehtinen, S., Lundholm, N., Mazur-Marzec, H., Naustvoll, L., Poelman, M., Provoost, P., De Rijcke, M., & Suikkanen, S. (2021). Harmful algal blooms and their effects in coastal seas of Northern Europe. *Harmful Algae*, 102, 101989. https://doi.org/10.1016/j.hal.2021.101989
+[30] Paasche, E. (1998, February 1). Den store algeoppblomstringen: Et tiårsminne. *Apollon*, University of Oslo. https://www.uio.no/forskning/forskningsnytt/apollon/artikler/1998/algeoppblomstring.html
+[31] Edvardsen, B., Eikrem, W., Shalchian-Tabrizi, K., Riisberg, I., Johnsen, G., Naustvoll, L., & Throndsen, J. (2007). *Verrucophora farcimen* gen. et sp. nov. (Dictyochophyceae, Heterokonta): A bloom-forming ichthyotoxic flagellate from the Skagerrak, Norway. *Journal of Phycology*, 43(5), 1054–1070. https://doi.org/10.1111/j.1529-8817.2007.00390.x
+[32] Sommerset, I., Walde, C. S., Bang Jensen, B., Bornø, G., Haukaas, A., & Brun, E. (Eds.). (2020). *The health situation in Norwegian aquaculture 2019* (Report 5b/2020). Norwegian Veterinary Institute. https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019
+[33] Moldal, T., Wiik-Nielsen, J., Oliveira, V. H. S., Svendsen, J. C., & Sommerset, I. (Eds.). (2026). *Norwegian fish health report 2025* (Report 5b/2025). Norwegian Veterinary Institute. https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025
