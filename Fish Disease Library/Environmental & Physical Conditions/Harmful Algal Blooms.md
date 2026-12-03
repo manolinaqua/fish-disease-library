@@ -297,7 +297,7 @@ tags:
 
 ## Conclusion
 
-*No data currently available. Want to edit this section? [Start here](https://github.com/manolinaqua/fish-disease-library/blob/main/CONTRIBUTING.md).*
+Harmful algal blooms are a non-infectious but recurring cause of acute mass mortality in farmed salmon. The largest events killed millions of fish within days, in Chile in 2016 and in northern Norway in 2019.[1](https://www.nature.com/articles/s41598-018-19461-4)[32](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019) Microalgae harm fish through toxins, mechanical gill damage, increased water viscosity or oxygen depletion, so the same cell count can mean very different risks depending on the species.[35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf) There is no treatment. The response is operational: stop feeding, move the fish or lower the nets away from the bloom, and harvest early. How quickly farms act shapes the losses.[11](https://pmc.ncbi.nlm.nih.gov/articles/PMC13331527/)[28](https://doi.org/10.1111/j.1752-1688.2009.00386.x)[32](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019) Cell counts are still the basis of early warning, but they often fail to predict mortality. Ways to measure toxins such as leadbeaterin-1, and how damaging the water is to gills, are being developed (see Latest Research Findings).[33](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025) Drought and heat waves intensified by climate change favour these blooms,[3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10458688/) so monitoring, site selection and contingency plans remain the main tools farms have.
 
 ### Call to Action
 
