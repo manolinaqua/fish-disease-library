@@ -7,10 +7,34 @@ aliases:
   - FAN
   - Floraciones algales nocivas
 category: Environmental & Physical
-description: Harmful algal blooms (HABs) are among the largest causes of acute mass mortality in marine salmonid farming. Learn about the main fish-killing species, clinical signs, causes, diagnosis, mitigation and case studies from Chile, Norway and other regions.
+description: Harmful algal blooms (HABs) are among the largest causes of acute mass mortality in farmed salmon. Learn about the main fish-killing microalgae, such as Pseudochattonella, Heterosigma akashiwo, Chrysochromulina leadbeateri and Alexandrium catenella, with their harm thresholds, clinical signs, diagnosis, mitigation and case studies from Chile, Norway and other countries.
 tags:
   - HarmfulAlgalBlooms
   - EnvironmentalConditions
+  - Microalgae
+  - Heterosigma
+  - HeterosigmaAkashiwo
+  - Pseudochattonella
+  - PseudochattonellaVerruculosa
+  - Karenia
+  - KareniaMikimotoi
+  - Karlodinium
+  - Cochlodinium
+  - Alexandrium
+  - AlexandriumCatenella
+  - Chrysochromulina
+  - ChrysochromulinaLeadbeateri
+  - Prymnesium
+  - PrymnesiumParvum
+  - PrymnesiumPolylepis
+  - Phaeocystis
+  - Leptocylindrus
+  - LeptocylindrusMinimus
+  - Sundstroemia
+  - Chaetoceros
+  - Thalassiosira
+  - Lepidodinium
+  - Octactis
   - Salmonids
   - Salmon
   - AtlanticSalmon
@@ -24,6 +48,7 @@ tags:
   - UnitedStates
   - NewZealand
   - Spain
+  - Denmark
 ---
 ## Overview
 
