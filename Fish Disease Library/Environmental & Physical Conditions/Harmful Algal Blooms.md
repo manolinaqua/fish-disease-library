@@ -137,41 +137,50 @@ tags:
 
 ### Case Studies
 
-- **Chile 2002 and 2009, *Alexandrium catenella*:** blooms killed salmon over a wide area of southern Chile [34](https://doi.org/10.1016/j.hal.2018.05.004).
-- **Chile 2016, *Pseudochattonella* cf. *verruculosa*:**
+**Chile**
+
+- **2002 and 2009, *Alexandrium catenella*:** blooms killed salmon over a wide area of southern Chile [34](https://doi.org/10.1016/j.hal.2018.05.004).
+- **2016, *Pseudochattonella* cf. *verruculosa*:**
     - Worst farmed fish-killing HAB on record, in Los Lagos (Reloncaví Sound).
     - High densities of *A. catenella* occurred at the same time. Mortality reached 27 million salmon and trout [34](https://doi.org/10.1016/j.hal.2018.05.004).
     - About 39,942 t of salmon lost, roughly 12% of Chilean production, with losses above US$800 million [1](https://www.nature.com/articles/s41598-018-19461-4) [2](https://www.sciencedirect.com/science/article/abs/pii/S0048969720379146) [3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10458688/).
-- **Chile 2021, *H. akashiwo*, Comau fjord:**
+- **2017, *Karenia* spp., Gulf of Penas:** bloom in north-western Patagonia, tracked with satellite and field data [26](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12654718/).
+- **2021, *H. akashiwo*, Comau fjord:**
     - Ten farms affected, about 6,000 t of salmon lost, with 70,000 to 210,000 cells per mL [4](https://i-mar.cl/wp-content/uploads/2023/01/2023_Diaz_etal_STOTEN.pdf). Sernapesca recorded 4,512 t [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf).
-- **Chile 2021, Aysén:** blooms of *Leptocylindrus danicus*, *L. minimus*, *P.* cf. *verruculosa* and *Rhizosolenia setigera* killed about 2,900 t of salmon [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf).
-- **Chile 2026, *H. akashiwo*, Reloncaví Sound:**
+- **2021, Aysén:** blooms of *Leptocylindrus danicus*, *L. minimus*, *P.* cf. *verruculosa* and *Rhizosolenia setigera* killed about 2,900 t of salmon [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf).
+- **2026, *H. akashiwo*, Reloncaví Sound:**
     - Present from March. By 8 April, 11 farms had activated their HAB contingency plans.
     - Sernapesca authorised moving fish to other farms, harvests and longer holding at collection centres [36](https://www.sernapesca.cl/noticias/sernapesca-se-reune-con-el-sector-salmonero-para-coordinar-acciones-ante-contingencias-por-floraciones-algales/).
-- **Chile 2026, *L. minimus*, Magallanes:**
+- **2026, *L. minimus*, Magallanes:**
     - A bloom above the reference harm limit hit two farms (Taraba 7 and 8) in October [37](https://www.sernapesca.cl/noticias/sernapesca-informo-activacion-de-planes-de-contingencia-por-floracion-algal-nociva-en-la-region-de-magallanes/).
     - 917.79 t of fish died. Sernapesca authorised early harvest to limit further losses [38](https://www.sernapesca.cl/noticias/sernapesca-informo-el-termino-de-la-contingencia-de-mortalidades-masivas-por-fan-en-magallanes/).
-- **Norway 1988, *Chrysochromulina polylepis* (now *Prymnesium polylepis*), Skagerrak:**
+
+**Norway**
+
+- **1988, *Chrysochromulina polylepis* (now *Prymnesium polylepis*), Skagerrak:**
     - Ecosystem-disruptive bloom in the Kattegat and Skagerrak [29](https://doi.org/10.1016/j.hal.2021.101989).
     - The first fish deaths were seen at a farm near Arendal on 13 May. About 800 t of farmed fish were lost, less than 1% of Norwegian production that year [30](https://www.uio.no/forskning/forskningsnytt/apollon/artikler/1998/algeoppblomstring.html).
-- **Norway 1989, *P. parvum*, Sandsfjord:**
+- **1989, *P. parvum*, Sandsfjord:**
     - About 750 t of Atlantic salmon and rainbow trout died in farms after a freshwater release from a hydroelectric plant spread the bloom through the brackish surface layer of the fjord [12](https://doi.org/10.1139/f91-272).
     - Toxic blooms recurred in later years. In 2007 a bloom killed 135 t of caged fish [28](https://doi.org/10.1111/j.1752-1688.2009.00386.x).
-- **Norway since 1998, *Pseudochattonella*, Skagerrak and North Sea:**
+- **Since 1998, *Pseudochattonella*, Skagerrak and North Sea:**
     - First bloom in 1998, followed by recurrent spring blooms that killed farmed fish in some years [29](https://doi.org/10.1016/j.hal.2021.101989) [31](https://doi.org/10.1111/j.1529-8817.2007.00390.x).
     - Spring 2025: a bloom of up to 10 million cells per litre caused high mortality on the Danish west coast and drifted towards southern Norway, without reaching fish-killing concentrations there [33](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025).
-- **Norway 2019, *C. leadbeateri*, Nordland and Troms:**
+- **2019, *C. leadbeateri*, Nordland and Troms:**
     - Most harmful algal event ever recorded in the region (May to June) [9](https://www.sciencedirect.com/science/article/pii/S1568988322001159).
     - About 8 million fish died, around 13,500 t worth 2.1 billion NOK [32](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019). Another study puts the loss at 14,500 t [22](https://www.sciencedirect.com/science/article/pii/S1568988324001422).
     - Most of the first farms hit lost the majority of their fish. Moving fish out of the bloom area as fast as possible probably saved many [32](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019).
     - A cold-water ribotype caused both the 1991 and 2019 blooms [22](https://www.sciencedirect.com/science/article/pii/S1568988324001422).
-- **Norway 2025, *C. leadbeateri* and *Phaeocystis*, northern Norway:**
+- **2025, *C. leadbeateri* and *Phaeocystis*, northern Norway:**
     - Bloom from late April to the end of May, with peak mortality on 10 to 12 May and about 2 million dead fish [33](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025).
     - *Phaeocystis pouchetii* and *C. leadbeateri* were found in water samples at the first farm affected [11](https://pmc.ncbi.nlm.nih.gov/articles/PMC13331527/).
-- **British Columbia and Puget Sound:** *H. akashiwo* blooms recur yearly since the 1960s, with US$2 to 6 million per event [19](https://repository.library.noaa.gov/view/noaa/71988/noaa_71988_DS1.pdf).
-- **New Zealand 2010:** about 200 t of Chinook salmon died in Queen Charlotte Sound (*P. verruculosa*). Moving the pens to a bloom-free site saw surviving fish recover [13](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9147682/).
-- **Scotland 2001:** *K. mikimotoi* killed about 500,000 salmon in Shetland [17](https://pmc.ncbi.nlm.nih.gov/articles/PMC11768604/).
-- **Galicia, Spain:** first *O. speculum* bloom recorded to cause salmon mortality [14](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10467100/).
+
+**Other countries**
+
+- **Canada and United States, *H. akashiwo*, British Columbia and Puget Sound:** blooms have recurred yearly since the 1960s, with US$2 to 6 million per event [19](https://repository.library.noaa.gov/view/noaa/71988/noaa_71988_DS1.pdf).
+- **New Zealand 2010, *P. verruculosa*, Queen Charlotte Sound:** about 200 t of Chinook salmon died. Moving the pens to a bloom-free site saw surviving fish recover [13](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9147682/).
+- **Scotland 2001, *K. mikimotoi*, Shetland:** the bloom killed about 500,000 salmon [17](https://pmc.ncbi.nlm.nih.gov/articles/PMC11768604/).
+- **Spain, *O. speculum*, Galicia:** first bloom of this species recorded to cause salmon mortality [14](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10467100/).
 
 ## Data Insights
 
@@ -184,20 +193,20 @@ tags:
 - Main ichthyotoxic species: *P. verruculosa*, *H. akashiwo*, *Karenia* spp. [3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10458688/).
 - Also affecting farms: *Leptocylindrus minimus* and *Alexandrium catenella*, with lower mortality [3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10458688/).
 - Fish kills in Patagonia were first reported after the salmon industry began in 1982 [6](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10892511/).
-- Recent events: 2017 *Karenia* (Gulf of Penas) [26](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12654718/), 2021 *H. akashiwo* (Comau) [4](https://i-mar.cl/wp-content/uploads/2023/01/2023_Diaz_etal_STOTEN.pdf), 2026 *H. akashiwo* (Reloncaví) [36](https://www.sernapesca.cl/noticias/sernapesca-se-reune-con-el-sector-salmonero-para-coordinar-acciones-ante-contingencias-por-floraciones-algales/) and *L. minimus* (Magallanes) [38](https://www.sernapesca.cl/noticias/sernapesca-informo-el-termino-de-la-contingencia-de-mortalidades-masivas-por-fan-en-magallanes/).
 
 #### Norway
 
 - Main fish-killing genera in Norway: *Chrysochromulina*, *Prymnesium*, *Pseudochattonella* (as *Verrucophora*) and *Karenia* [32](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019).
 - Largest recorded event: 2019, northern Norway, about 8 million fish [32](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019).
-- Repeat events in 1991, 2019 and 2025 in the north [9](https://www.sciencedirect.com/science/article/pii/S1568988322001159) [11](https://pmc.ncbi.nlm.nih.gov/articles/PMC13331527/).
-- Brackish-water *P. parvum* blooms in Sandsfjord (south-west) since 1989 [12](https://doi.org/10.1139/f91-272) [28](https://doi.org/10.1111/j.1752-1688.2009.00386.x).
-- South coast: *C. polylepis* in 1988 [30](https://www.uio.no/forskning/forskningsnytt/apollon/artikler/1998/algeoppblomstring.html) and recurrent *Pseudochattonella* blooms since 1998 [29](https://doi.org/10.1016/j.hal.2021.101989).
+- Recurring bloom areas: the north (1991, 2019, 2025) [22](https://www.sciencedirect.com/science/article/pii/S1568988324001422) [32](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019) [33](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025), the Skagerrak coast in the south (1988 and *Pseudochattonella* since 1998) [29](https://doi.org/10.1016/j.hal.2021.101989) [30](https://www.uio.no/forskning/forskningsnytt/apollon/artikler/1998/algeoppblomstring.html), and Sandsfjord in the south-west (*P. parvum* since 1989) [12](https://doi.org/10.1139/f91-272) [28](https://doi.org/10.1111/j.1752-1688.2009.00386.x).
 - In the 2025 national survey, fish health personnel ranked algae as the seventh most important health problem in farmed salmon (of 38), a clear increase from 2024. 23% of respondents reported algae as a cause of mortality [33](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025).
 
-#### Other regions
+#### Other Countries (Canada, United States, Scotland, New Zealand, Spain)
 
-- British Columbia, New Zealand, Scotland and Galicia: see Case Studies.
+- **Canada and United States:** recurring *H. akashiwo* blooms in British Columbia and Puget Sound cost US$2 to 6 million per event [19](https://repository.library.noaa.gov/view/noaa/71988/noaa_71988_DS1.pdf).
+- **Scotland:** Shetland has the highest combined HAB risk for salmon farming in Scotland [17](https://pmc.ncbi.nlm.nih.gov/articles/PMC11768604/).
+- **New Zealand:** a *P. verruculosa* bloom killed about 200 t of Chinook salmon in 2010 [13](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9147682/).
+- **Spain:** the first salmon mortality caused by *O. speculum* was recorded in Galicia [14](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10467100/).
 
 ## Research and References
 
