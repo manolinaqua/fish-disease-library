@@ -44,16 +44,22 @@ tags:
 
 ### Common Signs
 
+- **Behavioural signs:**
+    - Abnormal swimming, gasping at the surface, faster breathing, poor appetite, morbidity and mortality [32](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019).
+    - At the first farm hit in 2025, appetite dropped and the water looked milky two days before mortality began. Affected fish then crowded lethargically near the surface, did not flee from stimuli and lost balance, while fish deeper in the cage looked healthier but stressed [11](https://pmc.ncbi.nlm.nih.gov/articles/PMC13331527/).
 - **In the water and cages:**
     - Sudden mortality, often within hours to days of the bloom reaching the site, with floating carcasses [15](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10299462/).
+    - In 2019, affected farms saw a short period of abnormal behaviour followed by acute high mortality, described as a "rain" of dead fish [32](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019).
 - **At necropsy:**
     - Gills are the most affected organ, with tissue damage and circulatory disorders (Chile 2016) [1](https://www.nature.com/articles/s41598-018-19461-4).
     - Skin lesions, mucus on the gill surface and signs of asphyxiation (*H. akashiwo*) [15](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10299462/).
     - Gill irritation (*O. speculum*, Galicia) [14](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10467100/).
+    - *C. leadbeateri* and *Phaeocystis pouchetii* (2025): excess gill mucus and multifocal petechial haemorrhages, pale thickened lamellae in some fish, mottled liver and blood-tinged fluid in the pericardial and abdominal cavities. Piscine orthoreovirus could not be ruled out as a cause of the last two findings [11](https://pmc.ncbi.nlm.nih.gov/articles/PMC13331527/).
 - **Mechanism of death:**
     - Not fully understood. For *P. verruculosa* in Chile 2016 the mechanism is unknown [1](https://www.nature.com/articles/s41598-018-19461-4).
     - *H. akashiwo*: likely high levels of polyunsaturated fatty acids (PUFA) at dense cell concentrations, combined with reactive oxygen species (ROS) [5](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9504362/). Another study found ROS were not the main cause of ichthyotoxicity [16](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6072012/).
     - In New Zealand, hypoxia was considered the primary cause in a *P. verruculosa* event, with inconclusive pathology [13](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9147682/).
+    - *Phaeocystis*: colonies form a gel-like mass that acts as a mechanical barrier and irritant to the gills [11](https://pmc.ncbi.nlm.nih.gov/articles/PMC13331527/).
     - Mechanical damage: diatoms with sharp spines can injure the gills, causing excess mucus and, in the worst cases, suffocation [32](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019).
     - *C. concavicornis* can kill fish at as few as 5 cells per mL. At lower densities it stresses salmon, increases gill goblet cells and depletes blood leucocytes [39](https://doi.org/10.1139/f94-248).
     - Oxygen depletion: very dense blooms can lower dissolved oxygen, often near the end of the bloom as the algae decompose, or at night [32](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019).
@@ -98,13 +104,13 @@ tags:
 | *Leptocylindrus danicus* | Diatom | >2500 | 2021 Aysén [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf) | No record | No record |
 | *Sundstroemia setigera* (ex *Rhizosolenia setigera*) | Diatom | >500 | 2021 Aysén [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf) | No record | No record |
 | *Chaetoceros* spp. | Diatom | Not listed | No record | Gill injury at very high densities [32](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019) | *C. concavicornis* lethal from 5 cells per mL in experiments [39](https://doi.org/10.1139/f94-248) |
+| *Phaeocystis pouchetii* | Haptophyte | Not listed | No record | 2025, with *C. leadbeateri*; gel-like colonies clog and irritate the gills [11](https://pmc.ncbi.nlm.nih.gov/articles/PMC13331527/) | No record |
 | **Increased water viscosity** | | | | | |
 | *Thalassiosira pseudonana* | Diatom | >3000 | On regulatory list [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf) | No record | No record |
 | **Oxygen depletion** | | | | | |
 | *Lepidodinium chlorophorum* | Dinoflagellate | >2000 | On regulatory list [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf) | No record | No record |
 | **Mechanism not established** | | | | | |
 | *Prymnesium polylepis* (syn. *Chrysochromulina polylepis*) | Haptophyte | Not listed | No record | Skagerrak 1988 [30](https://www.uio.no/forskning/forskningsnytt/apollon/artikler/1998/algeoppblomstring.html) | No record |
-| *Phaeocystis pouchetii* | Haptophyte | Not listed | No record | 2025, with *C. leadbeateri* [11](https://pmc.ncbi.nlm.nih.gov/articles/PMC13331527/) | No record |
 | *Octactis speculum* | Dictyochophyte | Not listed | No record | No record | Spain (Galicia), gill irritation [14](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10467100/) |
 
 - "No record": no event found in the sources used for this chapter. "Not listed": not on Chile's regulatory list.
@@ -118,7 +124,10 @@ tags:
     - Daily water sampling and phytoplankton counts are the usual early warning on farms [20](https://www.globalseafood.org/advocate/ca-technology-protect-salmon-farms-from-harmful-algal-blooms/).
     - Chile has dedicated HAB monitoring protocols [25](https://pmc.ncbi.nlm.nih.gov/articles/PMC7589761/).
 - **Remote sensing:** Sentinel-2 and Sentinel-3 satellite data were used to monitor blooms in southern Chile [7](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7544481/) [26](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12654718/).
-- **Histopathology:** gill examination (Chile 2016) [1](https://www.nature.com/articles/s41598-018-19461-4).
+- **Histopathology:**
+    - Ichthyotoxic blooms: in 2025, gills showed necrosis, mucous cell proliferation, inflammation, epithelial proliferation with partly fused lamellae and multifocal lamellar haemorrhages. Some livers showed hepatocyte vacuolisation, possibly from algal toxins [11](https://pmc.ncbi.nlm.nih.gov/articles/PMC13331527/). In Chile 2016, gills showed tissue damage and circulatory disorders [1](https://www.nature.com/articles/s41598-018-19461-4).
+    - Mechanical diatoms: *C. concavicornis* flattened the microridges of the gill lamellae and increased goblet cells [39](https://doi.org/10.1139/f94-248).
+    - Acute blooms can kill fish without visible lesions, so a lack of gill pathology does not rule out a HAB. Chronic gill changes from earlier problems can appear alongside the acute ones [11](https://pmc.ncbi.nlm.nih.gov/articles/PMC13331527/).
 - **Differential diagnosis:**
     - Jellyfish and hydrozoan blooms also cause gill damage and mortality in Norwegian farms [27](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12368256/).
     - Secondary bacterial disease such as tenacibaculosis can accompany a bloom [8](https://www.tandfonline.com/doi/abs/10.1080/08997659.2017.1339643).
@@ -128,11 +137,17 @@ tags:
 
 - **No treatment** for affected fish. Management is operational.
 - **Operational responses:** feed withdrawal, minimising handling and stress, early harvest, relocating fish to another site [21](https://doi.org/10.3390/w17131980).
+    - Feed withdrawal lowers metabolic rate and oxygen demand. At the first farm hit in 2025 it was the first measure, followed by removing lice skirts to improve water flow and then emergency harvest [11](https://pmc.ncbi.nlm.nih.gov/articles/PMC13331527/).
+    - In Sandsfjord in 2007, lowering the nets to 10 m below the brackish bloom layer and stopping feeding let the fish survive, despite substantial weight loss [28](https://doi.org/10.1111/j.1752-1688.2009.00386.x).
 - **Chile 2016:** only delayed seeding of juveniles and towing cages to sanctuary sites were effective [1](https://www.nature.com/articles/s41598-018-19461-4).
 - **Physical barriers:**
     - Skirts, upwelling and bubble curtains worked at some sites in Canada but failed on Chilean and Irish sites [21](https://doi.org/10.3390/w17131980).
     - Deep cages with semi-permeable skirts (55 m deep, skirt to 10 m) have been used with variable results [20](https://www.globalseafood.org/advocate/ca-technology-protect-salmon-farms-from-harmful-algal-blooms/).
 - **Clay flocculation** is a physical method to contain active blooms [21](https://doi.org/10.3390/w17131980).
+- **Chemical and clay inactivation (laboratory tests on Chilean species):**
+    - Chlorine dioxide was not effective at practical doses.
+    - Hydrogen peroxide inactivated the algae at 50 ppm but also sharply reduced the viability of fish gill cells.
+    - Modified clays removed algal cells but acidified the water, and their efficiency in the field varies widely [40](https://www.subpesca.cl/fipa/613/articles-116781_informe_final.pdf).
 - **Site selection and forecasting:** risk assessment for Scottish farms identified Shetland as the highest combined HAB risk area [17](https://pmc.ncbi.nlm.nih.gov/articles/PMC11768604/).
 
 ### Case Studies
@@ -274,3 +289,4 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [37] Servicio Nacional de Pesca y Acuicultura. (2026, October 8). *Sernapesca informó activación de planes de contingencia por floración algal nociva en la región de Magallanes*. Sernapesca. https://www.sernapesca.cl/noticias/sernapesca-informo-activacion-de-planes-de-contingencia-por-floracion-algal-nociva-en-la-region-de-magallanes/
 [38] Servicio Nacional de Pesca y Acuicultura. (2026, October 14). *Sernapesca informó el término de la contingencia de mortalidades masivas por FAN en Magallanes*. Sernapesca. https://www.sernapesca.cl/noticias/sernapesca-informo-el-termino-de-la-contingencia-de-mortalidades-masivas-por-fan-en-magallanes/
 [39] Yang, C. Z., & Albright, L. J. (1994). The harmful phytoplankter *Chaetoceros concavicornis* causes high mortalities and leucopenia in chinook salmon (*Oncorhynchus tshawytscha*) and coho salmon (*O. kisutch*). *Canadian Journal of Fisheries and Aquatic Sciences*, 51(11), 2493–2500. https://doi.org/10.1139/f94-248
+[40] Mardones, J., Paredes, J., Flores, A., Pinto, M. A., Leal, P., Norambuena, L., & Salgado, P. (2022). *Validación de técnica de inactivación de las principales microalgas causantes de FAN* (Informe final, Proyecto FIPA 2020-08). Instituto de Fomento Pesquero. https://www.subpesca.cl/fipa/613/articles-116781_informe_final.pdf
