@@ -85,6 +85,7 @@ tags:
     - *H. akashiwo*: likely high levels of polyunsaturated fatty acids (PUFA) at dense cell concentrations, combined with reactive oxygen species (ROS) [5](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9504362/). Another study found ROS were not the main cause of ichthyotoxicity [16](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6072012/).
     - In New Zealand, hypoxia was considered the primary cause in a *P. verruculosa* event, with inconclusive pathology [13](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9147682/).
     - *Phaeocystis*: colonies form a gel-like mass that acts as a mechanical barrier and irritant to the gills [11](https://pmc.ncbi.nlm.nih.gov/articles/PMC13331527/).
+    - *C. leadbeateri*: produces leadbeaterins, a new family of polyketide toxins that were detected in water samples from the 2019 bloom [24](https://doi.org/10.1016/j.hal.2024.102681).
     - Mechanical damage: diatoms with sharp spines can injure the gills, causing excess mucus and, in the worst cases, suffocation [32](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019).
     - *C. concavicornis* can kill fish at as few as 5 cells per mL. At lower densities it stresses salmon, increases gill goblet cells and depletes blood leucocytes [39](https://doi.org/10.1139/f94-248).
     - Oxygen depletion: very dense blooms can lower dissolved oxygen, often near the end of the bloom as the algae decompose, or at night [32](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019).
@@ -184,7 +185,7 @@ tags:
     - Worst farmed fish-killing HAB on record, in Los Lagos (Reloncaví Sound).
     - High densities of *A. catenella* occurred at the same time. Mortality reached 27 million salmon and trout [34](https://doi.org/10.1016/j.hal.2018.05.004).
     - About 39,942 t of salmon lost, roughly 12% of Chilean production, with losses above US$800 million [1](https://www.nature.com/articles/s41598-018-19461-4) [2](https://www.sciencedirect.com/science/article/abs/pii/S0048969720379146) [3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10458688/).
-- **2017, *Karenia* spp., Gulf of Penas:** bloom in north-western Patagonia, tracked with satellite and field data [26](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12654718/).
+- **2017, *Karenia* spp., Gulf of Penas:** the bloom killed about 170,000 salmon (worth about US$390,000) and was tracked with satellite and field data [26](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12654718/).
 - **2021, *H. akashiwo*, Comau fjord:**
     - Ten farms affected, about 6,000 t of salmon lost, with 70,000 to 210,000 cells per mL [4](https://i-mar.cl/wp-content/uploads/2023/01/2023_Diaz_etal_STOTEN.pdf). Sernapesca recorded 4,512 t [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf).
 - **2021, Aysén:** blooms of *Leptocylindrus danicus*, *L. minimus*, *P.* cf. *verruculosa* and *Rhizosolenia setigera* killed about 2,900 t of salmon [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf).
@@ -252,10 +253,47 @@ tags:
 
 ### Latest Research Findings
 
-- **Nutrients and toxicity:** multi-omics of a *C. leadbeateri* bloom links nutrient depletion and mixotrophy to toxin production [10](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12190008/).
-- **Toxin nature:** characterisation of the microalgal toxins from *C. leadbeateri* blooms in northern Norwegian fjords (preprint) [24](https://www.biorxiv.org/content/10.1101/2024.02.08.576530.full.pdf).
-- **Recurrence and climate:** review of bloom recurrence in Chilean fjords [3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10458688/).
-- **Remote sensing:** satellite and field data to detect *Karenia* blooms in Patagonia [26](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12654718/).
+1. **"Structure elucidation of leadbeaterin-1, an ichthyotoxin associated with fish-killing blooms of *Chrysochromulina leadbeateri* in Northern Norwegian fjords"**  
+    Authors: Wang, X., Solhaug, A., Garrido, B. C., Mudge, E. M., Fon, M., Andersen, A. J. C., Samdal, I. A., Edvardsen, B., Gotfredsen, C. H., Hansen, P. J., Miles, C. O., & Larsen, T. O.  
+    Reference: Wang, X., Solhaug, A., Garrido, B. C., Mudge, E. M., Fon, M., Andersen, A. J. C., Samdal, I. A., Edvardsen, B., Gotfredsen, C. H., Hansen, P. J., Miles, C. O., & Larsen, T. O. (2026). Structure elucidation of leadbeaterin-1, an ichthyotoxin associated with fish-killing blooms of *Chrysochromulina leadbeateri* in Northern Norwegian fjords. *Harmful Algae*, *156*, 103104. https://doi.org/10.1016/j.hal.2026.103104  
+    Key findings: The structure of leadbeaterin-1, the main toxin of *C. leadbeateri*, was solved. It is related to karlotoxins and was highly toxic to rainbow trout and Atlantic salmon gill cell lines. A quantitative standard now allows the toxin to be measured precisely, including in seawater around farms.  
+    [Link to study](https://doi.org/10.1016/j.hal.2026.103104)
+
+2. **"Waterborne gill-toxic potency as an effect-based endpoint for monitoring fish-killing harmful algal blooms"**  
+    Authors: Mardones, J. I.  
+    Reference: Mardones, J. I. (2026). Waterborne gill-toxic potency as an effect-based endpoint for monitoring fish-killing harmful algal blooms. *Discover Ecology*, *2*(1), 28. https://doi.org/10.1007/s44396-026-00045-w  
+    Key findings: Cell counts often fail to predict fish kills: blooms at similar high densities had very different mortality outcomes. The author proposes monitoring the water's capacity to damage gill cells, using standardised gill-cell assays and chemical analysis. The framework still needs validation before it can support regulatory decisions.  
+    [Link to study](https://doi.org/10.1007/s44396-026-00045-w)
+
+3. **"Uncovering the diversity of microalgal harmful species in Chile through multidisciplinary characterization"**  
+    Authors: Paredes-Mella, J., Aguiar Juárez, D., Flores-Leñero, A., Fuenzalida, G., Norambuena, L., Mardones, J. I., Maulén, J., Krock, B., Espinoza-González, O., & Guzmán, L.  
+    Reference: Paredes-Mella, J., Aguiar Juárez, D., Flores-Leñero, A., Fuenzalida, G., Norambuena, L., Mardones, J. I., Maulén, J., Krock, B., Espinoza-González, O., & Guzmán, L. (2026). Uncovering the diversity of microalgal harmful species in Chile through multidisciplinary characterization. *Marine Pollution Bulletin*, *225*, 119252. https://doi.org/10.1016/j.marpolbul.2026.119252  
+    Key findings: First records in Chilean waters of *Karlodinium veneficum*, *Takayama helix*, *Gymnodinium aureolum*, *Biecheleria cincta* and the diatom *Thalassiosira pseudonana*. *K. veneficum* was the most toxic to gill cells. Small, athecate species are often overlooked and should be added to routine monitoring.  
+    [Link to study](https://doi.org/10.1016/j.marpolbul.2026.119252)
+
+4. **"Unveiling the 2017 *Karenia* bloom in NW Chilean Patagonia by integrating remote sensing and field data"**  
+    Authors: Díaz, P. A., Gormaz, R., Aguayo, P., Pérez-Santos, I., Saldías, G. S., Figueroa, R. I., Fernández, P. A., Álvarez, G., Rodríguez-Villegas, C., Schwerter, C., Cassis, D., Vera, R., & Conca, C.  
+    Reference: Díaz, P. A., Gormaz, R., Aguayo, P., Pérez-Santos, I., Saldías, G. S., Figueroa, R. I., Fernández, P. A., Álvarez, G., Rodríguez-Villegas, C., Schwerter, C., Cassis, D., Vera, R., & Conca, C. (2025). Unveiling the 2017 *Karenia* bloom in NW Chilean Patagonia by integrating remote sensing and field data. *Microorganisms*, *13*(11), 2440. https://doi.org/10.3390/microorganisms13112440  
+    Key findings: A classification model based on Sentinel-3 satellite images distinguished bloom from non-bloom areas with 83% agreement with field data. Satellite tools can support early detection of HABs in remote areas.  
+    [Link to study](https://doi.org/10.3390/microorganisms13112440)
+
+5. **"High-resolution multiomics links nutrients and mixotrophy to toxicity in a harmful bloom of the haptophyte *Chrysochromulina leadbeateri*"**  
+    Authors: Otte, A., Wohlrab, S., Moritz, F., Müller, C., Janouškovec, J., Michálek, J., Cembella, A., Voss, D., Wang, X., Tebben, J., Larsen, T. O., Edvardsen, B., Schmitt-Kopplin, P., & John, U.  
+    Reference: Otte, A., Wohlrab, S., Moritz, F., Müller, C., Janouškovec, J., Michálek, J., Cembella, A., Voss, D., Wang, X., Tebben, J., Larsen, T. O., Edvardsen, B., Schmitt-Kopplin, P., & John, U. (2025). High-resolution multiomics links nutrients and mixotrophy to toxicity in a harmful bloom of the haptophyte *Chrysochromulina leadbeateri*. *Science Advances*, *11*(26), eadv3390. https://doi.org/10.1126/sciadv.adv3390  
+    Key findings: Leadbeaterin-1 was identified in the bloom. Depletion of nitrogen and phosphate was linked to mixotrophy (feeding on other organisms) and to higher expression of toxin-related genes.  
+    [Link to study](https://doi.org/10.1126/sciadv.adv3390)
+
+6. **"Toxic algal bloom recurrence in the era of global change: Lessons from the Chilean Patagonian fjords"**  
+    Authors: Díaz, P. A., & Figueroa, R. I.  
+    Reference: Díaz, P. A., & Figueroa, R. I. (2023). Toxic algal bloom recurrence in the era of global change: Lessons from the Chilean Patagonian fjords. *Microorganisms*, *11*(8), 1874. https://doi.org/10.3390/microorganisms11081874  
+    Key findings: *A. catenella*, *P. verruculosa* and *H. akashiwo* have expanded their range, recurrence and virulence in Patagonian fjords. Drought and heat waves, intensified by climate change, create ideal conditions for these blooms.  
+    [Link to study](https://doi.org/10.3390/microorganisms11081874)
+
+7. **"Quantifying harmful algal bloom thresholds for farmed salmon in southern Chile"**  
+    Authors: Montes, R. M., Rojas, X., Artacho, P., Tello, A., & Quiñones, R. A.  
+    Reference: Montes, R. M., Rojas, X., Artacho, P., Tello, A., & Quiñones, R. A. (2018). Quantifying harmful algal bloom thresholds for farmed salmon in southern Chile. *Harmful Algae*, *77*, 55–65. https://doi.org/10.1016/j.hal.2018.05.004  
+    Key findings: Using farm data from 1989 to 2016, abnormal salmon behaviour became likely at about 397 cells per mL of *A. catenella* and below 1 cell per mL of *P.* cf. *verruculosa*. Behaviour changes were linked to later mortality.  
+    [Link to study](https://doi.org/10.1016/j.hal.2018.05.004)
 
 ## Conclusion
 
@@ -298,7 +336,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [21] A review of harmful algal blooms: Causes, effects, monitoring, and prevention methods. *Water* (2025). https://doi.org/10.3390/w17131980
 [22] Optimal growth conditions of the haptophyte *Chrysochromulina leadbeateri* causing massive fish mortality in northern Norway. *Harmful Algae* (2024). https://www.sciencedirect.com/science/article/pii/S1568988324001422
 [23] Perceived global increase in algal blooms is attributable to intensified monitoring and emerging bloom impacts. *Communications Earth & Environment* (2021). https://www.nature.com/articles/s43247-021-00178-8
-[24] Insights into the nature of the microalgal toxins from the *Chrysochromulina leadbeateri* blooms in northern Norwegian fjords. bioRxiv (2024). https://www.biorxiv.org/content/10.1101/2024.02.08.576530.full.pdf
+[24] Wang, X., Fon, M., Andersen, A. J. C., Solhaug, A., Ingebrigtsen, R. A., Samdal, I. A., Uhlig, S., Miles, C. O., Edvardsen, B., & Larsen, T. O. (2024). Insights into the nature of ichthyotoxins from the *Chrysochromulina leadbeateri* blooms in Northern Norwegian fjords. *Harmful Algae*, 137, 102681. https://doi.org/10.1016/j.hal.2024.102681
 [25] Protocols for monitoring harmful algal blooms for sustainable aquaculture and coastal fisheries in Chile. https://pmc.ncbi.nlm.nih.gov/articles/PMC7589761/
 [26] Díaz, P. A., et al. (2025). Unveiling the 2017 *Karenia* bloom in NW Chilean Patagonia by integrating remote sensing and field data. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12654718/
 [27] Madaro, A., et al. (2025). Clinical presentation and pathological effects of a hydrozoan bloom on farmed Atlantic salmon. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12368256/
