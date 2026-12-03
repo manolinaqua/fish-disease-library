@@ -63,7 +63,7 @@ tags:
 
 ### Causes of Harmful Algal Blooms
 
-- **Non-infectious.** The cause is exposure to ichthyotoxic microalgae at sufficient cell density.
+- **Non-infectious.** The cause is exposure to harmful microalgae at sufficient cell density, which harm fish through toxins, gill damage or oxygen depletion.
 - **Climate and oceanography:**
     - Chile 2016: strong El Niño, higher surface temperature and reduced freshwater input weakened fjord stratification and brought saline, nutrient-rich water [1](https://www.nature.com/articles/s41598-018-19461-4).
     - Chile 2021: second driest year in seven decades, with less freshwater inflow into the fjords [4](https://i-mar.cl/wp-content/uploads/2023/01/2023_Diaz_etal_STOTEN.pdf).
@@ -76,6 +76,41 @@ tags:
     - A Chilean study suggests organic nitrogen excreted by farmed fish could favour mixotrophic species such as *Karenia*. This is one of several hypotheses listed, not an established finding [6](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10892511/).
     - In Scotland, farmed salmon biomass had no significant effect on cell abundance of *Karenia mikimotoi*, *Alexandrium*, *Dinophysis* and *Pseudo-nitzschia* [18](https://www.sciencedirect.com/science/article/pii/S1568988323001385?via=ihub).
 - **Perceived global increase:** partly explained by intensified monitoring and emerging bloom impacts [23](https://www.nature.com/articles/s43247-021-00178-8).
+
+**Main harmful species, grouped by mechanism of harm:**
+
+| Species | Group | Harm limit in Chile (cells/mL) [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf) | Chile | Norway | Other countries |
+| --- | --- | --- | --- | --- | --- |
+| **Ichthyotoxic** | | | | | |
+| *Heterosigma akashiwo* | Raphidophyte | >20 | 2021 Comau [4](https://i-mar.cl/wp-content/uploads/2023/01/2023_Diaz_etal_STOTEN.pdf), 2026 Reloncaví [36](https://www.sernapesca.cl/noticias/sernapesca-se-reune-con-el-sector-salmonero-para-coordinar-acciones-ante-contingencias-por-floraciones-algales/) | No record | Canada and United States, yearly [19](https://repository.library.noaa.gov/view/noaa/71988/noaa_71988_DS1.pdf) |
+| *Pseudochattonella* cf. *verruculosa* | Dictyochophyte | >50 | 2016 Los Lagos [1](https://www.nature.com/articles/s41598-018-19461-4), 2021 Aysén [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf) | No record | New Zealand 2010 [13](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9147682/) |
+| *Pseudochattonella* spp. | Dictyochophyte | >40 | On regulatory list [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf) | Skagerrak, recurrent since 1998 [29](https://doi.org/10.1016/j.hal.2021.101989) | Denmark 2025 [33](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025) |
+| *Pseudochattonella farcimen* | Dictyochophyte | Not listed | No record | Described from the 2001 Skagerrak bloom [31](https://doi.org/10.1111/j.1529-8817.2007.00390.x) | No record |
+| *Karenia* spp. | Dinoflagellate | >40 | 2017 Gulf of Penas [26](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12654718/) | Among the main problem genera [32](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019) | No record |
+| *Karenia mikimotoi* | Dinoflagellate | >40 | On regulatory list [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf) | No record | Scotland 2001 [17](https://pmc.ncbi.nlm.nih.gov/articles/PMC11768604/) |
+| *Karlodinium* cf. *australe* | Dinoflagellate | >500 | On regulatory list [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf) | No record | No record |
+| *Cochlodinium polykrikoides* | Dinoflagellate | >50 | On regulatory list [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf) | No record | No record |
+| *Alexandrium catenella* | Dinoflagellate | >300 | 2002, 2009 and 2016 [34](https://doi.org/10.1016/j.hal.2018.05.004) | Shellfish toxins on the west coast [29](https://doi.org/10.1016/j.hal.2021.101989) | No record |
+| *Chrysochromulina leadbeateri* | Haptophyte | Not listed | No record | 1991 [22](https://www.sciencedirect.com/science/article/pii/S1568988324001422), 2019 [32](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019), 2025 [33](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025) | No record |
+| *Prymnesium parvum* | Haptophyte | Not listed | No record | Sandsfjord 1989 [12](https://doi.org/10.1139/f91-272), 2007 [28](https://doi.org/10.1111/j.1752-1688.2009.00386.x) | No record |
+| **Physical gill damage** | | | | | |
+| *Leptocylindrus minimus* | Diatom | >2000 | 2021 Aysén [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf), 2026 Magallanes [37](https://www.sernapesca.cl/noticias/sernapesca-informo-activacion-de-planes-de-contingencia-por-floracion-algal-nociva-en-la-region-de-magallanes/) | No record | No record |
+| *Leptocylindrus danicus* | Diatom | >2500 | 2021 Aysén [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf) | No record | No record |
+| *Sundstroemia setigera* (ex *Rhizosolenia setigera*) | Diatom | >500 | 2021 Aysén [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf) | No record | No record |
+| *Chaetoceros* spp. | Diatom | Not listed | No record | Gill injury at very high densities [32](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2020/fish-health-report-2019) | *C. concavicornis* lethal from 5 cells per mL in experiments [39](https://doi.org/10.1139/f94-248) |
+| **Increased water viscosity** | | | | | |
+| *Thalassiosira pseudonana* | Diatom | >3000 | On regulatory list [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf) | No record | No record |
+| **Oxygen depletion** | | | | | |
+| *Lepidodinium chlorophorum* | Dinoflagellate | >2000 | On regulatory list [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf) | No record | No record |
+| **Mechanism not established** | | | | | |
+| *Prymnesium polylepis* (syn. *Chrysochromulina polylepis*) | Haptophyte | Not listed | No record | Skagerrak 1988 [30](https://www.uio.no/forskning/forskningsnytt/apollon/artikler/1998/algeoppblomstring.html) | No record |
+| *Phaeocystis pouchetii* | Haptophyte | Not listed | No record | 2025, with *C. leadbeateri* [11](https://pmc.ncbi.nlm.nih.gov/articles/PMC13331527/) | No record |
+| *Octactis speculum* | Dictyochophyte | Not listed | No record | No record | Spain (Galicia), gill irritation [14](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10467100/) |
+
+- "No record": no event found in the sources used for this chapter. "Not listed": not on Chile's regulatory list.
+- Chilean farms must report daily to Sernapesca once ichthyotoxic species reach 1 cell per mL [35](https://www.sernapesca.cl/app/uploads/2024/10/Res_Ex_02200-2024_Pre_Alerta.pdf).
+- Field data from southern Chile suggest salmon behaviour changes below some regulatory limits: about 397 cells per mL for *A. catenella*, and below 1 cell per mL for *P.* cf. *verruculosa*, more so at 11 °C [34](https://doi.org/10.1016/j.hal.2018.05.004).
+- Norway has no official cell-density thresholds. Cell counts match fish mortality poorly, partly because *C. leadbeateri* is hard to tell apart from related species by light microscopy [33](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025).
 
 ### Diagnosis
 
