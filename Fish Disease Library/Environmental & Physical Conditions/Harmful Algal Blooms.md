@@ -147,7 +147,7 @@ tags:
 ### Diagnosis
 
 - **Monitoring and cell counts:**
-    - Daily water sampling and phytoplankton counts are the usual early warning on farms [20](https://www.globalseafood.org/advocate/ca-technology-protect-salmon-farms-from-harmful-algal-blooms/).
+    - Many farms still rely on manual water sampling and microscopic analysis to detect blooms [20](https://www.globalseafood.org/advocate/ca-technology-protect-salmon-farms-from-harmful-algal-blooms/).
     - Chile has dedicated HAB monitoring protocols [25](https://pmc.ncbi.nlm.nih.gov/articles/PMC7589761/).
 - **Remote sensing:** Sentinel-2 and Sentinel-3 satellite data were used to monitor blooms in southern Chile [7](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7544481/) [26](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12654718/).
 - **Histopathology:**
@@ -168,7 +168,6 @@ tags:
 - **Chile 2016:** only delayed seeding of juveniles and towing cages to sanctuary sites were effective [1](https://www.nature.com/articles/s41598-018-19461-4).
 - **Physical barriers:**
     - Skirts, upwelling and bubble curtains worked at some sites in Canada but failed on Chilean and Irish sites [21](https://doi.org/10.3390/w17131980).
-    - Deep cages with semi-permeable skirts (55 m deep, skirt to 10 m) have been used with variable results [20](https://www.globalseafood.org/advocate/ca-technology-protect-salmon-farms-from-harmful-algal-blooms/).
 - **Clay flocculation** is a physical method to contain active blooms [21](https://doi.org/10.3390/w17131980).
 - **Chemical and clay inactivation (laboratory tests on Chilean species):**
     - Chlorine dioxide was not effective at practical doses.
@@ -305,7 +304,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 
 ---
 
-**Last Modified:** 2026-12-01
+**Last Modified:** 2026-12-03
 
 ##### Other Environmental & Physical Conditions
 [[Gas Bubble Disease]]
