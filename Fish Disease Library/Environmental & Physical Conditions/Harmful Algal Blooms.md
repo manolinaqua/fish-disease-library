@@ -307,7 +307,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 
 ##### Other Environmental & Physical Conditions
 [[Gas Bubble Disease]]
-[[Hemorrhagic Diathesis]]
+[[Haemorrhagic smolt syndrome (HSS)]]
 [[Nephrocalcinosis]]
 
 **Citations:**
