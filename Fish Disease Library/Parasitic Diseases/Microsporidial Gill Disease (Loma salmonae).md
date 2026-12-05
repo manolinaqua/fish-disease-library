@@ -30,9 +30,28 @@ Essentially all *Oncorhynchus* species are susceptible, and infections occur in 
 ## Clinical Signs of Microsporidial Gill Disease (*Loma salmonae*)
 
 ### Common Signs
-<!-- Bullets grouped in bold, e.g. **Physical Signs:**, **Behavioural Signs:** -->
+
+**Gill Signs:**
+- Spore-filled xenomas in the gills, mostly inside blood vessels: the filament arteries, the central venous sinusoids and the blood channels of the lamellae [4](https://doi.org/10.3354/dao048125).
+- Severe inflammation of the gills (proliferative branchitis) after the xenomas rupture [1](https://doi.org/10.1017/S1466252307001223), with inflammation of the blood vessel walls (vasculitis) [2](https://doi.org/10.14411/fp.2005.009) and blood clots (thrombosis) in acute lesions [11](https://doi.org/10.1016/j.fsi.2006.04.001).
+
+**Other Organs:**
+- In severe cases xenomas also form in the pseudobranch, the arteries, the heart (bulbus arteriosus), the choroid gland of the eye and the kidney [10](https://doi.org/10.1111/j.1365-2761.1984.tb00926.x).
+
+**Behavioural and Production Signs:**
+- Respiratory distress, secondary infections and high mortality [1](https://doi.org/10.1017/S1466252307001223).
+- Slower growth. In rainbow trout, growth slowed from week 4 after exposure, when gill lesions formed around rupturing xenomas, and recovered before the infection had cleared [9](https://doi.org/10.1046/j.1365-2761.1998.00112.x).
+- In an outbreak in juvenile hatchery Chinook salmon in Alaska, 10% of the population died. Severe infections may impair swimming [10](https://doi.org/10.1111/j.1365-2761.1984.tb00926.x).
 
 ### Causes of Microsporidial Gill Disease (*Loma salmonae*)
+
+**Transmission:** *L. salmonae* passes directly from fish to fish when fish eat spores or infected tissue [2](https://doi.org/10.14411/fp.2005.009). Healthy fish kept with infected fish become infected from spores released by live fish [12](https://doi.org/10.3354/dao033151). Spores released into the blood when xenomas rupture may also reinfect the same fish [2](https://doi.org/10.14411/fp.2005.009) [12](https://doi.org/10.3354/dao033151). Salinity does not affect the infection [4](https://doi.org/10.3354/dao048125).
+
+**Life cycle in the fish:** The spore infects a cell in the intestine. The parasite then moves to the heart for a two-week multiplication phase, and is carried to the gills by macrophages. There it forms a spore-filled xenoma inside the endothelial and pillar cells of the gill blood vessels [1](https://doi.org/10.1017/S1466252307001223). Xenomas can be seen by histology 4 to 6 weeks after exposure [2](https://doi.org/10.14411/fp.2005.009).
+
+**Risk factors:**
+- **Temperature:** the optimal temperature is 15 to 17 °C [2](https://doi.org/10.14411/fp.2005.009). Below 9 °C or above 20 °C the life cycle stops before spores form, and no xenomas develop [13](https://doi.org/10.1046/j.1365-2761.2000.00222.x).
+- **Host and husbandry:** host species, strain and size, how long healthy fish are in contact with infected fish, and water flow all affect transmission [1](https://doi.org/10.1017/S1466252307001223).
 
 ### Diagnosis
 
@@ -89,3 +108,13 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [7] Brown, A. M. V., Kent, M. L., & Adamson, M. L. (2010). Low genetic variation in the salmon and trout parasite *Loma salmonae* (Microsporidia) supports marine transmission and clarifies species boundaries. *Diseases of Aquatic Organisms*, *91*(1), 35–46. https://doi.org/10.3354/dao02246
 
 [8] Cho, H.-S., Song, H.-H., Lee, S.-B., Jeon, C. H., & Kim, J.-H. (2026). First molecular confirmation of *Loma salmonae* in farmed rainbow trout (*Oncorhynchus mykiss*) in Korea, with histopathological characterization. *Microorganisms*, *14*(10), 2260. https://doi.org/10.3390/microorganisms14102260
+
+[9] Speare, D. J., Daley, J., Markham, R. J. F., Sheppard, J., Beaman, H. J., & Sanchez, J. G. (1998). *Loma salmonae*-associated growth rate suppression in rainbow trout, *Oncorhynchus mykiss* (Walbaum), occurs during early onset xenoma dissolution as determined by in situ hybridization and immunohistochemistry. *Journal of Fish Diseases*, *21*(5), 345–354. https://doi.org/10.1046/j.1365-2761.1998.00112.x
+
+[10] Hauck, A. K. (1984). A mortality and associated tissue reactions of chinook salmon, *Oncorhynchus tshawytscha* (Walbaum), caused by the microsporidan *Loma* sp. *Journal of Fish Diseases*, *7*(3), 217–229. https://doi.org/10.1111/j.1365-2761.1984.tb00926.x
+
+[11] Lovy, J., Wright, G. M., & Speare, D. J. (2007). Ultrastructural examination of the host inflammatory response within gills of netpen reared chinook salmon (*Oncorhynchus tshawytscha*) with microsporidial gill disease. *Fish & Shellfish Immunology*, *22*(1–2), 131–149. https://doi.org/10.1016/j.fsi.2006.04.001
+
+[12] Shaw, R. W., Kent, M. L., & Adamson, M. L. (1998). Modes of transmission of *Loma salmonae* (Microsporidia). *Diseases of Aquatic Organisms*, *33*, 151–156. https://doi.org/10.3354/dao033151
+
+[13] Sanchez, J. G., Speare, D. J., & Markham, R. J. F. (2000). Normal and aberrant tissue distribution of *Loma salmonae* (Microspora) within rainbow trout, *Oncorhynchus mykiss* (Walbaum), following experimental infection at water temperatures within and outside of the xenoma-expression temperature boundaries. *Journal of Fish Diseases*, *23*(4), 235–242. https://doi.org/10.1046/j.1365-2761.2000.00222.x
