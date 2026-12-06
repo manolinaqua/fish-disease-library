@@ -123,16 +123,43 @@ Essentially all *Oncorhynchus* species are susceptible, and infections occur in 
 ## Research and References
 
 ### Latest Research Findings
-<!-- Numbered list. Per entry: bold title, Authors:, Reference: (APA), [Link to study](url) -->
+
+Recent studies on *L. salmonae* have looked at its spread to new regions, its place among the pathogens of Pacific salmon, and how xenomas form and trigger inflammation:
+
+1. **"First Molecular Confirmation of *Loma salmonae* in Farmed Rainbow Trout (*Oncorhynchus mykiss*) in Korea, with Histopathological Characterization"**  
+    Authors: Cho, H.-S., Song, H.-H., Lee, S.-B., Jeon, C. H., & Kim, J.-H.  
+    Reference: Cho, H.-S., Song, H.-H., Lee, S.-B., Jeon, C. H., & Kim, J.-H. (2026). First molecular confirmation of *Loma salmonae* in farmed rainbow trout (*Oncorhynchus mykiss*) in Korea, with histopathological characterization. *Microorganisms*, *14*(10), 2260.  
+    Key findings: Gill xenomas were found in 8 of 73 farmed rainbow trout at 2 of 5 farms, without clinical disease. The parasite's gene sequences were identical to reference isolates from North America and Chile in the region analysed. The authors recommend PCR-based surveillance, since microscopy alone likely underestimates infection.  
+    [Link to study](https://doi.org/10.3390/microorganisms14102260)
+
+2. **"Review of Major and Minor Pathogens of Adult Pacific Salmon (*Oncorhynchus* spp.) in Freshwater in the Pacific Northwest of North America"**  
+    Authors: Polley, T. M., Ferguson, J. A., Hickey, N., Jones, S. R. M., Choudhury, A., Foott, J. S., & Kent, M. L.  
+    Reference: Polley, T. M., Ferguson, J. A., Hickey, N., Jones, S. R. M., Choudhury, A., Foott, J. S., & Kent, M. L. (2026). Review of major and minor pathogens of adult Pacific salmon (*Oncorhynchus* spp.) in freshwater in the Pacific Northwest of North America. *Pathogens*, *15*(1), 87.  
+    Key findings: *L. salmonae* is classed as a minor pathogen of adult Pacific salmon in freshwater, common in juvenile *Oncorhynchus* throughout the region. Heavy infections with extensive tissue reaction are most notable in Chinook and coho salmon reared in seawater net pens.  
+    [Link to study](https://doi.org/10.3390/pathogens15010087)
+
+3. **"Development of the microsporidian parasite, *Loma salmonae*, in a rainbow trout gill epithelial cell line (RTG-1): evidence of xenoma development *in vitro*"**  
+    Authors: McConnachie, S. H., Sheppard, J., Wright, G. M., & Speare, D. J.  
+    Reference: McConnachie, S. H., Sheppard, J., Wright, G. M., & Speare, D. J. (2015). Development of the microsporidian parasite, *Loma salmonae*, in a rainbow trout gill epithelial cell line (RTG-1): evidence of xenoma development *in vitro*. *Parasitology*, *142*(2), 326–331.  
+    Key findings: *L. salmonae* formed xenoma-like structures and increased in spore numbers over 4 weeks in a rainbow trout gill cell line. This gives a laboratory model for studying how xenomas develop without infecting live fish.  
+    [Link to study](https://doi.org/10.1017/S0031182014001620)
+
+4. **"Immunohistochemical localization of inflammatory cells and cell cycle proteins in the gills of *Loma salmonae* infected rainbow trout (*Oncorhynchus mykiss*)"**  
+    Authors: Powell, M. D., Yousaf, M. N., Rasmussen, K. J., Köllner, B., Zou, J., Secombes, C., & Speare, D. J.  
+    Reference: Powell, M. D., Yousaf, M. N., Rasmussen, K. J., Köllner, B., Zou, J., Secombes, C., & Speare, D. J. (2014). Immunohistochemical localization of inflammatory cells and cell cycle proteins in the gills of *Loma salmonae* infected rainbow trout (*Oncorhynchus mykiss*). *Fish & Shellfish Immunology*, *40*(1), 91–98.  
+    Key findings: The gill hyperplasia that follows xenoma rupture showed many dividing cells, more cell death, granulocyte infiltration and a marked infiltration of CD8+ T cells. This points to a strong cytotoxic immune response once spores are released.  
+    [Link to study](https://doi.org/10.1016/j.fsi.2014.06.004)
 
 ## Conclusion
+
+Microsporidial gill disease is a parasitic gill disease of Pacific salmon and trout. Chinook and coho salmon in seawater net pens are the most severely affected. *L. salmonae* spreads directly between fish, completes its life cycle only between about 9 and 20 °C, and does the most damage when its gill xenomas rupture. No drug is approved for food fish, so control relies on biosecurity, and recovered fish are protected for up to a year. In Chile, national surveillance reports the parasite every year, mostly in rainbow trout and, since 2024, increasingly in Atlantic salmon in Aysén, although Atlantic salmon could not be infected in experimental studies. Whether these detections cause disease is not yet known.
 
 ### Call to Action
 For more information on managing fish diseases and enhancing fish health, subscribe to our [newsletter](https://content.manolinaqua.com/manolin-newsletter-sign-up) and follow our latest research updates.
 
 ---
 
-**Last Modified:** 2026-12-03
+**Last Modified:** 2026-12-06
 
 ##### Other Parasitic Diseases
 [[Amoebic Gill Disease (AGD)]]
