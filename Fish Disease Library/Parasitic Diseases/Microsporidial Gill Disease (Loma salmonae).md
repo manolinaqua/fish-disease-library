@@ -15,6 +15,10 @@ tags:
   - ChinookSalmon
   - CohoSalmon
   - RainbowTrout
+  - Chile
+  - Canada
+  - UnitedStates
+  - SouthKorea
   - ParasiticDiseases
 ---
 ## Overview
@@ -73,13 +77,48 @@ Essentially all *Oncorhynchus* species are susceptible, and infections occur in 
 - **Vaccines:** in experimental studies, whole-spore vaccines given by intraperitoneal injection reduced xenomas in rainbow trout by 80 to 91% [17](https://doi.org/10.1128/CVI.00365-07) [18](https://doi.org/10.1128/CVI.00340-13).
 
 ### Case Studies
-<!-- Include **Lessons Learned:** where relevant -->
+
+**Real-World Examples**
+
+- **Notable Outbreaks:**
+    - **Alaska, United States (1980):** At Fort Richardson Hatchery, Anchorage, an epizootic of *Loma* sp. killed 10% of 337,869 juvenile Chinook salmon. Xenomas were found in the gills, arteries, heart, pseudobranch, choroid gland and kidney [10](https://doi.org/10.1111/j.1365-2761.1984.tb00926.x).
+    - **Vancouver Island, Canada (1987):** In hatchery coho salmon smolts, 28% of fish had gill cysts, with up to 84 cysts per fish, but the gill tissue reaction was minimal [6](https://doi.org/10.1139/z87-114).
+    - **Net-pen Chinook salmon:** Moribund Chinook salmon from a commercial aquaculture site had many stages of the parasite in their gills, suggesting chronic exposure, with severe inflammation around ruptured xenomas [11](https://doi.org/10.1016/j.fsi.2006.04.001).
+    - **South Korea (2025 to 2026):** Xenomas were found in 11% (8 of 73) of farmed rainbow trout at 2 of 5 farms. The fish showed no clinical signs or mortality, and the farmers had not noticed the infection [8](https://doi.org/10.3390/microorganisms14102260).
+
+- **Lessons Learned:** The same parasite can cause mortality in Chinook salmon [10](https://doi.org/10.1111/j.1365-2761.1984.tb00926.x) and go unnoticed in rainbow trout. Because infections can be subclinical, PCR-based surveillance is likely to find more infected fish than microscopy [8](https://doi.org/10.3390/microorganisms14102260).
 
 ## Data Insights
 
 ### Disease Impact by Country
 
-#### <Country>
+#### Chile
+
+- **National Surveillance:** *L. salmonae* is reported every year in Sernapesca's passive surveillance of endemic agents, based on laboratory reports with a positive diagnosis. Number of positive reports by species [19](https://www.sernapesca.cl/app/uploads/2024/09/Informe-Sanitario-ANO-2023.pdf) [20](https://www.sernapesca.cl/app/uploads/2025/07/Informe-Situacion-Sanitaria-Salmonicultura-Ano-2024V-V2.pdf) [21](https://www.sernapesca.cl/app/uploads/2026/03/Informe-Situacion-Sanitaria-Salmonicultura-Ano-2025.pdf):
+
+| Year | Atlantic salmon | Coho salmon | Rainbow trout | Total |
+|---|---|---|---|---|
+| 2023 | 3 | 10 | 75 | 88 |
+| 2024 | 23 | 0 | 38 | 61 |
+| 2025 | 142 | 4 | 113 | 259 |
+
+- **Freshwater:** detected every year from Biobío to Los Lagos, mostly in rainbow trout [19](https://www.sernapesca.cl/app/uploads/2024/09/Informe-Sanitario-ANO-2023.pdf) [20](https://www.sernapesca.cl/app/uploads/2025/07/Informe-Situacion-Sanitaria-Salmonicultura-Ano-2024V-V2.pdf) [21](https://www.sernapesca.cl/app/uploads/2026/03/Informe-Situacion-Sanitaria-Salmonicultura-Ano-2025.pdf).
+- **Seawater:** the rise in 2025 came mostly from marine farms in Aysén, with 195 positive reports (119 in Atlantic salmon and 76 in rainbow trout) [21](https://www.sernapesca.cl/app/uploads/2026/03/Informe-Situacion-Sanitaria-Salmonicultura-Ano-2025.pdf). In coho salmon, the highest count was in 2023, with 7 reports from marine farms in Los Lagos [19](https://www.sernapesca.cl/app/uploads/2024/09/Informe-Sanitario-ANO-2023.pdf).
+- **Atlantic salmon:** the reports in Atlantic salmon contrast with experimental studies, where Atlantic salmon could not be infected [5](https://doi.org/10.3354/dao040131). The reports do not say whether these detections were linked to disease.
+- **Genetics:** *L. salmonae* from a Chilean sea farm showed more genetic variation than samples from anadromous salmon in North America [7](https://doi.org/10.3354/dao02246).
+
+#### Canada
+
+- **History:** first reported in western Canada in 1987, in hatchery coho salmon [6](https://doi.org/10.1139/z87-114). It has since become an emerging parasite for Canadian salmonid aquaculture [1](https://doi.org/10.1017/S1466252307001223), and is a significant cause of economic losses in net-pen Chinook salmon in British Columbia [22](https://doi.org/10.1354/vp.38-5-540).
+- **Wild Fish:** wild Pacific salmon in British Columbia are infected in all freshwater life stages (smolts, prespawning and spawning adults). In smolts, infections were only found by PCR [5](https://doi.org/10.3354/dao040131).
+
+#### United States
+
+- **Distribution:** *L. salmonae* has been found in California, Idaho and Colorado [7](https://doi.org/10.3354/dao02246), and in Alaska, where it caused a hatchery epizootic in Chinook salmon [10](https://doi.org/10.1111/j.1365-2761.1984.tb00926.x).
+
+#### South Korea
+
+- **First Report (2026):** confirmed by PCR and sequencing in farmed rainbow trout at 2 of 5 farms in Gangwon Province, without clinical disease [8](https://doi.org/10.3390/microorganisms14102260).
 
 ## Research and References
 
@@ -143,3 +182,11 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [17] Speare, D. J., Markham, R. J. F., & Guselle, N. J. (2007). Development of an effective whole-spore vaccine to protect against microsporidial gill disease in rainbow trout (*Oncorhynchus mykiss*) by using a low-virulence strain of *Loma salmonae*. *Clinical and Vaccine Immunology*, *14*(12), 1652–1654. https://doi.org/10.1128/CVI.00365-07
 
 [18] Harkness, J. E., Guselle, N. J., & Speare, D. J. (2013). Demonstrated efficacy of a pilot heterologous whole-spore vaccine against microsporidial gill disease in rainbow trout. *Clinical and Vaccine Immunology*, *20*(9), 1483–1484. https://doi.org/10.1128/CVI.00340-13
+
+[19] Servicio Nacional de Pesca y Acuicultura. (2024). *Informe sanitario año 2023*. Sernapesca. https://www.sernapesca.cl/app/uploads/2024/09/Informe-Sanitario-ANO-2023.pdf
+
+[20] Servicio Nacional de Pesca y Acuicultura. (2025). *Informe situación sanitaria salmonicultura año 2024*. Sernapesca. https://www.sernapesca.cl/app/uploads/2025/07/Informe-Situacion-Sanitaria-Salmonicultura-Ano-2024V-V2.pdf
+
+[21] Servicio Nacional de Pesca y Acuicultura. (2026). *Informe situación sanitaria salmonicultura año 2025*. Sernapesca. https://www.sernapesca.cl/app/uploads/2026/03/Informe-Situacion-Sanitaria-Salmonicultura-Ano-2025.pdf
+
+[22] Sánchez, J. G., Speare, D. J., Markham, R. J. F., Wright, G. M., & Kibenge, F. S. B. (2001). Localization of the initial developmental stages of *Loma salmonae* in rainbow trout (*Oncorhynchus mykiss*). *Veterinary Pathology*, *38*(5), 540–546. https://doi.org/10.1354/vp.38-5-540
