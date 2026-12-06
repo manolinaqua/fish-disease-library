@@ -36,11 +36,11 @@ Essentially all *Oncorhynchus* species are susceptible, and infections occur in 
 ### Common Signs
 
 **Gill Signs:**
-- Spore-filled xenomas in the gills, mostly inside blood vessels: the filament arteries, the central venous sinusoids and the blood channels of the lamellae [4](https://doi.org/10.3354/dao048125).
+- Spore-filled xenomas in the gills, mostly inside blood vessels: the filament arteries and central venous sinusoids [4](https://doi.org/10.3354/dao048125) and the blood channels at the base of the lamellae [9](https://doi.org/10.1046/j.1365-2761.1998.00112.x).
 - Severe inflammation of the gills (proliferative branchitis) after the xenomas rupture [1](https://doi.org/10.1017/S1466252307001223), with inflammation of the blood vessel walls (vasculitis) [2](https://doi.org/10.14411/fp.2005.009) and blood clots (thrombosis) in acute lesions [11](https://doi.org/10.1016/j.fsi.2006.04.001).
 
 **Other Organs:**
-- In severe cases xenomas also form in the pseudobranch, the arteries, the heart (bulbus arteriosus), the choroid gland of the eye and the kidney [10](https://doi.org/10.1111/j.1365-2761.1984.tb00926.x).
+- In a severe hatchery outbreak of *Loma* sp. in Chinook salmon, xenomas also formed in the pseudobranch, the arteries, the heart (bulbus arteriosus), the choroid gland of the eye and the kidney [10](https://doi.org/10.1111/j.1365-2761.1984.tb00926.x).
 
 **Behavioural and Production Signs:**
 - Respiratory distress, and secondary infections [1](https://doi.org/10.1017/S1466252307001223).
@@ -72,7 +72,7 @@ Essentially all *Oncorhynchus* species are susceptible, and infections occur in 
 - The fumagillin analogue TNP-470 almost cleared xenomas in Chinook salmon, but caused atrophy of the blood-forming kidney tissue in about half of the treated healthy fish [16](https://doi.org/10.3354/dao034045).
 
 **Prevention:**
-- **Biosecurity:** control relies on biosecurity, broodstock screening, sanitation and prompt removal of infected fish [8](https://doi.org/10.3390/microorganisms14102260). Spores spread between tanks, raceways and net pens through shared water and effluent, and between farms with infected fish or eggs [8](https://doi.org/10.3390/microorganisms14102260).
+- **Biosecurity:** as for other fish microsporidia, control relies on biosecurity, broodstock screening, sanitation and prompt removal of infected fish [8](https://doi.org/10.3390/microorganisms14102260). Spores spread between tanks, raceways and net pens through shared water and effluent, and between farms with infected fish or eggs [8](https://doi.org/10.3390/microorganisms14102260).
 - **Immunity:** fish that recover from infection have strong immunity that can last up to 1 year [2](https://doi.org/10.14411/fp.2005.009).
 - **Vaccines:** in experimental studies, whole-spore vaccines given by intraperitoneal injection reduced xenomas in rainbow trout by 80 to 91% [17](https://doi.org/10.1128/CVI.00365-07) [18](https://doi.org/10.1128/CVI.00340-13).
 
@@ -102,7 +102,7 @@ Essentially all *Oncorhynchus* species are susceptible, and infections occur in 
 | 2024 | 23 | 0 | 38 | 61 |
 | 2025 | 142 | 4 | 113 | 259 |
 
-- **Freshwater:** detected every year from Biobío to Los Lagos, mostly in rainbow trout [19](https://www.sernapesca.cl/app/uploads/2024/09/Informe-Sanitario-ANO-2023.pdf) [20](https://www.sernapesca.cl/app/uploads/2025/07/Informe-Situacion-Sanitaria-Salmonicultura-Ano-2024V-V2.pdf) [21](https://www.sernapesca.cl/app/uploads/2026/03/Informe-Situacion-Sanitaria-Salmonicultura-Ano-2025.pdf).
+- **Freshwater:** detected every year in Biobío and Los Lagos, and in some years in Araucanía and Los Ríos, mostly in rainbow trout [19](https://www.sernapesca.cl/app/uploads/2024/09/Informe-Sanitario-ANO-2023.pdf) [20](https://www.sernapesca.cl/app/uploads/2025/07/Informe-Situacion-Sanitaria-Salmonicultura-Ano-2024V-V2.pdf) [21](https://www.sernapesca.cl/app/uploads/2026/03/Informe-Situacion-Sanitaria-Salmonicultura-Ano-2025.pdf).
 - **Seawater:** the rise in 2025 came mostly from marine farms in Aysén, with 195 positive reports (119 in Atlantic salmon and 76 in rainbow trout) [21](https://www.sernapesca.cl/app/uploads/2026/03/Informe-Situacion-Sanitaria-Salmonicultura-Ano-2025.pdf). In coho salmon, the highest count was in 2023, with 7 reports from marine farms in Los Lagos [19](https://www.sernapesca.cl/app/uploads/2024/09/Informe-Sanitario-ANO-2023.pdf).
 - **Atlantic salmon:** the reports in Atlantic salmon contrast with experimental studies, where Atlantic salmon could not be infected [5](https://doi.org/10.3354/dao040131). The reports do not say whether these detections were linked to disease.
 - **Genetics:** *L. salmonae* from a Chilean sea farm showed more genetic variation than samples from anadromous salmon in North America [7](https://doi.org/10.3354/dao02246).
@@ -114,7 +114,7 @@ Essentially all *Oncorhynchus* species are susceptible, and infections occur in 
 
 #### United States
 
-- **Distribution:** *L. salmonae* has been found in California, Idaho and Colorado [7](https://doi.org/10.3354/dao02246), and in Alaska, where it caused a hatchery epizootic in Chinook salmon [10](https://doi.org/10.1111/j.1365-2761.1984.tb00926.x).
+- **Distribution:** *L. salmonae* has been found in California, Idaho and Colorado [7](https://doi.org/10.3354/dao02246), and a *Loma* sp. caused a hatchery epizootic in Chinook salmon in Alaska [10](https://doi.org/10.1111/j.1365-2761.1984.tb00926.x).
 
 #### South Korea
 
@@ -152,7 +152,7 @@ Recent studies on *L. salmonae* have looked at its spread to new regions, its pl
 
 ## Conclusion
 
-Microsporidial gill disease is a parasitic gill disease of Pacific salmon and trout. Chinook and coho salmon in seawater net pens are the most severely affected. *L. salmonae* spreads directly between fish, completes its life cycle only between about 9 and 20 °C, and does the most damage when its gill xenomas rupture. No drug is approved for food fish, so control relies on biosecurity, and recovered fish are protected for up to a year. In Chile, national surveillance reports the parasite every year, mostly in rainbow trout and, since 2024, increasingly in Atlantic salmon in Aysén, although Atlantic salmon could not be infected in experimental studies. Whether these detections cause disease is not yet known.
+Microsporidial gill disease is a parasitic gill disease of Pacific salmon and trout. Chinook and coho salmon in seawater net pens are the most severely affected. *L. salmonae* spreads directly between fish, completes its life cycle only between about 9 and 20 °C, and does the most damage when its gill xenomas rupture. No drug is approved for food fish, so control relies on biosecurity, and recovered fish are protected for up to a year. In Chile, national surveillance reports the parasite every year. Rainbow trout made up most positive reports in 2023 and 2024, and in 2025 the number rose sharply, mainly in Atlantic salmon and rainbow trout at sea farms in Aysén, although Atlantic salmon could not be infected in experimental studies. Whether these detections cause disease is not yet known.
 
 ### Call to Action
 For more information on managing fish diseases and enhancing fish health, subscribe to our [newsletter](https://content.manolinaqua.com/manolin-newsletter-sign-up) and follow our latest research updates.

@@ -185,6 +185,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 **Tags:** #AmoebicGillDisease, #NeoparamoebaPerurans, #Salmonids, #Salmon, #AtlanticSalmon, #Trout, #RainbowTrout, #Norway, #Scotland, #Tasmania, #Ireland, #ParasiticDiseases, #Parasite
 
 ##### Other Parasitic Diseases
+[[Microsporidial Gill Disease (Loma salmonae)]]
 [[Paranucleospora theridion]]
 [[Parvicapsulosis (Parvicapsula pseudobranchicola)]]
 [[Proliferative Gill Disease]]
