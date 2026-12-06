@@ -25,7 +25,7 @@ Microsporidial gill disease (MGD, also called microsporidial gill disease of sal
 
 Essentially all *Oncorhynchus* species are susceptible, and infections occur in both fresh and salt water [2](https://doi.org/10.14411/fp.2005.009). The most severe infections are seen in Chinook (*O. tshawytscha*) and coho salmon (*O. kisutch*) reared in seawater net pens [3](https://doi.org/10.3390/pathogens15010087). In a direct comparison, Chinook salmon developed 8 to 33 times more xenomas than rainbow trout (*O. mykiss*), with coho salmon in between. Rainbow trout had cleared all visible xenomas by week 9 after exposure, while xenomas were still present in coho and Chinook salmon [4](https://doi.org/10.3354/dao048125). In experimental infections the parasite also infected pink and chum salmon and brown and brook trout, but not Atlantic salmon (*Salmo salar*) or Arctic char (*Salvelinus alpinus*) [5](https://doi.org/10.3354/dao040131).
 
-*L. salmonae* was first reported in western Canada in 1987, in hatchery coho salmon smolts on Vancouver Island, British Columbia [6](https://doi.org/10.1139/z87-114), and has since become an emerging parasite for the Canadian salmonid aquaculture industry [1](https://doi.org/10.1017/S1466252307001223). It is also known from the western United States [7](https://doi.org/10.3354/dao02246), Japan and parts of Europe, and was confirmed for the first time in farmed rainbow trout in Korea in 2026 [8](https://doi.org/10.3390/microorganisms14102260). In Chile it has been found in a sea farm [7](https://doi.org/10.3354/dao02246) and is reported every year by the national surveillance programme (see Data Insights).
+*L. salmonae* was first reported in western Canada in 1987, in hatchery coho salmon smolts on Vancouver Island, British Columbia [6](https://doi.org/10.1139/z87-114), and has since become an emerging parasite for the Canadian salmonid aquaculture industry [1](https://doi.org/10.1017/S1466252307001223). It is also known from the western United States [7](https://doi.org/10.3354/dao02246), Japan and parts of Europe, and was confirmed for the first time in farmed rainbow trout in Korea in 2026 [8](https://doi.org/10.3390/microorganisms14102260). In Chile it has been found in a sea farm [7](https://doi.org/10.3354/dao02246) and is reported every year by the national surveillance programme.
 
 ## Clinical Signs of Microsporidial Gill Disease (*Loma salmonae*)
 
@@ -39,7 +39,7 @@ Essentially all *Oncorhynchus* species are susceptible, and infections occur in 
 - In severe cases xenomas also form in the pseudobranch, the arteries, the heart (bulbus arteriosus), the choroid gland of the eye and the kidney [10](https://doi.org/10.1111/j.1365-2761.1984.tb00926.x).
 
 **Behavioural and Production Signs:**
-- Respiratory distress, secondary infections and high mortality [1](https://doi.org/10.1017/S1466252307001223).
+- Respiratory distress, and secondary infections [1](https://doi.org/10.1017/S1466252307001223).
 - Slower growth. In rainbow trout, growth slowed from week 4 after exposure, when gill lesions formed around rupturing xenomas, and recovered before the infection had cleared [9](https://doi.org/10.1046/j.1365-2761.1998.00112.x).
 - In an outbreak in juvenile hatchery Chinook salmon in Alaska, 10% of the population died. Severe infections may impair swimming [10](https://doi.org/10.1111/j.1365-2761.1984.tb00926.x).
 
@@ -55,7 +55,22 @@ Essentially all *Oncorhynchus* species are susceptible, and infections occur in 
 
 ### Diagnosis
 
+- **Gill examination:** xenomas look like small whitish cysts on the gill lamellae under a stereomicroscope. Squashing a xenoma releases oval spores, which can be seen by light microscopy or stained with Calcofluor White, a fluorescent stain for the chitin in the spore wall [8](https://doi.org/10.3390/microorganisms14102260).
+- **Histology:** xenomas can be seen in gill sections 4 to 6 weeks after exposure [2](https://doi.org/10.14411/fp.2005.009).
+- **PCR:** a *L. salmonae*-specific PCR detects infections that are not visible by microscopy, such as those in wild smolts [5](https://doi.org/10.3354/dao040131), and early or resolving infections before xenomas appear. Sequencing of the PCR product confirms the species [8](https://doi.org/10.3390/microorganisms14102260).
+- **Subclinical infections:** infected rainbow trout may show no clinical signs, so the parasite can go unnoticed on farms. Outside 9 to 20 °C xenomas do not form, so infections may be missed by histology alone [8](https://doi.org/10.3390/microorganisms14102260).
+
 ### Treatment and Prevention
+
+**Treatment:** No drug is approved for commercial use against microsporidian infections in food fish [8](https://doi.org/10.3390/microorganisms14102260). In experimental studies:
+- Fumagillin and albendazole reduced the number of xenomas in rainbow trout [14](https://doi.org/10.1053/jcpa.1999.0325).
+- Monensin in feed (1000 ppm) reduced xenoma formation in rainbow trout, working best when started at exposure or 1 week before [15](https://doi.org/10.1046/j.1365-2761.2002.00420.x).
+- The fumagillin analogue TNP-470 almost cleared xenomas in Chinook salmon, but caused atrophy of the blood-forming kidney tissue in about half of the treated healthy fish [16](https://doi.org/10.3354/dao034045).
+
+**Prevention:**
+- **Biosecurity:** control relies on biosecurity, broodstock screening, sanitation and prompt removal of infected fish [8](https://doi.org/10.3390/microorganisms14102260). Spores spread between tanks, raceways and net pens through shared water and effluent, and between farms with infected fish or eggs [8](https://doi.org/10.3390/microorganisms14102260).
+- **Immunity:** fish that recover from infection have strong immunity that can last up to 1 year [2](https://doi.org/10.14411/fp.2005.009).
+- **Vaccines:** in experimental studies, whole-spore vaccines given by intraperitoneal injection reduced xenomas in rainbow trout by 80 to 91% [17](https://doi.org/10.1128/CVI.00365-07) [18](https://doi.org/10.1128/CVI.00340-13).
 
 ### Case Studies
 <!-- Include **Lessons Learned:** where relevant -->
@@ -118,3 +133,13 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [12] Shaw, R. W., Kent, M. L., & Adamson, M. L. (1998). Modes of transmission of *Loma salmonae* (Microsporidia). *Diseases of Aquatic Organisms*, *33*, 151–156. https://doi.org/10.3354/dao033151
 
 [13] Sanchez, J. G., Speare, D. J., & Markham, R. J. F. (2000). Normal and aberrant tissue distribution of *Loma salmonae* (Microspora) within rainbow trout, *Oncorhynchus mykiss* (Walbaum), following experimental infection at water temperatures within and outside of the xenoma-expression temperature boundaries. *Journal of Fish Diseases*, *23*(4), 235–242. https://doi.org/10.1046/j.1365-2761.2000.00222.x
+
+[14] Speare, D. J., Athanassopoulou, F., Daley, J., & Sanchez, J. G. (1999). A preliminary investigation of alternatives to fumagillin for the treatment of *Loma salmonae* infection in rainbow trout. *Journal of Comparative Pathology*, *121*(3), 241–248. https://doi.org/10.1053/jcpa.1999.0325
+
+[15] Becker, J. A., Speare, D. J., Daley, J., & Dick, P. (2002). Effects of monensin dose and treatment time on xenoma reduction in microsporidial gill disease in rainbow trout, *Oncorhynchus mykiss* (Walbaum). *Journal of Fish Diseases*, *25*(11), 673–680. https://doi.org/10.1046/j.1365-2761.2002.00420.x
+
+[16] Higgins, M. J., Kent, M. L., Moran, J. D. W., Weiss, L. M., & Dawe, S. C. (1998). Efficacy of the fumagillin analog TNP-470 for *Nucleospora salmonis* and *Loma salmonae* infections in chinook salmon *Oncorhynchus tshawytscha*. *Diseases of Aquatic Organisms*, *34*, 45–49. https://doi.org/10.3354/dao034045
+
+[17] Speare, D. J., Markham, R. J. F., & Guselle, N. J. (2007). Development of an effective whole-spore vaccine to protect against microsporidial gill disease in rainbow trout (*Oncorhynchus mykiss*) by using a low-virulence strain of *Loma salmonae*. *Clinical and Vaccine Immunology*, *14*(12), 1652–1654. https://doi.org/10.1128/CVI.00365-07
+
+[18] Harkness, J. E., Guselle, N. J., & Speare, D. J. (2013). Demonstrated efficacy of a pilot heterologous whole-spore vaccine against microsporidial gill disease in rainbow trout. *Clinical and Vaccine Immunology*, *20*(9), 1483–1484. https://doi.org/10.1128/CVI.00340-13
