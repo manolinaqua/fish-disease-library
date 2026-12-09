@@ -24,46 +24,44 @@ tags:
 ## Overview
 
 ### What is Amoebic Gill Disease (*Neoparamoeba perurans*)?
-Amoebic Gill Disease (AGD) is a parasitic disease affecting various fish species in aquaculture, including Atlantic salmon (*Salmo salar*), rainbow trout (*Oncorhynchus mykiss*), and other marine fish. It is caused by the amoeba *Neoparamoeba perurans*, leading to gill inflammation and impaired respiratory function [1](https://thefishsite.com/disease-guide/amoebic-gill-disease-agd) [4](https://en.wikipedia.org/wiki/Amoebic_gill_disease). AGD was first identified in Tasmania in the 1980s and has since been reported in several other countries, including Norway, Scotland, Ireland, and Chile [1](https://thefishsite.com/disease-guide/amoebic-gill-disease-agd) [2](https://www.fishfarmingexpert.com/amoebic-gill-disease/1147466) [3](https://www.sciencedirect.com/topics/veterinary-science-and-veterinary-medicine/amoebic-gill-disease).
+Amoebic Gill Disease (AGD) is a proliferative gill disease of marine-farmed fish caused by the amoeba *Neoparamoeba perurans*. It is one of the most important diseases of Atlantic salmon (*Salmo salar*) farming in Norway, Scotland, Ireland, Australia and Chile, with mortality sometimes reaching 85% over a production cycle and a marked reduction in growth.[14](https://doi.org/10.3390/ani11040991)
+
+Atlantic salmon is the most affected species, but AGD also occurs in other salmonids (coho salmon, *Oncorhynchus kisutch*; chinook salmon, *Oncorhynchus tshawytscha*; rainbow trout, *Oncorhynchus mykiss*; brown trout, *Salmo trutta*), in farmed turbot (*Scophthalmus maximus*), and in several sea bream, sea bass and flatfish species. Cleaner fish used against sea lice (ballan wrasse, *Labrus bergylta*; lumpfish, *Cyclopterus lumpus*) can also be infected through contact with affected salmon.[14](https://doi.org/10.3390/ani11040991)
+
+The disease was first described in sea-farmed salmonids in Tasmania, Australia, and in coho salmon on the west coast of the USA, where it was at first attributed to *Paramoeba pemaquidensis*.[14](https://doi.org/10.3390/ani11040991)[18](https://doi.org/10.3354/dao005163) *Neoparamoeba perurans* was described as a new species in 2007 and identified as the agent of AGD; archived Tasmanian samples showed it had been the agent since the first outbreaks.[15](https://doi.org/10.1016/j.ijpara.2007.04.018)[16](https://doi.org/10.3354/dao01869) The genus was moved to *Paramoeba* for some years and reverted to *Neoparamoeba* in 2019, so *Paramoeba perurans* is still found in the literature as a synonym.[14](https://doi.org/10.3390/ani11040991)
 
 ## Clinical Signs of Amoebic Gill Disease (*Neoparamoeba perurans*)
 
 ### Common Signs
 
-- **Physical Signs:**
-    - **Gill Lesions:** White mucoid patches and hyperplasia on the gill filaments [1](https://thefishsite.com/disease-guide/amoebic-gill-disease-agd) [5](https://doi.org/10.3390/parasitologia2040023).
-    - **Gill Inflammation:** Swollen, reddened, and thickened gill tissues [1](https://thefishsite.com/disease-guide/amoebic-gill-disease-agd).
-    - **Increased Mucus Production:** Excessive mucus covering the gills [1](https://thefishsite.com/disease-guide/amoebic-gill-disease-agd) [5](https://doi.org/10.3390/parasitologia2040023).
-    - **Respiratory Distress:** Rapid or labored breathing due to impaired gill function [1](https://thefishsite.com/disease-guide/amoebic-gill-disease-agd) [2](https://www.fishfarmingexpert.com/amoebic-gill-disease/1147466).
+- **Gross Gill Signs:**
+    - **White mucoid patches** on the respiratory surface of the gill arches, the hallmark of AGD and the basis of gill scoring (see Diagnosis).[14](https://doi.org/10.3390/ani11040991)
+    - **Increased mucus** on the gills, with changes in its composition.[14](https://doi.org/10.3390/ani11040991)
 
-- **Behavioural Changes:**
-    - **Lethargy:** Reduced activity and slow swimming [1](https://thefishsite.com/disease-guide/amoebic-gill-disease-agd) [2](https://www.fishfarmingexpert.com/amoebic-gill-disease/1147466).
-    - **Loss of Appetite:** Decreased feeding behaviour and subsequent weight loss [1](https://thefishsite.com/disease-guide/amoebic-gill-disease-agd).
-    - **Abnormal Swimming Patterns:** Fish may swim near the surface or close to aeration points to compensate for reduced oxygen uptake [1](https://thefishsite.com/disease-guide/amoebic-gill-disease-agd) [2](https://www.fishfarmingexpert.com/amoebic-gill-disease/1147466).
+- **Behavioural Signs:**
+    - **Lethargy** and reduced swimming speed.[14](https://doi.org/10.3390/ani11040991)
+    - **Reduced feeding** and growth.[14](https://doi.org/10.3390/ani11040991)
+    - **Respiratory distress**, seen as an increased ventilation rate.[14](https://doi.org/10.3390/ani11040991)
 
 **Progression of Clinical Signs**
 
-- **Early Stages:** Mild gill lesions and slight increase in mucus production [1](https://thefishsite.com/disease-guide/amoebic-gill-disease-agd).
+In a Tasmanian field study, AGD was first detected by histology 13 weeks after smolts were transferred to sea, one week before gross signs appeared. Lesions develop in three phases: attachment of the amoebae with localised damage to the epithelium, then focal hyperplasia of the gill epithelium, and finally expansion of the lesions with amoebae concentrated at their margins.[19](https://doi.org/10.1046/j.1365-2761.2003.00496.x)
 
-- **Advanced Stages:** Severe gill inflammation, extensive mucus production, respiratory distress, and increased mortality if not treated [1](https://thefishsite.com/disease-guide/amoebic-gill-disease-agd) [2](https://www.fishfarmingexpert.com/amoebic-gill-disease/1147466).
-
-- **Impact on Fish Health:** AGD severely compromises gill function, leading to stress, reduced growth rates, and higher susceptibility to secondary infections [1](https://thefishsite.com/disease-guide/amoebic-gill-disease-agd) [2](https://www.fishfarmingexpert.com/amoebic-gill-disease/1147466) [4](https://en.wikipedia.org/wiki/Amoebic_gill_disease).
+As lesions spread, the epithelium thickens, lamellae fuse and the space between them is obliterated. This impairs gas exchange, acid-base balance and osmoregulation, so the disease affects the whole fish and not only the gills.[14](https://doi.org/10.3390/ani11040991)
 
 ### Causes of Amoebic Gill Disease (*Neoparamoeba perurans*)
 
-**Etiology**
+**Aetiology**
 
-- **Causative Agent:** The amoeba *Neoparamoeba perurans* [1](https://thefishsite.com/disease-guide/amoebic-gill-disease-agd) [2](https://www.fishfarmingexpert.com/amoebic-gill-disease/1147466) [3](https://www.sciencedirect.com/topics/veterinary-science-and-veterinary-medicine/amoebic-gill-disease) [4](https://en.wikipedia.org/wiki/Amoebic_gill_disease).
+- **Causative Agent:** *Neoparamoeba perurans*, an amphizoic amoeba, meaning it can live both free in seawater and as a parasite on the gills.[14](https://doi.org/10.3390/ani11040991) It was confirmed as the cause of AGD (Koch's postulates) in 2012, when cultured amoebae reproduced the disease in Atlantic salmon.[17](https://doi.org/10.1016/j.ijpara.2012.04.002) It has been found as the only agent of AGD in several host species and countries.[16](https://doi.org/10.3354/dao01869)
 
-- **Transmission Methods:**
-    - **Direct Contact:** Spread between infected and healthy fish through close proximity [2](https://www.fishfarmingexpert.com/amoebic-gill-disease/1147466).
-    - **Waterborne:** Amoeba can spread through water, especially under conditions of high organic matter and poor water quality [2](https://www.fishfarmingexpert.com/amoebic-gill-disease/1147466).
+- **Transmission:** Horizontal, through the water. During AGD outbreaks in Norway, *Neoparamoeba perurans* was detected in the water, plankton, filter feeders and wild fish around affected farms, showing the high infection pressure an affected salmon population produces. Biofouling, sediment and salmon lice were not found to maintain the amoeba between outbreaks. Cleaner fish stayed positive after the salmon had tested negative, so they may carry the amoeba longer than salmon.[20](https://doi.org/10.1111/jfd.12546)
 
 **Risk Factors**
 
-- **Environmental Factors:** High water temperatures (above 16°C), high salinity levels, and organic matter can increase susceptibility to AGD [1](https://thefishsite.com/disease-guide/amoebic-gill-disease-agd) [2](https://www.fishfarmingexpert.com/amoebic-gill-disease/1147466) [4](https://en.wikipedia.org/wiki/Amoebic_gill_disease).
-
-- **Farm Management Practices:** High stocking densities and poor biosecurity measures can facilitate the spread of the amoeba [2](https://www.fishfarmingexpert.com/amoebic-gill-disease/1147466).
+- **Temperature:** The optimal range for AGD development is 10 to 18 °C.[14](https://doi.org/10.3390/ani11040991) In Scotland, temperatures above 12 °C are considered an important risk factor, and in experimental infections the disease developed earlier and was more severe at 15 °C than at 10 °C.[21](https://doi.org/10.1111/jfd.13047)
+- **Salinity:** High salinity favours the disease, which usually becomes less severe when salinity drops below 28 ppt.[14](https://doi.org/10.3390/ani11040991) In Tasmania, AGD increased when the estuarine halocline (the lower-salinity surface layer) disappeared and the water warmed.[19](https://doi.org/10.1046/j.1365-2761.2003.00496.x)
+- **Previous exposure:** Salmon that recover from a first infection can develop some resistance to AGD.[14](https://doi.org/10.3390/ani11040991)
 
 ### Diagnosis
 
@@ -221,3 +219,19 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [12] Fish Farming Expert. (2023, May 9). *Salmon Evolution will treat fish with fresh water after suspected AGD outbreak*. https://www.fishfarmingexpert.com/salmon-evolution/salmon-evolution-will-treat-fish-with-fresh-water-after-suspected-agd-outbreak/1519498
 
 [13] Martinsen, K. H., Thorisdottir, A., & Lillehammer, M. (2018). Effect of hydrogen peroxide as treatment for amoebic gill disease in Atlantic salmon (*Salmo salar* L.) in different temperatures. *Aquaculture Research*, *49*(5), 1733–1739. https://doi.org/10.1111/are.13627
+
+[14] Padrós, F., & Constenla, M. (2021). Diseases caused by amoebae in fish: An overview. *Animals*, *11*(4), 991. https://doi.org/10.3390/ani11040991
+
+[15] Young, N. D., Crosbie, P. B. B., Adams, M. B., Nowak, B. F., & Morrison, R. N. (2007). *Neoparamoeba perurans* n. sp., an agent of amoebic gill disease of Atlantic salmon (*Salmo salar*). *International Journal for Parasitology*, *37*(13), 1469–1481. https://doi.org/10.1016/j.ijpara.2007.04.018
+
+[16] Young, N. D., Dyková, I., Snekvik, K., Nowak, B. F., & Morrison, R. N. (2008). *Neoparamoeba perurans* is a cosmopolitan aetiological agent of amoebic gill disease. *Diseases of Aquatic Organisms*, *78*(3), 217–223. https://doi.org/10.3354/dao01869
+
+[17] Crosbie, P. B. B., Bridle, A. R., Cadoret, K., & Nowak, B. F. (2012). In vitro cultured *Neoparamoeba perurans* causes amoebic gill disease in Atlantic salmon and fulfils Koch's postulates. *International Journal for Parasitology*, *42*(5), 511–515. https://doi.org/10.1016/j.ijpara.2012.04.002
+
+[18] Kent, M. L., Sawyer, T. K., & Hedrick, R. P. (1988). *Paramoeba pemaquidensis* (Sarcomastigophora: Paramoebidae) infestation of the gills of coho salmon *Oncorhynchus kisutch* reared in sea water. *Diseases of Aquatic Organisms*, *5*, 163–169. https://doi.org/10.3354/dao005163
+
+[19] Adams, M. B., & Nowak, B. F. (2003). Amoebic gill disease: Sequential pathology in cultured Atlantic salmon, *Salmo salar* L. *Journal of Fish Diseases*, *26*(10), 601–614. https://doi.org/10.1046/j.1365-2761.2003.00496.x
+
+[20] Hellebø, A., Stene, A., & Aspehaug, V. (2017). PCR survey for *Paramoeba perurans* in fauna, environmental samples and fish associated with marine farming sites for Atlantic salmon (*Salmo salar* L.). *Journal of Fish Diseases*, *40*(5), 661–670. https://doi.org/10.1111/jfd.12546
+
+[21] Benedicenti, O., Pottinger, T. G., Collins, C., & Secombes, C. J. (2019). Effects of temperature on amoebic gill disease development: Does it play a role? *Journal of Fish Diseases*, *42*(9), 1241–1258. https://doi.org/10.1111/jfd.13047
