@@ -224,7 +224,7 @@ Have pictures, research, or insights to share? Spotted something incorrect? [Get
 **Tags:** #Paranucleosporosis, #ParanucleosporaTheridion, #DesmozoonLepeophtherii, #Paranucleospora, #Desmozoon, #Høstsyken, #ProliferativeGillDisease, #ParasiticDiseases, #Parasite, #Salmonids, #Salmon, #AtlanticSalmon, #ChinookSalmon, #CohoSalmon, #Trout, #RainbowTrout, #BrownTrout, #Norway, #Ireland, #Scotland, #Canada
 
 ##### Other Parasitic Diseases
-[[Amoebic Gill Disease (AGD)]]
+[[Amoebic Gill Disease (Neoparamoeba perurans)]]
 [[Parvicapsulosis (Parvicapsula pseudobranchicola)]]
 [[Proliferative Gill Disease]]
 [[Sea Lice]]

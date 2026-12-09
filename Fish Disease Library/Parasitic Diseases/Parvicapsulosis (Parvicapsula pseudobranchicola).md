@@ -184,7 +184,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 **Tags:** #Parvicapsulosis, #ParasiticDiseases, #Parasite, #Myxozoa, #ParvicapsulaPseudobranchicola, #Salmonids, #Salmon, #AtlanticSalmon, #ArcticChar, #BrownTrout, #RainbowTrout, #ChinookSalmon, #ChumSalmon, #PinkSalmon, #SockeyeSalmon, #Norway, #Canada
 
 ##### Other Parasitic Diseases
-[[Amoebic Gill Disease (AGD)]]
+[[Amoebic Gill Disease (Neoparamoeba perurans)]]
 [[Caligidosis (Caligus rogercresseyi)]]
 [[Gyrodactylus salaris]]
 [[Paranucleospora theridion]]

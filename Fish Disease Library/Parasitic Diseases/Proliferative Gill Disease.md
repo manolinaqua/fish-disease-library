@@ -176,7 +176,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 **Tags:** #ProliferativeGillDisease, #Salmonids, #Salmon, #AtlanticSalmon, #Norway, #ParasiticDiseases, #Parasite
 
 ##### Other Parasitic Diseases
-[[Amoebic Gill Disease (AGD)]]
+[[Amoebic Gill Disease (Neoparamoeba perurans)]]
 [[Paranucleospora theridion]]
 [[Parvicapsulosis (Parvicapsula pseudobranchicola)]]
 [[Sea Lice]]
