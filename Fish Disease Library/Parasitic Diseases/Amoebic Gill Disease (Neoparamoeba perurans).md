@@ -1,34 +1,32 @@
 ---
-title: Amoebic Gill Disease (AGD)
+title: Amoebic Gill Disease (Neoparamoeba perurans)
 type: disease
 aliases:
   - AGD
   - Amoebic Gill Disease
   - Paramoeba perurans
+  - Neoparamoeba perurans
 pathogen: Neoparamoeba perurans
 category: Parasitic
-description: Learn about Amoebic Gill Disease (AGD) in aquaculture fish like Atlantic salmon and rainbow trout. Caused by the amoeba Neoparamoeba perurans, AGD leads to gill inflammation and respiratory issues. Discover clinical signs, causes, diagnosis, treatment, and prevention strategies to enhance fish health.
+description: Amoebic Gill Disease (AGD) is a gill disease of marine-farmed Atlantic salmon and other fish caused by the amoeba *Neoparamoeba perurans*. Learn about its clinical signs, diagnosis, treatment and prevention, and its impact in Norway, Scotland, Ireland, Australia and Chile.
 tags:
   - AmoebicGillDisease
   - NeoparamoebaPerurans
-  - ParasiticDiseases
-  - Parasite
-  - Salmonids
-  - Salmon
   - AtlanticSalmon
-  - Trout
   - RainbowTrout
   - Norway
   - Scotland
-  - Tasmania
   - Ireland
+  - Australia
+  - Chile
+  - ParasiticDiseases
 ---
 ## Overview
 
-### What is Amoebic Gill Disease (AGD)?
+### What is Amoebic Gill Disease (*Neoparamoeba perurans*)?
 Amoebic Gill Disease (AGD) is a parasitic disease affecting various fish species in aquaculture, including Atlantic salmon (*Salmo salar*), rainbow trout (*Oncorhynchus mykiss*), and other marine fish. It is caused by the amoeba *Neoparamoeba perurans*, leading to gill inflammation and impaired respiratory function [1](https://thefishsite.com/disease-guide/amoebic-gill-disease-agd) [4](https://en.wikipedia.org/wiki/Amoebic_gill_disease). AGD was first identified in Tasmania in the 1980s and has since been reported in several other countries, including Norway, Scotland, Ireland, and Chile [1](https://thefishsite.com/disease-guide/amoebic-gill-disease-agd) [2](https://www.fishfarmingexpert.com/amoebic-gill-disease/1147466) [3](https://www.sciencedirect.com/topics/veterinary-science-and-veterinary-medicine/amoebic-gill-disease).
 
-## Clinical Signs of Amoebic Gill Disease
+## Clinical Signs of Amoebic Gill Disease (*Neoparamoeba perurans*)
 
 ### Common Signs
 
@@ -51,7 +49,7 @@ Amoebic Gill Disease (AGD) is a parasitic disease affecting various fish speci
 
 - **Impact on Fish Health:** AGD severely compromises gill function, leading to stress, reduced growth rates, and higher susceptibility to secondary infections [1](https://thefishsite.com/disease-guide/amoebic-gill-disease-agd) [2](https://www.fishfarmingexpert.com/amoebic-gill-disease/1147466) [4](https://en.wikipedia.org/wiki/Amoebic_gill_disease).
 
-### Causes of Amoebic Gill Disease
+### Causes of Amoebic Gill Disease (*Neoparamoeba perurans*)
 
 **Etiology**
 
@@ -134,6 +132,7 @@ Amoebic Gill Disease (AGD) is a parasitic disease affecting various fish speci
 	- Control measures include gill scoring and early treatment with freshwater or hydrogen peroxide [10](https://web.archive.org/web/20230927110847/https://www.gillhealthinitiative.org/2017sessions) [12](https://www.fishfarmingexpert.com/salmon-evolution/salmon-evolution-will-treat-fish-with-fresh-water-after-suspected-agd-outbreak/1519498).
 	- In 2016, the number of treatments increased at sites on the southwest coast of Norway during autumn months [10](https://web.archive.org/web/20230927110847/https://www.gillhealthinitiative.org/2017sessions).
 	- Recent cases in 2023 have been managed with freshwater treatments, demonstrating the continued use of this method [11](https://www.fishfarmermagazine.com/2023/07/07/salmon-evolution-reports-success-in-tackling-agd/) [12](https://www.fishfarmingexpert.com/salmon-evolution/salmon-evolution-will-treat-fish-with-fresh-water-after-suspected-agd-outbreak/1519498).
+
 #### Scotland
 
 - **AGD Incidence in Scotland:**
@@ -182,13 +181,18 @@ For more information on managing fish diseases and enhancing fish health, subscr
 
 **Last Modified:** 2026-11-26
 
-**Tags:** #AmoebicGillDisease, #NeoparamoebaPerurans, #Salmonids, #Salmon, #AtlanticSalmon, #Trout, #RainbowTrout, #Norway, #Scotland, #Tasmania, #Ireland, #ParasiticDiseases, #Parasite
+**Tags:** #AmoebicGillDisease, #NeoparamoebaPerurans, #AtlanticSalmon, #RainbowTrout, #Norway, #Scotland, #Ireland, #Australia, #Chile, #ParasiticDiseases
 
 ##### Other Parasitic Diseases
+[[Caligidosis (Caligus rogercresseyi)]]
+[[Gyrodactylus salaris]]
 [[Paranucleospora theridion]]
 [[Parvicapsulosis (Parvicapsula pseudobranchicola)]]
 [[Proliferative Gill Disease]]
+[[Salmon Lice (Lepeophtheirus salmonis)]]
+[[Saprolegniasis]]
 [[Sea Lice]]
+[[Spironucleosis salmonicida]]
 
 **Citations:**
 
