@@ -30,15 +30,13 @@ Atlantic salmon is the most affected species, but AGD also occurs in other salmo
 
 The disease was first described in sea-farmed salmonids in Tasmania, Australia, and in coho salmon in the USA, where it was at first attributed to *Paramoeba pemaquidensis*.[1](https://doi.org/10.3390/ani11040991)[2](https://doi.org/10.3354/dao005163) *Neoparamoeba perurans* was described as a new species in 2007 and identified as the agent of AGD; archived Tasmanian samples showed it had been the agent since the first outbreaks.[3](https://doi.org/10.1016/j.ijpara.2007.04.018)[4](https://doi.org/10.3354/dao01869) The genus was moved to *Paramoeba* for some years and reverted to *Neoparamoeba* in 2019, so *Paramoeba perurans* is still found in the literature as a synonym.[1](https://doi.org/10.3390/ani11040991)
 
-Not all isolates are equally virulent. Clonal amoebae kept in culture lost their virulence, while wild-type isolates taken from gills showed higher expression of genes linked to movement, phagocytosis, protease activity and lipid metabolism.[23](https://doi.org/10.1038/s41598-022-09806-5) Clonal isolates from salmon and ballan wrasse along the Norwegian coast also differed in size, growth rate and response to temperature and salinity, which may partly explain why outbreak severity varies between sites.[24](https://doi.org/10.1186/s13071-023-05715-2)
-
 ## Clinical Signs of Amoebic Gill Disease (*Neoparamoeba perurans*)
 
 ### Common Signs
 
 - **Gross Gill Signs:**
     - **White mucoid patches** on the respiratory surface of the gill arches, the hallmark of AGD and the basis of gill scoring (see Diagnosis).[1](https://doi.org/10.3390/ani11040991)
-    - **Increased mucus** on the gills, with changes in its composition.[1](https://doi.org/10.3390/ani11040991) Mucous cells in the gill filaments become larger and more numerous, while the skin mucosa is not affected.[26](https://doi.org/10.1016/j.cirep.2024.200181)
+    - **Increased mucus** on the gills, with changes in its composition.[1](https://doi.org/10.3390/ani11040991)
 
 - **Behavioural Signs:**
     - **Lethargy** and reduced swimming speed.[1](https://doi.org/10.3390/ani11040991)
@@ -47,36 +45,36 @@ Not all isolates are equally virulent. Clonal amoebae kept in culture lost their
 
 **Progression of Clinical Signs**
 
-In a Tasmanian field study, AGD was first detected by histology 13 weeks after smolts were transferred to sea, one week before gross signs appeared. Lesions develop in three phases: attachment of the amoebae with localised damage to the epithelium, then focal hyperplasia of the gill epithelium, and finally expansion of the lesions with amoebae concentrated at their margins.[5](https://doi.org/10.1046/j.1365-2761.2003.00496.x)
+Lesions develop in three phases: the amoebae attach and cause localised damage to the epithelium, the gill epithelium becomes focally hyperplastic, and the lesions expand with amoebae concentrated at their margins.[5](https://doi.org/10.1046/j.1365-2761.2003.00496.x) Mucous cells in the affected gill filaments become larger and more numerous.[26](https://doi.org/10.1016/j.cirep.2024.200181) Microscopic lesions appear before gross signs: in a Tasmanian field study, histology first detected AGD 13 weeks after sea transfer, one week before white patches were visible.[5](https://doi.org/10.1046/j.1365-2761.2003.00496.x)
 
-As lesions spread, the epithelium thickens, lamellae fuse and the space between them is obliterated. This impairs gas exchange, acid-base balance and osmoregulation, so the disease affects the whole fish and not only the gills.[1](https://doi.org/10.3390/ani11040991) In smolts with light to moderate AGD, resting oxygen consumption rose by about 8 to 13% and aerobic scope fell by 13 to 19%, and tolerance to low oxygen decreased as more of the gill surface was covered by lesions. Affected fish therefore cope worse with hypoxia, crowding and handling during treatment.[25](https://doi.org/10.1016/j.cbpa.2021.111128)
+As lesions spread, the epithelium thickens, lamellae fuse and the space between them is obliterated. This impairs gas exchange, acid-base balance and osmoregulation, so the disease affects the whole fish and not only the gills.[1](https://doi.org/10.3390/ani11040991) Even light to moderate AGD raises the fish's basal energy needs and lowers its tolerance to low oxygen, so affected fish cope worse with hypoxia, crowding and handling during treatment.[25](https://doi.org/10.1016/j.cbpa.2021.111128)
 
 ### Causes of Amoebic Gill Disease (*Neoparamoeba perurans*)
 
 **Aetiology**
 
-- **Causative Agent:** *Neoparamoeba perurans*, an amphizoic amoeba, meaning it can live both free in seawater and as a parasite on the gills.[1](https://doi.org/10.3390/ani11040991) It was confirmed as the cause of AGD (Koch's postulates) in 2012, when cultured amoebae reproduced the disease in Atlantic salmon.[6](https://doi.org/10.1016/j.ijpara.2012.04.002) It has been found as the only agent of AGD in several host species and countries.[4](https://doi.org/10.3354/dao01869)
+- **Causative Agent:** *Neoparamoeba perurans*, an amphizoic amoeba, meaning it can live both free in seawater and as a parasite on the gills.[1](https://doi.org/10.3390/ani11040991) It was confirmed as the cause of AGD (Koch's postulates) in 2012, when cultured amoebae reproduced the disease in Atlantic salmon.[6](https://doi.org/10.1016/j.ijpara.2012.04.002) It has been found as the only agent of AGD in several host species and countries.[4](https://doi.org/10.3354/dao01869) Isolates differ in virulence and growth: amoebae kept long in culture lose their virulence,[23](https://doi.org/10.1038/s41598-022-09806-5) and isolates from different Norwegian sites varied in size and in their response to temperature and salinity, which may partly explain why outbreak severity varies.[24](https://doi.org/10.1186/s13071-023-05715-2)
 
 - **Transmission:** Horizontal, through the water. During AGD outbreaks, *Neoparamoeba perurans* was detected in the water, plankton, filter feeders and wild fish around affected farms, showing the high infection pressure an affected salmon population produces. Biofouling, biofilm, sediment and salmon lice were not found to maintain the amoeba between outbreaks. Cleaner fish stayed positive after the salmon had tested negative, so they may carry the amoeba longer than salmon.[7](https://doi.org/10.1111/jfd.12546)
 
 **Risk Factors**
 
-- **Temperature:** The optimal range for AGD development is 10 to 18 °C.[1](https://doi.org/10.3390/ani11040991) In Scotland, temperatures above 12 °C are considered an important risk factor, and in experimental infections the disease developed earlier and was more severe at 15 °C than at 10 °C.[8](https://doi.org/10.1111/jfd.13047) In British Columbia, Canada, *Neoparamoeba perurans* was found at 21% of 345 audited salmon farms between 2016 and 2020, and warmer seawater was linked to more severe gill damage.[27](https://doi.org/10.3390/microorganisms10051039)
-- **Salinity:** High salinity favours the disease, which usually becomes less severe when salinity drops below 28 ppt.[1](https://doi.org/10.3390/ani11040991) In Tasmania, AGD increased when the estuarine halocline (the lower-salinity surface layer) disappeared and the water warmed.[5](https://doi.org/10.1046/j.1365-2761.2003.00496.x) In culture, most Norwegian isolates grew well at 25 to 34 ppt but much less at 20 ppt.[24](https://doi.org/10.1186/s13071-023-05715-2)
-- **Fish size:** In an experimental challenge, large smolts (over 350 g) had fewer amoebae on the gills and milder lesions than small smolts (under 200 g), and showed higher expression of immune genes.[28](https://doi.org/10.1016/j.fsi.2022.02.035)
-- **Other gill pathogens:** In a longitudinal study on two Scottish farms, higher *Neoparamoeba perurans* loads were linked to more severe gill lesions, alongside other agents of complex gill disease such as *Candidatus* Branchiomonas cysticola and *Desmozoon lepeophtherii*. Water temperature (season) and some management factors were also linked to worse gill scores.[29](https://doi.org/10.3390/pathogens11080878)
+- **Temperature:** The optimal range for AGD development is 10 to 18 °C.[1](https://doi.org/10.3390/ani11040991) In Scotland, temperatures above 12 °C are considered an important risk factor, and in experimental infections the disease developed earlier and was more severe at 15 °C than at 10 °C.[8](https://doi.org/10.1111/jfd.13047) Farm surveillance in British Columbia, Canada, also linked warmer seawater to more severe gill damage.[27](https://doi.org/10.3390/microorganisms10051039)
+- **Salinity:** High salinity favours the disease, which usually becomes less severe when salinity drops below 28 ppt.[1](https://doi.org/10.3390/ani11040991) In culture, the amoeba grows well at 25 to 34 ppt but much less at 20 ppt.[24](https://doi.org/10.1186/s13071-023-05715-2) In Tasmania, AGD increased when the lower-salinity surface layer of estuaries disappeared and the water warmed.[5](https://doi.org/10.1046/j.1365-2761.2003.00496.x)
+- **Fish size:** Smaller smolts are more susceptible. In an experimental challenge, smolts over 350 g had fewer amoebae and milder lesions than smolts under 200 g.[28](https://doi.org/10.1016/j.fsi.2022.02.035)
 - **Previous exposure:** Salmon that recover from a first infection can develop some resistance to AGD.[1](https://doi.org/10.3390/ani11040991)
+- **Other gill pathogens:** AGD often occurs with other agents of complex gill disease. On two Scottish farms, gill lesions were more severe with higher loads of *Neoparamoeba perurans*, and also of *Candidatus* Branchiomonas cysticola and *Desmozoon lepeophtherii*.[29](https://doi.org/10.3390/pathogens11080878)
 
 ### Diagnosis
 
 **Diagnostic Methods**
 
+Each method answers a different question, so gill health surveillance usually combines them: gross scoring for a quick presumptive diagnosis, PCR to confirm the amoeba, and histopathology to judge the cause, extent and chronology of the gill damage.[9](https://doi.org/10.1016/j.prevetmed.2022.105654)
+
 - **Gross gill scoring:** White mucoid patches are scored on all gill arches. It is a cheap, presumptive field diagnosis and the routine monitoring tool on farms at risk of AGD.[1](https://doi.org/10.3390/ani11040991) In a field evaluation in Scotland, gross AGD scores almost never flagged healthy fish as diseased, but missed many truly affected fish (sensitivity 0.14 to 0.53, depending on the case definition).[9](https://doi.org/10.1016/j.prevetmed.2022.105654)
 - **Gill wet mounts:** Amoebae can be seen under the microscope, although they may be hidden in the proliferative tissue or remain attached to the epithelium.[1](https://doi.org/10.3390/ani11040991)
 - **Histopathology:** Shows the characteristic lesions (epithelial hyperplasia, lamellar fusion, amoebae in the lacunae between fused lamellae) and the stage of the disease.[1](https://doi.org/10.3390/ani11040991) The lesions are not pathognomonic, and sensitivity was lowest for histopathology in the Scottish study (0.23), possibly because only one gill arch was sampled for histology.[9](https://doi.org/10.1016/j.prevetmed.2022.105654)
 - **PCR on gill swabs:** Non-lethal confirmation of *Neoparamoeba perurans*. It is recommended because other, non-pathogenic amoebae also colonise damaged gills.[1](https://doi.org/10.3390/ani11040991) qPCR had the highest sensitivity for AGD (0.92).[9](https://doi.org/10.1016/j.prevetmed.2022.105654)
-
-Each method answers a different question, so gill health surveillance usually combines them: gross scoring for a quick presumptive diagnosis, PCR to confirm the amoeba, and histopathology to judge the cause, extent and chronology of the gill damage.[9](https://doi.org/10.1016/j.prevetmed.2022.105654)
 
 **Differential Diagnosis**
 
@@ -86,7 +84,7 @@ AGD lesions can look like those of other chronic proliferative gill conditions. 
 
 **Treatment Options**
 
-- **Freshwater bath:** The main treatment for AGD, used in Tasmania since the late 1980s and increasingly in Ireland, Scotland and Norway. Fish are held in fresh water for 2 to 3 hours, now mostly in wellboats. Treatment loses efficacy if salinity rises above about 3 ppt. Some viable amoebae remain on the gills and others return to the sea with the used bathwater, so fish become reinfected and are bathed repeatedly.[10](https://doi.org/10.3390/microorganisms9050967)
+- **Freshwater bath:** The main treatment for AGD. Fish are held in fresh water for 2 to 3 hours, now mostly in wellboats, and efficacy drops if salinity rises above about 3 ppt. Some viable amoebae remain on the gills and others return to the sea with the used bathwater, so fish become reinfected and are bathed repeatedly. It has been used in Tasmania since the late 1980s and increasingly in Ireland, Scotland and Norway.[10](https://doi.org/10.3390/microorganisms9050967)
 - **Hydrogen peroxide bath:** Used where fresh water is not available in large volumes.[1](https://doi.org/10.3390/ani11040991) A 20-minute bath reduces amoeba load and gill score but is only partially effective. In a trial, results were best at 1,000 mg/L and 12 °C; higher temperatures and doses damaged the gills without improving efficacy.[11](https://doi.org/10.1111/jfd.13110)
 - **Peracetic acid** is being evaluated as an alternative.[1](https://doi.org/10.3390/ani11040991)
 
@@ -94,8 +92,8 @@ There is no commercial vaccine against AGD. Functional feeds that support the im
 
 **Preventive Measures**
 
-- **Early treatment:** Treat preventively during the colder season, before clinical AGD develops at warmer temperatures, since the disease is hard to control once established. Hydrogen peroxide is also safer and more effective at lower temperatures.[1](https://doi.org/10.3390/ani11040991)
 - **Regular gill scoring** of every cage or batch to detect AGD early.[1](https://doi.org/10.3390/ani11040991)
+- **Early treatment:** Treat preventively during the colder season, before clinical AGD develops at warmer temperatures, since the disease is hard to control once established. Hydrogen peroxide is also safer and more effective at lower temperatures.[1](https://doi.org/10.3390/ani11040991)
 - **Reduce infection pressure:** An affected salmon population releases large numbers of amoebae into the surrounding water, so early intervention limits spread within the farm. Cleaner fish can carry the amoeba after the salmon test negative.[7](https://doi.org/10.1111/jfd.12546)
 - **Hold used bathwater** before release: in an experiment, infectivity fell when used bathwater was held for 4 hours or more instead of 2 hours.[10](https://doi.org/10.3390/microorganisms9050967)
 
