@@ -30,13 +30,15 @@ Atlantic salmon is the most affected species, but AGD also occurs in other salmo
 
 The disease was first described in sea-farmed salmonids in Tasmania, Australia, and in coho salmon in the USA, where it was at first attributed to *Paramoeba pemaquidensis*.[1](https://doi.org/10.3390/ani11040991)[2](https://doi.org/10.3354/dao005163) *Neoparamoeba perurans* was described as a new species in 2007 and identified as the agent of AGD; archived Tasmanian samples showed it had been the agent since the first outbreaks.[3](https://doi.org/10.1016/j.ijpara.2007.04.018)[4](https://doi.org/10.3354/dao01869) The genus was moved to *Paramoeba* for some years and reverted to *Neoparamoeba* in 2019, so *Paramoeba perurans* is still found in the literature as a synonym.[1](https://doi.org/10.3390/ani11040991)
 
+Not all isolates are equally virulent. Clonal amoebae kept in culture lost their virulence, while wild-type isolates taken from gills showed higher expression of genes linked to movement, phagocytosis, protease activity and lipid metabolism.[23](https://doi.org/10.1038/s41598-022-09806-5) Clonal isolates from salmon and ballan wrasse along the Norwegian coast also differed in size, growth rate and response to temperature and salinity, which may partly explain why outbreak severity varies between sites.[24](https://doi.org/10.1186/s13071-023-05715-2)
+
 ## Clinical Signs of Amoebic Gill Disease (*Neoparamoeba perurans*)
 
 ### Common Signs
 
 - **Gross Gill Signs:**
     - **White mucoid patches** on the respiratory surface of the gill arches, the hallmark of AGD and the basis of gill scoring (see Diagnosis).[1](https://doi.org/10.3390/ani11040991)
-    - **Increased mucus** on the gills, with changes in its composition.[1](https://doi.org/10.3390/ani11040991)
+    - **Increased mucus** on the gills, with changes in its composition.[1](https://doi.org/10.3390/ani11040991) Mucous cells in the gill filaments become larger and more numerous, while the skin mucosa is not affected.[26](https://doi.org/10.1016/j.cirep.2024.200181)
 
 - **Behavioural Signs:**
     - **Lethargy** and reduced swimming speed.[1](https://doi.org/10.3390/ani11040991)
@@ -47,7 +49,7 @@ The disease was first described in sea-farmed salmonids in Tasmania, Australia, 
 
 In a Tasmanian field study, AGD was first detected by histology 13 weeks after smolts were transferred to sea, one week before gross signs appeared. Lesions develop in three phases: attachment of the amoebae with localised damage to the epithelium, then focal hyperplasia of the gill epithelium, and finally expansion of the lesions with amoebae concentrated at their margins.[5](https://doi.org/10.1046/j.1365-2761.2003.00496.x)
 
-As lesions spread, the epithelium thickens, lamellae fuse and the space between them is obliterated. This impairs gas exchange, acid-base balance and osmoregulation, so the disease affects the whole fish and not only the gills.[1](https://doi.org/10.3390/ani11040991)
+As lesions spread, the epithelium thickens, lamellae fuse and the space between them is obliterated. This impairs gas exchange, acid-base balance and osmoregulation, so the disease affects the whole fish and not only the gills.[1](https://doi.org/10.3390/ani11040991) In smolts with light to moderate AGD, resting oxygen consumption rose by about 8 to 13% and aerobic scope fell by 13 to 19%, and tolerance to low oxygen decreased as more of the gill surface was covered by lesions. Affected fish therefore cope worse with hypoxia, crowding and handling during treatment.[25](https://doi.org/10.1016/j.cbpa.2021.111128)
 
 ### Causes of Amoebic Gill Disease (*Neoparamoeba perurans*)
 
@@ -59,8 +61,10 @@ As lesions spread, the epithelium thickens, lamellae fuse and the space between 
 
 **Risk Factors**
 
-- **Temperature:** The optimal range for AGD development is 10 to 18 °C.[1](https://doi.org/10.3390/ani11040991) In Scotland, temperatures above 12 °C are considered an important risk factor, and in experimental infections the disease developed earlier and was more severe at 15 °C than at 10 °C.[8](https://doi.org/10.1111/jfd.13047)
-- **Salinity:** High salinity favours the disease, which usually becomes less severe when salinity drops below 28 ppt.[1](https://doi.org/10.3390/ani11040991) In Tasmania, AGD increased when the estuarine halocline (the lower-salinity surface layer) disappeared and the water warmed.[5](https://doi.org/10.1046/j.1365-2761.2003.00496.x)
+- **Temperature:** The optimal range for AGD development is 10 to 18 °C.[1](https://doi.org/10.3390/ani11040991) In Scotland, temperatures above 12 °C are considered an important risk factor, and in experimental infections the disease developed earlier and was more severe at 15 °C than at 10 °C.[8](https://doi.org/10.1111/jfd.13047) In British Columbia, Canada, *Neoparamoeba perurans* was found at 21% of 345 audited salmon farms between 2016 and 2020, and warmer seawater was linked to more severe gill damage.[27](https://doi.org/10.3390/microorganisms10051039)
+- **Salinity:** High salinity favours the disease, which usually becomes less severe when salinity drops below 28 ppt.[1](https://doi.org/10.3390/ani11040991) In Tasmania, AGD increased when the estuarine halocline (the lower-salinity surface layer) disappeared and the water warmed.[5](https://doi.org/10.1046/j.1365-2761.2003.00496.x) In culture, most Norwegian isolates grew well at 25 to 34 ppt but much less at 20 ppt.[24](https://doi.org/10.1186/s13071-023-05715-2)
+- **Fish size:** In an experimental challenge, large smolts (over 350 g) had fewer amoebae on the gills and milder lesions than small smolts (under 200 g), and showed higher expression of immune genes.[28](https://doi.org/10.1016/j.fsi.2022.02.035)
+- **Other gill pathogens:** In a longitudinal study on two Scottish farms, higher *Neoparamoeba perurans* loads were linked to more severe gill lesions, alongside other agents of complex gill disease such as *Candidatus* Branchiomonas cysticola and *Desmozoon lepeophtherii*. Water temperature (season) and some management factors were also linked to worse gill scores.[29](https://doi.org/10.3390/pathogens11080878)
 - **Previous exposure:** Salmon that recover from a first infection can develop some resistance to AGD.[1](https://doi.org/10.3390/ani11040991)
 
 ### Diagnosis
@@ -233,3 +237,17 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [21] Bustos, P. A., Young, N. D., Rozas, M. A., Bohle, H. M., Ildefonso, R. S., Morrison, R. N., & Nowak, B. F. (2011). Amoebic gill disease (AGD) in Atlantic salmon (*Salmo salar*) farmed in Chile. *Aquaculture*, *310*(3–4), 281–288. https://doi.org/10.1016/j.aquaculture.2010.11.001
 
 [22] Fridman, S., Tsairidou, S., Jayasuriya, N., Sobolewska, H., Hamilton, A., Lobos, C., Houston, R. D., Rodger, H., Bron, J., & Herath, T. (2021). Assessment of marine gill disease in farmed Atlantic salmon (*Salmo salar*) in Chile using a novel total gross gill scoring system: A case study. *Microorganisms*, *9*(12), 2605. https://doi.org/10.3390/microorganisms9122605
+
+[23] Smith, A. J., Crosbie, P. B. B., Nowak, B. F., & Bridle, A. R. (2022). Comparative transcriptome profiling of virulent and avirulent isolates of *Neoparamoeba perurans*. *Scientific Reports*, *12*, 5860. https://doi.org/10.1038/s41598-022-09806-5
+
+[24] Blindheim, S., Andersen, L., Trösse, C., Karlsbakk, E., & Nylund, A. (2023). Growth characteristics and morphology of *Paramoeba perurans* from Atlantic salmon *Salmo salar* L. and ballan wrasse *Labrus bergylta* in Norway. *Parasites & Vectors*, *16*, 112. https://doi.org/10.1186/s13071-023-05715-2
+
+[25] Bowden, A. J., Adams, M. B., Andrewartha, S. J., Elliott, N. G., Frappell, P. B., & Clark, T. D. (2022). Amoebic gill disease increases energy requirements and decreases hypoxia tolerance in Atlantic salmon (*Salmo salar*) smolts. *Comparative Biochemistry and Physiology Part A: Molecular & Integrative Physiology*, *265*, 111128. https://doi.org/10.1016/j.cbpa.2021.111128
+
+[26] Merkin, G. V., Girons, A., Lazado, C. C., & Pittman, K. (2024). Mucosal responses in the skin and gill filaments of Atlantic salmon (*Salmo salar*) infected by *Neoparamoeba perurans*. *Comparative Immunology Reports*, *7*, 200181. https://doi.org/10.1016/j.cirep.2024.200181
+
+[27] Jones, S. R. M., & Price, D. (2022). Elevated seawater temperature and infection with *Neoparamoeba perurans* exacerbate complex gill disease in farmed Atlantic salmon (*Salmo salar*) in British Columbia, Canada. *Microorganisms*, *10*(5), 1039. https://doi.org/10.3390/microorganisms10051039
+
+[28] Smith, A. J., Adams, M. B., Crosbie, P. B. B., Nowak, B. F., & Bridle, A. R. (2022). Size-dependent resistance to amoebic gill disease in naïve Atlantic salmon (*Salmo salar*). *Fish & Shellfish Immunology*, *122*, 437–445. https://doi.org/10.1016/j.fsi.2022.02.035
+
+[29] Herrero, A., Rodger, H., Hayward, A. D., Cousens, C., Bron, J. E., Dagleish, M. P., & Thompson, K. D. (2022). Prospective longitudinal study of putative agents involved in complex gill disorder in Atlantic salmon (*Salmo salar*). *Pathogens*, *11*(8), 878. https://doi.org/10.3390/pathogens11080878
