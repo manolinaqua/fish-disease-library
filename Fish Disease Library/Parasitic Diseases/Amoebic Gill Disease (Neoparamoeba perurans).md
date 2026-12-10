@@ -97,14 +97,11 @@ There is no commercial vaccine against AGD. Functional feeds that support the im
 
 ### Case Studies
 
-**Real-World Examples**
+- **First outbreaks in Norway (2006):** AGD appeared almost at the same time at four farms far apart on the west coast of Norway in late autumn 2006. Outbreaks lasted 7 to 12 weeks, with cumulative mortality of 12 to 20% at three farms and 82% at the fourth. Seawater had been 3.5 °C warmer than average before the outbreaks, which ended in early winter. The pattern pointed to simultaneous infection from the marine environment.[25](https://doi.org/10.1111/j.1365-2761.2007.00893.x)
+- **Scotland (2011 to 2013):** After years of rare cases, AGD affected many farms in 2012 with significant impact, then improved in 2013. The industry responded with a voluntary, standardised gill scoring protocol on all sites, supported by wet mounts, histology and PCR, and a weekly exchange of gill scores, treatments and environmental data across companies.[6](https://www.fishhealth.ie/FHU/sites/default/files/FHU_Files/Documents/7AGDgillissuesinScotlandIndustryperspectiveBerrill.pdf)
+- **Land-based farm in Norway (2023):** A land-based salmon farm at Indre Harøy reported higher mortality in some batches in spring 2023, with strong indications that AGD was the cause. The company treated with fresh water, increased UV disinfection of intake water and harvested one batch early. AGD is therefore not limited to sea cages when seawater is used on land.[12](https://www.fishfarmingexpert.com/salmon-evolution/salmon-evolution-will-treat-fish-with-fresh-water-after-suspected-agd-outbreak/1519498)
 
-- **Notable Outbreaks:**
-    - **Tasmania (1984/1985):** The first identified outbreaks led to significant losses and increased awareness of AGD [4](https://en.wikipedia.org/wiki/Amoebic_gill_disease).
-    - **Norway:** Major outbreaks affected both wild and farmed salmon populations [4](https://en.wikipedia.org/wiki/Amoebic_gill_disease).
-    - **Scotland:** Severe outbreaks caused substantial economic impact, costing the industry up to A$230 million a year [1](https://thefishsite.com/disease-guide/amoebic-gill-disease-agd).
-
-- **Lessons Learned:** The importance of early detection, robust biosecurity, and coordinated response efforts in controlling AGD outbreaks [1](https://thefishsite.com/disease-guide/amoebic-gill-disease-agd) [2](https://www.fishfarmingexpert.com/amoebic-gill-disease/1147466) [4](https://en.wikipedia.org/wiki/Amoebic_gill_disease).
+**Lessons Learned:** Early detection through regular gill scoring and PCR, early treatment, and sharing data between farms in the same area were the measures that helped control AGD in both Scotland and Norway.[6](https://www.fishhealth.ie/FHU/sites/default/files/FHU_Files/Documents/7AGDgillissuesinScotlandIndustryperspectiveBerrill.pdf)[26](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025)
 
 ## Data Insights
 
@@ -112,35 +109,35 @@ There is no commercial vaccine against AGD. Functional feeds that support the im
 
 #### Norway
 
-- **AGD Incidence in Norway:**
-	- Growing concerns of AGD with a few outbreaks occurring in south west Norway in 2012 [9](https://www.fishhealth.ie/FHU/sites/default/files/FHU_Files/Documents/20LongitudinalstudyNorwayHytterod.pdf).
-	- By 2015-2016, AGD had become established but was not as severe as initially feared [10](https://web.archive.org/web/20230927110847/https://www.gillhealthinitiative.org/2017sessions)
-
-- **Geographical Spread:**
-	- In 2016, *Paramoeba perurans* was detected by real-time (RT)-PCR from the county Vest-Agder to Nord-Trøndelag [10](https://web.archive.org/web/20230927110847/https://www.gillhealthinitiative.org/2017sessions).
-	- Outbreaks of AGD were not detected north of Nord-Trøndelag [10](https://web.archive.org/web/20230927110847/https://www.gillhealthinitiative.org/2017sessions).
-
-- **Treatment & Management:**
-	- The Norwegian industry has become more experienced in handling AGD over time [10](https://web.archive.org/web/20230927110847/https://www.gillhealthinitiative.org/2017sessions).
-	- Control measures include gill scoring and early treatment with freshwater or hydrogen peroxide [10](https://web.archive.org/web/20230927110847/https://www.gillhealthinitiative.org/2017sessions) [12](https://www.fishfarmingexpert.com/salmon-evolution/salmon-evolution-will-treat-fish-with-fresh-water-after-suspected-agd-outbreak/1519498).
-	- In 2016, the number of treatments increased at sites on the southwest coast of Norway during autumn months [10](https://web.archive.org/web/20230927110847/https://www.gillhealthinitiative.org/2017sessions).
-	- Recent cases in 2023 have been managed with freshwater treatments, demonstrating the continued use of this method [11](https://www.fishfarmermagazine.com/2023/07/07/salmon-evolution-reports-success-in-tackling-agd/) [12](https://www.fishfarmingexpert.com/salmon-evolution/salmon-evolution-will-treat-fish-with-fresh-water-after-suspected-agd-outbreak/1519498).
+- **History:** First detected in 2006, then not found again until 2012. Since 2012, AGD has caused significant losses in Norwegian salmon farming.[26](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025)[25](https://doi.org/10.1111/j.1365-2761.2007.00893.x)
+- **Surveillance:** AGD is not notifiable in Norway, and many diagnoses are made at the cage side, so there is no complete national count.[26](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025)
+- **2025 situation:** Data from the Norwegian Veterinary Institute and private laboratories show AGD at 99 salmon farming sites in 2025, up from 73 in 2023 and 40 in 2024. Production area 6 had the most (41 sites), and disease was reported for the first time in production area 10, raising concern for northern Norway. The agent was also detected at another 171 salmon sites and 9 rainbow trout sites without an AGD diagnosis.[26](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025)
+- **Industry view:** In the Veterinary Institute's annual survey, gill disease and damage after delousing are again ranked as the most important health problems in salmon grow-out. AGD itself is seen as an increasing problem (19 of 114 respondents) but less as a cause of mortality.[26](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025)
+- **Treatment:** Hydrogen peroxide or fresh water. Fresh water is gentler on the fish and seems more effective against the amoeba. Neither is 100% effective, and treatment is sometimes repeated in the same production cycle. In some areas, experience has led to fewer treatments, as AGD can resolve naturally when conditions change in late autumn.[26](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025) An FHF-funded project found that freshwater treatment against AGD can be effective without harming gill health, if it starts before the disease becomes severe.[27](https://www.landbasedaq.no/aktuelt-fhf-gjellehelse/hvordan-ta-grep-om-gjellehelsen-fra-brannslukking-til-forebygging/2218530)
 
 #### Scotland
 
-- **AGD Incidence in Scotland:**
-	- Up to 2011: Rare/intermittent cases with negligible impact. 
-	- Mid to late 2011: First reports of gill challenges attributed to AGD [6](https://www.fishhealth.ie/FHU/sites/default/files/FHU_Files/Documents/7AGDgillissuesinScotlandIndustryperspectiveBerrill.pdf).
-	- 2024: Mowi Scotland reported severe biological issues, including a high level of AGD, linked to El Niño cyclical weather patterns [8](https://www.fishfarmermagazine.com/2024/02/14/mowi-scotland-battling-back-against-severe-biological-issues/).
+- **History:** Rare, intermittent cases with negligible impact until 2011; first gill problems attributed to AGD in mid to late 2011; many farms affected with significant impact in 2012; much improved from 2013, with most gill scores below 1 from 2014.[6](https://www.fishhealth.ie/FHU/sites/default/files/FHU_Files/Documents/7AGDgillissuesinScotlandIndustryperspectiveBerrill.pdf) In 2012, AGD was reported at 26 farms, all in the south of Scotland.[7](https://www.frdc.com.au/sites/default/files/products/2012-712-DLD-RTG.pdf)
+- **Current importance:** AGD and complex gill disease are the most significant marine gill diseases in Scottish salmon farming.[22](https://doi.org/10.1016/j.prevetmed.2022.105654) Mowi Scotland reported unusually intense biological problems in the last quarter of 2023, with a high level of AGD.[8](https://www.fishfarmermagazine.com/2024/02/14/mowi-scotland-battling-back-against-severe-biological-issues/)
+- **Risk:** Seawater above 12 °C is considered an important risk factor for AGD outbreaks in Scotland.[21](https://doi.org/10.1111/jfd.13047)
+- **Treatment:** Hydrogen peroxide, mostly in tarpaulins, is the only practical option for most farms. Freshwater use has been very limited because of the availability of fresh water, ownership and regulatory obstacles.[6](https://www.fishhealth.ie/FHU/sites/default/files/FHU_Files/Documents/7AGDgillissuesinScotlandIndustryperspectiveBerrill.pdf)
 
-- **Economic Impact:**
-	- In Scotland, AGD was estimated to cost the industry up to £30 million annually in 2011 [7](https://www.frdc.com.au/sites/default/files/products/2012-712-DLD-RTG.pdf).
-	- AGD management can account for up to 20% of production costs for some companies in affected regions [7](https://www.frdc.com.au/sites/default/files/products/2012-712-DLD-RTG.pdf).
+#### Ireland
 
-- **Treatment Regimes:**
-	- Scotland and Ireland have been using hydrogen peroxide treatments for AGD [7](https://www.frdc.com.au/sites/default/files/products/2012-712-DLD-RTG.pdf).
+- **History:** The first outbreak of AGD in Ireland was reported in 1996.[28](https://doi.org/10.1136/vr.139.14.348)
+- **2011 to 2012:** 12 of 23 marine farms were affected by AGD, all with stock losses. Nine sites treated with fresh water in wellboats, successfully (two had to re-treat), and six used hydrogen peroxide at 720 to 1,250 ppm for 15 to 20 minutes at 9 to 11 °C (two re-treated).[7](https://www.frdc.com.au/sites/default/files/products/2012-712-DLD-RTG.pdf)
 
+#### Australia
 
+- **Tasmania:** AGD has caused major losses in Tasmanian salmon farming every year since the mid-1980s.[26](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025) It is the most serious disease facing the Tasmanian industry and was estimated to account for 10 to 20% of Atlantic salmon production costs.[7](https://www.frdc.com.au/sites/default/files/products/2012-712-DLD-RTG.pdf)[29](https://doi.org/10.1046/j.1365-2761.2001.00329.x)
+- **Treatment:** Freshwater bathing has been the main treatment since the late 1980s.[23](https://doi.org/10.3390/microorganisms9050967) A bath lasts 2 to 3 hours, a farm can complete at most two baths a day, and fresh water can run short in drought years.[7](https://www.frdc.com.au/sites/default/files/products/2012-712-DLD-RTG.pdf)
+
+#### Chile
+
+- **Seasonal presence:** In sampling on the east coast of Chiloé Island, AGD and *Neoparamoeba perurans* were confirmed by histopathology and PCR at a farm in March and April 2013.[30](https://doi.org/10.20935/acadbiol7703)
+- **Surveillance data:** In SERNAPESCA passive surveillance data, farms reporting amoebiasis rose from 5 in 2013 to 496 in 2022, alongside a much larger increase in complex gill disease, sometimes together with AGD.[30](https://doi.org/10.20935/acadbiol7703)
+- **Species and distribution:** Atlantic salmon is the most affected species; coho salmon is affected less, and rainbow trout almost never. Cases peak in summer and autumn, are more common at island than mainland sites, and more common in Los Lagos than Aysén, with almost none in Magallanes.[30](https://doi.org/10.20935/acadbiol7703)
+- **Impact:** Probably low in Chile, because of the focus on Atlantic salmon and the continuous harvesting model.[30](https://doi.org/10.20935/acadbiol7703)
 
 ## Research and References
 
@@ -236,3 +233,15 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [23] Taylor, R. S., Slinger, J., Stratford, C., Rigby, M., & Wynne, J. W. (2021). Evaluation of the infectious potential of *Neoparamoeba perurans* following freshwater bathing treatments. *Microorganisms*, *9*(5), 967. https://doi.org/10.3390/microorganisms9050967
 
 [24] Wynne, J. W., Stratford, C., Slinger, J., Samsing, F., Rigby, M., McCulloch, R., Quezada-Rodriguez, P., & Taylor, R. S. (2020). The interaction between temperature and dose on the efficacy and biochemical response of Atlantic salmon to hydrogen peroxide treatment for amoebic gill disease. *Journal of Fish Diseases*, *43*(1), 39–48. https://doi.org/10.1111/jfd.13110
+
+[25] Steinum, T., Kvellestad, A., Rønneberg, L. B., Nilsen, H., Asheim, A., Fjell, K., Nygård, S. M. R., Olsen, A. B., & Dale, O. B. (2008). First cases of amoebic gill disease (AGD) in Norwegian seawater farmed Atlantic salmon, *Salmo salar* L., and phylogeny of the causative amoeba using 18S cDNA sequences. *Journal of Fish Diseases*, *31*(3), 205–214. https://doi.org/10.1111/j.1365-2761.2007.00893.x
+
+[26] Bornø, G., & Hansen, H. (2026). Amoebic gill disease (AGD), *Paramoeba perurans*. In T. Moldal, J. Wiik-Nielsen, V. H. S. Oliveira, J. C. Svendsen, & I. Sommerset (Eds.), *Norwegian fish health report 2025* (Norwegian Veterinary Institute Report No. 5b/2026, pp. 186–188). Norwegian Veterinary Institute. https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025
+
+[27] Lund, M., & Jørgensen, S. M. (2026, December 1). Hvordan ta grep om gjellehelsen: Fra brannslukking til forebygging [How to take control of gill health: From firefighting to prevention]. *LandbasedAQ*. https://www.landbasedaq.no/aktuelt-fhf-gjellehelse/hvordan-ta-grep-om-gjellehelsen-fra-brannslukking-til-forebygging/2218530
+
+[28] Rodger, H. D., & McArdle, J. F. (1996). An outbreak of amoebic gill disease in Ireland. *Veterinary Record*, *139*(14), 348–349. https://doi.org/10.1136/vr.139.14.348
+
+[29] Munday, B. L., Zilberg, D., & Findlay, V. (2001). Gill disease of marine fish caused by infection with *Neoparamoeba pemaquidensis*. *Journal of Fish Diseases*, *24*(9), 497–507. https://doi.org/10.1046/j.1365-2761.2001.00329.x
+
+[30] González-Poblete, L. (2025). The spatiotemporal distribution and risk factors of amoebic gill disease in the Chilean salmon farms 2013–2022. *Academia Biology*, *3*(2). https://doi.org/10.20935/acadbiol7703
