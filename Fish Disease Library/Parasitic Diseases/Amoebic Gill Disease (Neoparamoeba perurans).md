@@ -143,22 +143,26 @@ There is no commercial vaccine against AGD. Functional feeds that support the im
 
 ### Latest Research Findings
 
-Recent studies on Amoebic Gill Disease (AGD) have focused on various aspects of the disease, including its biology, epidemiology, diagnosis, and treatment. Here are some notable recent research findings:
-
-1. **"Amoebic gill disease and host response in Atlantic salmon (*Salmo salar* L.): A review"**  
-    Authors: Marcos-López, M., & Rodger, H. D.  
-    Reference: Marcos-López, M., & Rodger, H. D. (2020). Amoebic gill disease and host response in Atlantic salmon (*Salmo salar* L.): A review. *Parasite Immunology*, *42*(8), e12766. https://doi.org/10.1111/pim.12766  
-    [Link to study](https://doi.org/10.1111/pim.12766)
-2. **"A longitudinal study of amoebic gill disease on a marine Atlantic salmon farm utilising a real-time PCR assay for the detection of *Neoparamoeba perurans*"**  
-    Authors: Downes, J. K., Henshilwood, K., Collins, E. M., Ryan, A., O'Connor, I., Rodger, H. D., MacCarthy, E., & Ruane, N. M.  
-    Reference: Downes, J. K., Henshilwood, K., Collins, E. M., Ryan, A., O'Connor, I., Rodger, H. D., MacCarthy, E., & Ruane, N. M. (2015). A longitudinal study of amoebic gill disease on a marine Atlantic salmon farm utilising a real-time PCR assay for the detection of *Neoparamoeba perurans*. *Aquaculture Environment Interactions*, *7*(3), 239–251. https://doi.org/10.3354/aei00150  
-    [Link to study](https://doi.org/10.3354/aei00150)
-3. **"Hydrogen peroxide treatment in Atlantic salmon induces stress and detoxification response in a daily manner"**  
-    Authors: Vera, L. M., & Migaud, H.  
-    Reference: Vera, L. M., & Migaud, H. (2016). Hydrogen peroxide treatment in Atlantic salmon induces stress and detoxification response in a daily manner. *Chronobiology International*, *33*(5), 530–542. https://doi.org/10.3109/07420528.2015.1131164  
-    [Link to study](https://doi.org/10.3109/07420528.2015.1131164)
-
-These studies cover the host response to *Neoparamoeba perurans*, real-time PCR monitoring of AGD on farms, and the physiological effects of hydrogen peroxide treatment.
+1. **"A cohort study of gill infections, gill pathology and gill-related mortality in sea-farmed Atlantic salmon (*Salmo salar* L.): A descriptive analysis"**  
+    Authors: Østevik, L., Stormoen, M., Hellberg, H., Kraugerud, M., Manji, F., Lie, K.-I., Nødtvedt, A., Rodger, H., & Alarcón, M.  
+    Reference: Østevik, L., Stormoen, M., Hellberg, H., Kraugerud, M., Manji, F., Lie, K.-I., Nødtvedt, A., Rodger, H., & Alarcón, M. (2022). A cohort study of gill infections, gill pathology and gill-related mortality in sea-farmed Atlantic salmon (*Salmo salar* L.): A descriptive analysis. *Journal of Fish Diseases*, *45*(9), 1301–1321. https://doi.org/10.1111/jfd.13662  
+    Key finding: Following salmon groups in western Norway from the hatchery through their first year at sea, *Neoparamoeba perurans* appeared to be the most important cause of gill pathology. Coinfections with three or more putative gill pathogens were the norm.  
+    [Link to study](https://doi.org/10.1111/jfd.13662)
+2. **"Dynamics of gill responses to a natural infection with *Neoparamoeba perurans* in farmed Tasmanian Atlantic salmon"**  
+    Authors: Vallarino, M. C., Dagen, S. L., Costelloe, E., Oyenekan, S. I., Tinsley, J., Valdenegro, V., Król, E., Noguera, P., & Martin, S. A. M.  
+    Reference: Vallarino, M. C., Dagen, S. L., Costelloe, E., Oyenekan, S. I., Tinsley, J., Valdenegro, V., Król, E., Noguera, P., & Martin, S. A. M. (2024). Dynamics of gill responses to a natural infection with *Neoparamoeba perurans* in farmed Tasmanian Atlantic salmon. *Animals*, *14*(16), 2356. https://doi.org/10.3390/ani14162356  
+    Key finding: During a natural outbreak, gross gill score, histopathology and amoeba load correlated strongly. Fish varied widely in their response to the freshwater bath, and two inflammation-related genes were proposed as biomarkers for early detection of gill damage.  
+    [Link to study](https://doi.org/10.3390/ani14162356)
+3. **"Computer vision detects an association between gross gill score and ventilation rates in farmed Atlantic salmon (*Salmo salar*)"**  
+    Authors: Vo, Q. L. K., Pitt, K. A., Johnston, C., Kennedy, B., & Folkman, L.  
+    Reference: Vo, Q. L. K., Pitt, K. A., Johnston, C., Kennedy, B., & Folkman, L. (2025). Computer vision detects an association between gross gill score and ventilation rates in farmed Atlantic salmon (*Salmo salar*). *Journal of Fish Diseases*, *49*(3), e70055. https://doi.org/10.1111/jfd.70055  
+    Key finding: A camera-based model that counts mouth openings in videos from Tasmanian farms found that ventilation rate rose with gross gill score. It is not a diagnostic tool, but could flag cages for manual gill checks without handling the fish.  
+    [Link to study](https://doi.org/10.1111/jfd.70055)
+4. **"Investigating the genetic basis of susceptibility to amoebic gill disease and idiopathic gill lesions in Atlantic salmon populations using field data"**  
+    Authors: Ajasa, A. A., Boison, S. A., Aslam, M. L., Lillehammer, M., & Gjøen, H. M.  
+    Reference: Ajasa, A. A., Boison, S. A., Aslam, M. L., Lillehammer, M., & Gjøen, H. M. (2026). Investigating the genetic basis of susceptibility to amoebic gill disease and idiopathic gill lesions in Atlantic salmon populations using field data. *Genetics Selection Evolution*, *58*(1), 10. https://doi.org/10.1186/s12711-025-01025-6  
+    Key finding: Using gill scores from AGD outbreaks in Norway, a region on chromosome 12 was linked to AGD susceptibility and overlapped with a region linked to idiopathic gill lesions, suggesting partly shared genetic control. This can support selective breeding for gill health.  
+    [Link to study](https://doi.org/10.1186/s12711-025-01025-6)
 
 ## Conclusion
 
