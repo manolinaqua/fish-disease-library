@@ -67,38 +67,33 @@ As lesions spread, the epithelium thickens, lamellae fuse and the space between 
 
 **Diagnostic Methods**
 
-- **Clinical Examination:** Observation of physical signs, such as gill lesions and increased mucus production [1](https://thefishsite.com/disease-guide/amoebic-gill-disease-agd) [2](https://www.fishfarmingexpert.com/amoebic-gill-disease/1147466) [5](https://doi.org/10.3390/parasitologia2040023).
+- **Gross gill scoring:** White mucoid patches are scored on all gill arches. It is a cheap, presumptive field diagnosis and the routine monitoring tool on farms at risk of AGD.[14](https://doi.org/10.3390/ani11040991) In a field evaluation in Scotland, gross AGD scores almost never flagged healthy fish as diseased, but missed many truly affected fish (sensitivity 0.14 to 0.53, depending on the case definition).[22](https://doi.org/10.1016/j.prevetmed.2022.105654)
+- **Gill wet mounts:** Amoebae can be seen under the microscope, although they may be hidden in the proliferative tissue or remain attached to the epithelium.[14](https://doi.org/10.3390/ani11040991)
+- **Histopathology:** Shows the characteristic lesions (epithelial hyperplasia, lamellar fusion, amoebae in the lacunae between fused lamellae) and the stage of the disease.[14](https://doi.org/10.3390/ani11040991) The lesions are not pathognomonic, and sensitivity was lowest for histopathology in the Scottish study (0.23), probably because only one gill arch was sampled.[22](https://doi.org/10.1016/j.prevetmed.2022.105654)
+- **PCR on gill swabs:** Non-lethal confirmation of *Neoparamoeba perurans*. It is recommended because other, non-pathogenic amoebae also colonise damaged gills.[14](https://doi.org/10.3390/ani11040991) qPCR had the highest sensitivity for AGD (0.92).[22](https://doi.org/10.1016/j.prevetmed.2022.105654)
 
-- **Laboratory Tests:**
-    - **Histopathology:** Microscopic examination of gill tissues to identify characteristic lesions of AGD and the presence of amoeba [2](https://www.fishfarmingexpert.com/amoebic-gill-disease/1147466) [4](https://en.wikipedia.org/wiki/Amoebic_gill_disease).
-    - **PCR (Polymerase Chain Reaction):** Detects *Neoparamoeba perurans* genetic material in gill tissues [3](https://www.sciencedirect.com/topics/veterinary-science-and-veterinary-medicine/amoebic-gill-disease).
-    - **Gill Smears:** Examination of gill smears under a microscope to identify amoebic cells [2](https://www.fishfarmingexpert.com/amoebic-gill-disease/1147466) [4](https://en.wikipedia.org/wiki/Amoebic_gill_disease).
+Each method answers a different question, so gill health surveillance usually combines them: gross scoring for a quick presumptive diagnosis, PCR to confirm the amoeba, and histopathology to judge the cause, extent and chronology of the gill damage.[22](https://doi.org/10.1016/j.prevetmed.2022.105654)
 
 **Differential Diagnosis**
 
-- **Distinguishing AGD from Other Gill Diseases:** It is crucial to differentiate AGD from other gill diseases, such as bacterial gill disease (BGD) and parasitic infections (e.g., *Ichthyobodo necator*). [3](https://www.sciencedirect.com/topics/veterinary-science-and-veterinary-medicine/amoebic-gill-disease)
+AGD lesions can look like those of other chronic proliferative gill conditions. Complex gill disease (CGD) is the current term for multifactorial proliferative and inflammatory gill disease in Atlantic salmon, and *Neoparamoeba perurans* is often one of several agents involved.[14](https://doi.org/10.3390/ani11040991) A confirmed AGD diagnosis therefore needs the amoeba to be identified, ideally by PCR, together with the typical lesions. See [[Proliferative Gill Disease]].
 
 ### Treatment and Prevention
 
 **Treatment Options**
 
-- **Current Treatments:**
-    - **Freshwater Baths:** Immersion of fish in freshwater for 2 to 3 hours to reduce amoeba load on the gills [1](https://thefishsite.com/disease-guide/amoebic-gill-disease-agd) [2](https://www.fishfarmingexpert.com/amoebic-gill-disease/1147466) [4](https://en.wikipedia.org/wiki/Amoebic_gill_disease).
-    - **Hydrogen Peroxide Baths:** Use of hydrogen peroxide to treat affected fish [13](https://doi.org/10.1111/are.13627).
-    - **Other Treatments:** Chloramine, chlorine dioxide, and levamisole have also been used [4](https://en.wikipedia.org/wiki/Amoebic_gill_disease)
+- **Freshwater bath:** The main treatment for AGD, used in Tasmania since the late 1980s and increasingly in Ireland, Scotland and Norway. Fish are held in fresh water for 2 to 3 hours, now mostly in wellboats. Treatment loses efficacy if salinity rises above about 3 ppt. Some viable amoebae remain on the gills and others return to the sea with the used bathwater, so fish become reinfected and are bathed repeatedly.[23](https://doi.org/10.3390/microorganisms9050967)
+- **Hydrogen peroxide bath:** Used where fresh water is not available in large volumes.[14](https://doi.org/10.3390/ani11040991) A 20-minute bath reduces amoeba load and gill score but is only partially effective. In a trial, results were best at 1,000 mg/L and 12 °C; higher temperatures and doses damaged the gills without improving efficacy.[24](https://doi.org/10.1111/jfd.13110)
+- **Peracetic acid** is being evaluated as an alternative.[14](https://doi.org/10.3390/ani11040991)
 
-- **Experimental Treatments:** Research is ongoing into potential chemotherapeutants and novel treatment methods, including immunosupportive-based feeds, mucolytic compounds, and parasiticides [4](https://en.wikipedia.org/wiki/Amoebic_gill_disease).
+There is no commercial vaccine against AGD. Functional feeds that support the immune response and gill recovery are used commercially, and roe from breeds selected for AGD resistance is available.[14](https://doi.org/10.3390/ani11040991)
 
 **Preventive Measures**
 
-- **Biosecurity Protocols:**
-    - Implementing strict biosecurity measures to prevent the introduction and spread of *Neoparamoeba perurans* [2](https://www.fishfarmingexpert.com/amoebic-gill-disease/1147466).
-    - Regular monitoring of water quality and gill health to detect and address early signs of AGD [1](https://thefishsite.com/disease-guide/amoebic-gill-disease-agd) [2](https://www.fishfarmingexpert.com/amoebic-gill-disease/1147466).
-
-- **Farm Management Practices:**
-    - Reducing stocking densities to decrease the risk of amoeba transmission [2](https://www.fishfarmingexpert.com/amoebic-gill-disease/1147466).
-    - Using aeration and water flow management to maintain optimal oxygen levels and reduce organic matter [2](https://www.fishfarmingexpert.com/amoebic-gill-disease/1147466).
-    - Implementing fallowing periods and site rotations to break the infection cycle [2](https://www.fishfarmingexpert.com/amoebic-gill-disease/1147466).
+- **Early treatment:** Treat preventively during the colder season, before clinical AGD develops at warmer temperatures, since the disease is hard to control once established. Hydrogen peroxide is also safer and more effective at lower temperatures.[14](https://doi.org/10.3390/ani11040991)
+- **Regular gill scoring** of every cage or batch to detect AGD early.[14](https://doi.org/10.3390/ani11040991)
+- **Reduce infection pressure:** An affected salmon population releases large numbers of amoebae into the surrounding water, so early intervention limits spread within the farm. Cleaner fish can carry the amoeba after the salmon test negative.[20](https://doi.org/10.1111/jfd.12546)
+- **Hold used bathwater** before release: in an experiment, infectivity fell when used bathwater was held for 4 hours or more instead of 2 hours.[23](https://doi.org/10.3390/microorganisms9050967)
 
 ### Case Studies
 
@@ -235,3 +230,9 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [20] Hellebø, A., Stene, A., & Aspehaug, V. (2017). PCR survey for *Paramoeba perurans* in fauna, environmental samples and fish associated with marine farming sites for Atlantic salmon (*Salmo salar* L.). *Journal of Fish Diseases*, *40*(5), 661–670. https://doi.org/10.1111/jfd.12546
 
 [21] Benedicenti, O., Pottinger, T. G., Collins, C., & Secombes, C. J. (2019). Effects of temperature on amoebic gill disease development: Does it play a role? *Journal of Fish Diseases*, *42*(9), 1241–1258. https://doi.org/10.1111/jfd.13047
+
+[22] Boerlage, A. S., Ashby, A., Eze, J. I., Gunn, G. J., & Reeves, A. (2022). Field evaluation of diagnostic sensitivity (DSe) and specificity (DSp) of common tests for amoebic gill disease (AGD) and complex gill disease (CGD) in cultured Atlantic salmon (*Salmo salar*) in Scotland using Bayesian latent class models. *Preventive Veterinary Medicine*, *204*, 105654. https://doi.org/10.1016/j.prevetmed.2022.105654
+
+[23] Taylor, R. S., Slinger, J., Stratford, C., Rigby, M., & Wynne, J. W. (2021). Evaluation of the infectious potential of *Neoparamoeba perurans* following freshwater bathing treatments. *Microorganisms*, *9*(5), 967. https://doi.org/10.3390/microorganisms9050967
+
+[24] Wynne, J. W., Stratford, C., Slinger, J., Samsing, F., Rigby, M., McCulloch, R., Quezada-Rodriguez, P., & Taylor, R. S. (2020). The interaction between temperature and dose on the efficacy and biochemical response of Atlantic salmon to hydrogen peroxide treatment for amoebic gill disease. *Journal of Fish Diseases*, *43*(1), 39–48. https://doi.org/10.1111/jfd.13110
