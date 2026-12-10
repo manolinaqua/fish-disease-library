@@ -74,7 +74,8 @@ Each method answers a different question, so gill health surveillance usually co
 - **Gross gill scoring:** White mucoid patches are scored on all gill arches. It is a cheap, presumptive field diagnosis and the routine monitoring tool on farms at risk of AGD.[1](https://doi.org/10.3390/ani11040991) In a field evaluation in Scotland, gross AGD scores almost never flagged healthy fish as diseased, but missed many truly affected fish (sensitivity 0.14 to 0.53, depending on the case definition).[9](https://doi.org/10.1016/j.prevetmed.2022.105654)
 - **Gill wet mounts:** Amoebae can be seen under the microscope, although they may be hidden in the proliferative tissue or remain attached to the epithelium.[1](https://doi.org/10.3390/ani11040991)
 - **Histopathology:** Shows the characteristic lesions (epithelial hyperplasia, lamellar fusion, amoebae in the lacunae between fused lamellae) and the stage of the disease.[1](https://doi.org/10.3390/ani11040991) The lesions are not pathognomonic, and sensitivity was lowest for histopathology in the Scottish study (0.23), possibly because only one gill arch was sampled for histology.[9](https://doi.org/10.1016/j.prevetmed.2022.105654)
-- **PCR on gill swabs:** Non-lethal confirmation of *Neoparamoeba perurans*. It is recommended because other, non-pathogenic amoebae also colonise damaged gills.[1](https://doi.org/10.3390/ani11040991) qPCR had the highest sensitivity for AGD (0.92).[9](https://doi.org/10.1016/j.prevetmed.2022.105654)
+- **PCR on gill swabs:** Non-lethal confirmation of *Neoparamoeba perurans*. It is recommended because other, non-pathogenic amoebae also colonise damaged gills.[1](https://doi.org/10.3390/ani11040991) qPCR had the highest sensitivity for AGD (0.92).[9](https://doi.org/10.1016/j.prevetmed.2022.105654) Standard PCR cannot tell live from dead amoebae; treating samples with propidium monoazide before qPCR suppresses the signal from dead cells and can be used to check whether a treatment has killed the amoebae.[30](https://doi.org/10.1016/j.protis.2024.126068)
+- **Environmental monitoring:** The amoeba can also be detected by PCR in seawater and filter feeders around farms.[7](https://doi.org/10.1111/jfd.12546) In aquarium trials, Pacific oysters (*Magallana gigas*) took up and retained *Neoparamoeba perurans* DNA, so they could serve as simple natural samplers placed near the cages.[31](https://doi.org/10.1155/are/5374222)
 
 **Differential Diagnosis**
 
@@ -84,11 +85,11 @@ AGD lesions can look like those of other chronic proliferative gill conditions. 
 
 **Treatment Options**
 
-- **Freshwater bath:** The main treatment for AGD. Fish are held in fresh water for 2 to 3 hours, now mostly in wellboats, and efficacy drops if salinity rises above about 3 ppt. Some viable amoebae remain on the gills and others return to the sea with the used bathwater, so fish become reinfected and are bathed repeatedly. It has been used in Tasmania since the late 1980s and increasingly in Ireland, Scotland and Norway.[10](https://doi.org/10.3390/microorganisms9050967)
+- **Freshwater bath:** The main treatment for AGD. Fish are held in fresh water for 2 to 3 hours, now mostly in wellboats, and efficacy drops if salinity rises above about 3 ppt. Some viable amoebae remain on the gills and others return to the sea with the used bathwater, so fish become reinfected and are bathed repeatedly. It has been used in Tasmania since the late 1980s and increasingly in Ireland, Scotland and Norway.[10](https://doi.org/10.3390/microorganisms9050967) A shorter 15-minute bath in fresh water cooled to 3 °C was tested as an alternative, but it was no more effective than the standard 2-hour bath.[32](https://doi.org/10.3390/microorganisms10020202)
 - **Hydrogen peroxide bath:** Used where fresh water is not available in large volumes.[1](https://doi.org/10.3390/ani11040991) A 20-minute bath reduces amoeba load and gill score but is only partially effective. In a trial, results were best at 1,000 mg/L and 12 °C; higher temperatures and doses damaged the gills without improving efficacy.[11](https://doi.org/10.1111/jfd.13110)
-- **Peracetic acid** is being evaluated as an alternative.[1](https://doi.org/10.3390/ani11040991)
+- **Peracetic acid** has been tested as an alternative,[1](https://doi.org/10.3390/ani11040991) but so far without convincing results: in an experimental trial it did not resolve AGD and post-treatment mortality was higher in treated fish, especially at the higher dose (10 ppm for 15 minutes).[33](https://doi.org/10.3389/fimmu.2022.948897)
 
-There is no commercial vaccine against AGD. Functional feeds that support the immune response and gill recovery are used commercially, and roe from breeds selected for AGD resistance is available.[1](https://doi.org/10.3390/ani11040991)
+There is no commercial vaccine against AGD. Functional feeds that support the immune response and gill recovery are used commercially, and roe from breeds selected for AGD resistance is available.[1](https://doi.org/10.3390/ani11040991) Evidence for feeds is still limited: in a Norwegian field trial in fish with complex gill disease, three weeks on a commercial gill-health feed improved gill histology, but did not change AGD gill scores or amoeba load.[34](https://doi.org/10.1371/journal.pone.0304112)
 
 **Preventive Measures**
 
@@ -249,3 +250,13 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [28] Smith, A. J., Adams, M. B., Crosbie, P. B. B., Nowak, B. F., & Bridle, A. R. (2022). Size-dependent resistance to amoebic gill disease in naïve Atlantic salmon (*Salmo salar*). *Fish & Shellfish Immunology*, *122*, 437–445. https://doi.org/10.1016/j.fsi.2022.02.035
 
 [29] Herrero, A., Rodger, H., Hayward, A. D., Cousens, C., Bron, J. E., Dagleish, M. P., & Thompson, K. D. (2022). Prospective longitudinal study of putative agents involved in complex gill disorder in Atlantic salmon (*Salmo salar*). *Pathogens*, *11*(8), 878. https://doi.org/10.3390/pathogens11080878
+
+[30] Wynne, J. W., Rusu, A. G., Maynard, B. T., Rigby, M. L., & Taylor, R. S. (2024). Dead reckoning of protist viability with propidium monoazide (PMA)-quantitative PCR; a case study using *Neoparamoeba perurans*. *Protist*, *175*(6), 126068. https://doi.org/10.1016/j.protis.2024.126068
+
+[31] Bolte, B., Bissett, A., Craw, P., McDougall, C., & Wynne, J. W. (2026). The Pacific oyster (*Magallana gigas*) as a potential natural sampler for *Neoparamoeba perurans* detection. *Aquaculture Research*, *2026*, 5374222. https://doi.org/10.1155/are/5374222
+
+[32] Hudson, J., Adams, M., Jantawongsri, K., Dempster, T., & Nowak, B. F. (2022). Evaluation of low temperature and salinity as a treatment of Atlantic salmon against amoebic gill disease. *Microorganisms*, *10*(2), 202. https://doi.org/10.3390/microorganisms10020202
+
+[33] Lazado, C. C., Strand, D. A., Breiland, M. W., Furtado, F., Timmerhaus, G., Gjessing, M. C., Hytterød, S., Merkin, G. V., Pedersen, L.-F., Pittman, K. A., & Krasnov, A. (2022). Mucosal immune and stress responses of *Neoparamoeba perurans*-infected Atlantic salmon (*Salmo salar*) treated with peracetic acid shed light on the host-parasite-oxidant interactions. *Frontiers in Immunology*, *13*, 948897. https://doi.org/10.3389/fimmu.2022.948897
+
+[34] Vitale, M., Hoel, E., Yousaf, M. N., Kambestad, M. A., Mullins, J., Lagos, L., Berge, K., McGurk, C., & Pampanin, D. M. (2024). Effectiveness of functional feed ingredients to enhance gill disease in Atlantic salmon (*Salmo salar*, L.). *PLOS ONE*, *19*(6), e0304112. https://doi.org/10.1371/journal.pone.0304112
