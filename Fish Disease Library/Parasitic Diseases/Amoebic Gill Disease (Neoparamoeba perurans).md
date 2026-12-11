@@ -122,13 +122,13 @@ There is no commercial vaccine against AGD. Functional feeds that support the im
 
 - **History:** Rare, intermittent cases with negligible impact until 2011; first gill problems attributed to AGD in mid to late 2011; many farms affected with significant impact in 2012; much improved from 2013, with most gill scores below 1 from 2014.[13](https://www.fishhealth.ie/FHU/sites/default/files/FHU_Files/Documents/7AGDgillissuesinScotlandIndustryperspectiveBerrill.pdf) A 2012 report listed AGD at 26 farms, all in the south of Scotland.[17](https://www.frdc.com.au/sites/default/files/products/2012-712-DLD-RTG.pdf)
 - **Current importance:** AGD and complex gill disease are the most significant marine gill diseases in Scottish salmon farming.[9](https://doi.org/10.1016/j.prevetmed.2022.105654) Mowi Scotland reported unusually intense biological problems in the last quarter of 2023, with a high level of AGD.[18](https://www.fishfarmermagazine.com/2024/02/14/mowi-scotland-battling-back-against-severe-biological-issues/)
-- **Risk:** Seawater above 12 °C is considered an important risk factor for AGD outbreaks in Scotland.[8](https://doi.org/10.1111/jfd.13047)
 - **Treatment:** Hydrogen peroxide, mostly in tarpaulins, is the only practical option for most farms. Freshwater use has been very limited because of the availability of fresh water, ownership and regulatory obstacles.[13](https://www.fishhealth.ie/FHU/sites/default/files/FHU_Files/Documents/7AGDgillissuesinScotlandIndustryperspectiveBerrill.pdf)
 
 #### Ireland
 
 - **History:** An outbreak of AGD in farmed Atlantic salmon in Ireland was reported in 1996.[19](https://doi.org/10.1136/vr.139.14.348)
 - **Early 2010s:** A 2012 report found 12 of 23 marine farms affected by AGD, all with stock losses. Nine sites treated with fresh water in wellboats, successfully (two had to re-treat), and six used hydrogen peroxide at 720 to 1,250 ppm for 15 to 20 minutes at 9 to 11 °C (two re-treated).[17](https://www.frdc.com.au/sites/default/files/products/2012-712-DLD-RTG.pdf)
+- **Recent field data (2017):** On a farm in Bertraghboy Bay on the west coast, a salmon cohort followed from May to October showed the first gross AGD signs in mid-summer, and the farm gave two 3-hour freshwater baths during the season. The gill microbiome changed along with *Neoparamoeba perurans* levels, and gill mucus scrapings proved a useful non-lethal sample.[36](https://doi.org/10.1038/s41598-022-17008-2)
 
 #### Australia
 
@@ -137,8 +137,9 @@ There is no commercial vaccine against AGD. Functional feeds that support the im
 
 #### Chile
 
-- **Status:** Chile is one of the countries where AGD is a relevant disease of Atlantic salmon farming.[1](https://doi.org/10.3390/ani11040991)
+- **Status:** AGD affects mainly Atlantic salmon in Chile, less often coho salmon and almost never rainbow trout. Most cases are in the Los Lagos Region, especially at island sites, fewer in Aysén and almost none in Magallanes, and more farms are affected in summer and autumn. Its overall impact is considered probably lower than in other countries.[35](https://doi.org/10.20935/AcadBiol7703)
 - **First confirmed outbreak (2007):** Between May and November 2007, three Atlantic salmon farms around Chiloé Island reported mortality with gross gill lesions typical of AGD. Histology, PCR and in situ hybridisation confirmed *Neoparamoeba perurans*, the first confirmed AGD outbreak in Chile; earlier records were only incidental findings of amoebae on gills. Cumulative mortality from May to November was 11%, 38% and 54% at the three farms, but the fish also carried heavy *Caligus rogercresseyi* infestations (prevalence 100%; see [[Caligidosis (Caligus rogercresseyi)]]), so AGD may not have been the only cause. The outbreak followed unusually low rainfall and high salinity, at a relatively low water temperature of 9 to 12 °C.[21](https://doi.org/10.1016/j.aquaculture.2010.11.001)
+- **Surveillance (2013 to 2022):** In Sernapesca's passive surveillance data, AGD reports rose from 5 farms in 2013 to 496 in 2022, together with a sharp increase in complex gill disease. Outbreaks were discontinuous, lasted from 1 to 37 weeks per farm in a year, and affected almost only adult fish.[35](https://doi.org/10.20935/AcadBiol7703)
 - **Gill disease outbreak in Aysén (2019):** In harvest-size Atlantic salmon in the Cupquelan fjord, gills showed healed AGD-type lesions together with other proliferative lesions. *Neoparamoeba perurans* was present only at low levels, alongside *Candidatus* Piscichlamydia salmonis, *Candidatus* Branchiomonas cysticola and high loads of *Tenacibaculum maritimum*. The standard AGD gill score classified many affected fish as score 0, so the authors proposed a total gill score that also captures non-AGD lesions.[22](https://doi.org/10.3390/microorganisms9122605)
 - **Diagnostic implication:** In Chile, as elsewhere, AGD often appears within multifactorial (complex) gill disease, so gill scoring for AGD alone can underestimate gill damage.[1](https://doi.org/10.3390/ani11040991)[22](https://doi.org/10.3390/microorganisms9122605) See [[Proliferative Gill Disease]].
 
@@ -260,3 +261,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [33] Lazado, C. C., Strand, D. A., Breiland, M. W., Furtado, F., Timmerhaus, G., Gjessing, M. C., Hytterød, S., Merkin, G. V., Pedersen, L.-F., Pittman, K. A., & Krasnov, A. (2022). Mucosal immune and stress responses of *Neoparamoeba perurans*-infected Atlantic salmon (*Salmo salar*) treated with peracetic acid shed light on the host-parasite-oxidant interactions. *Frontiers in Immunology*, *13*, 948897. https://doi.org/10.3389/fimmu.2022.948897
 
 [34] Vitale, M., Hoel, E., Yousaf, M. N., Kambestad, M. A., Mullins, J., Lagos, L., Berge, K., McGurk, C., & Pampanin, D. M. (2024). Effectiveness of functional feed ingredients to enhance gill disease in Atlantic salmon (*Salmo salar*, L.). *PLOS ONE*, *19*(6), e0304112. https://doi.org/10.1371/journal.pone.0304112
+
+[35] González-Poblete, L. (2025). The spatiotemporal distribution and risk factors of amoebic gill disease in the Chilean salmon farms 2013–2022. *Academia Biology*, *3*(2). https://doi.org/10.20935/AcadBiol7703
+
+[36] Birlanga, V. B., McCormack, G., Ijaz, U. Z., MacCarthy, E., Smith, C., & Collins, G. (2022). Dynamic gill and mucus microbiomes during a gill disease episode in farmed Atlantic salmon. *Scientific Reports*, *12*, 16719. https://doi.org/10.1038/s41598-022-17008-2
