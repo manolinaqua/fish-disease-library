@@ -146,39 +146,46 @@ The clinical progression of salmon lice infestation correlates directly with par
 #### Chile
 
 - **Salmon Lice Incidence in Chile:**
-    - Salmon louse infections on salmon farms in Chile are caused by the species *Caligus rogercresseyi* [7](https://nasco.int/document/drug-resistance-in-sea-lice-and-integrated-lice-management-strategies/).
+    - Sea louse infections on salmon farms in Chile are caused by the species [[Caligidosis (Caligus rogercresseyi)|Caligus rogercresseyi]] [7](https://nasco.int/document/drug-resistance-in-sea-lice-and-integrated-lice-management-strategies/).
 
 - **Treatment & Management:**
     - Chile has implemented synchronized sea lice treatments [6](https://www.sciencedirect.com/science/article/pii/S0044848623010487).
 #### Norway
 
 - **Salmon Lice Incidene in Norway:**
-    - Salmon lice infenctions on salmon farms are caused in Norway by the species lepeophtheirus salmonis.
-    - Implementation of integrated pest management and advanced monitoring systems, including the use of mechanical methods to reduce medicine use [9](https://thefishsite.com/articles/solving-salmon-aquacultures-1-billion-question-sea-lice-jim-treasurer).
-
+    - Salmon lice remain the biggest parasitic challenge for farmed salmon in Norway [22](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fiskehelserapporten-2025/_/attachment/inline/363a7595-e0c3-4ee8-87e6-71ba808b4288:b3c8e9bf1ee7902bdc1ab93334e5219666ceabbd/Fiskehelserapporten%202025.pdf). 
+    - All farmers must count and report lice weekly, and national  averages follow a yearly cycle, lowest in spring and highest in autumn [22](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fiskehelserapporten-2025/_/attachment/inline/363a7595-e0c3-4ee8-87e6-71ba808b4288:b3c8e9bf1ee7902bdc1ab93334e5219666ceabbd/Fiskehelserapporten%202025.pdf).
 <div style="padding-top: 50px; padding-bottom: 50px;"><iframe title="Total Female Lice Pressure in Norway" aria-label="Interactive line chart" id="datawrapper-chart-7Nk3w" src="https://datawrapper.dwcdn.net/7Nk3w/2/" scrolling="no" frameborder="0" style="border: none;" width="800" height="672" data-external="1"></iframe></div>
 
 
 - **Economic Impact:**
-    - The economic impact includes treatment costs, reduced appetite, loss in biomass, and shortfall in production.
+    - Sea lice infestations cost the Norwegian salmon industry over **NOK 5 billion annually** in direct treatment costs and production losses [16](https://www.sciencedirect.com/science/article/abs/pii/S0044848619331680).
+    - The economic impact includes treatment costs, reduced  appetite, loss in biomass, and shortfall in production [18](https://www.havbrukslare.no/lakselus).
     - The new traffic light system designations for 2024 could potentially provide 21,000 metric tons of growth in green zones [12](https://www.intrafish.com/salmon/norways-new-traffic-light-system-could-provide-21-000-metric-tons-of-growth/2-1-1608570?zephr_sso_ott=lwkxiH).
 
 - **Treatment & Management:**
-    -  Norway implements a unique "[traffic light system](https://blog.manolinaqua.com/en/norway-sea-lice-traffic-light-2024)" to regulate Atlantic salmon production along its coast, aiming for predictable and sustainable growth in the aquaculture industry [14](https://www.salmonbusiness.com/how-does-norways-traffic-light-system-for-salmon-farming-work/).
-    - The system categorizes the Norwegian coastline into thirteen production zones, managed based on environmental indicators, primarily salmon lice infestation levels [14](https://www.salmonbusiness.com/how-does-norways-traffic-light-system-for-salmon-farming-work/).
-    - Each zone is assigned one of three colors – green, yellow, or red – which determine production regulations [14](https://www.salmonbusiness.com/how-does-norways-traffic-light-system-for-salmon-farming-work/):
+    - **Regulatory Framework: The Traffic Light System**
+        -  Norway implements a unique "[traffic light system](https://blog.manolinaqua.com/en/norway-sea-lice-traffic-light-2024)" to regulate Atlantic salmon production along its coast, aiming for predictable and sustainable growth in the aquaculture industry [14](https://www.salmonbusiness.com/how-does-norways-traffic-light-system-for-salmon-farming-work/).
+        - The system categorizes the Norwegian coastline into thirteen production zones (PO1–PO13), managed based on environmental indicators, primarily salmon lice infestation levels [14](https://www.salmonbusiness.com/how-does-norways-traffic-light-system-for-salmon-farming-work/).
+        - Each zone is assigned one of three colors – green, yellow, or red – which determine production regulations [14](https://www.salmonbusiness.com/how-does-norways-traffic-light-system-for-salmon-farming-work/):
         
-        - Green: Farmers permitted to expand production due to minimal impact on wild salmon from salmon lice.
-        - Yellow: Production levels maintained, indicating moderate impact on wild salmon.
-        - Red: Production reductions due to high salmon lice levels adversely affecting wild salmon.
+            - Green: Farmers permitted to expand production due to minimal impact on wild salmon from salmon lice.
+            - Yellow: Production levels maintained, indicating moderate impact on wild salmon.
+            - Red: Production reductions due to high salmon lice levels adversely affecting wild salmon.
         
-    - Combination of preventative methods, mechanical treatments, use of cleaner fish, and exploration of new treatments such as functional feeds and potentially vaccination.
-    - The government employs various sampling methods to evaluate salmon lice impact, including bait & net sampling, salmon trawling, and strategically placed cages [11](https://blog.manolinaqua.com/en/norway-sea-lice-traffic-light-2024).
+        - The government employs various sampling methods to evaluate salmon lice impact, including bait & net sampling, salmon trawling, and strategically placed cages [11](https://blog.manolinaqua.com/en/norway-sea-lice-traffic-light-2024).
+    - **Farm-Level Control & Treatment**
+        - Driven by widespread parasite drug resistance, non-  medicinal delousing expanded rapidly from around 2015 to replace conventional pesticides [22](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fiskehelserapporten-2025/_/attachment/inline/363a7595-e0c3-4ee8-87e6-71ba808b4288:b3c8e9bf1ee7902bdc1ab93334e5219666ceabbd/Fiskehelserapporten%202025.pdf). Primary methods include mechanical flushing, thermal baths, and freshwater baths in wellboats [18](https://www.havbrukslare.no/lakselus). 
+        - Medicinal treatments are still in use, but heavily restricted,  where treatments include in-feed medications (emamectin benzoate / SLICE) and bath treatments (azamethiphos, pyrethroids, hydrogen peroxide, and net-filtered imidacloprid / Ectosan in wellboats) [15](https://www.vetinst.no/en/diseases/salmon-lice).
+        - Preventive physical barriers (e.g. tarpaulin skirts, snorkel  cages), biological control (cleaner fish), optical laser systems are also used [18](https://www.havbrukslare.no/lakselus). 
+        - Long-term research focuses on selective breeding for host-resistance traits, functional feeds that strengthen mucosal skin barriers or deter larvae, and ongoing development of sea lice vaccines [36](https://pure.hw.ac.uk/ws/portalfiles/portal/141561787/fishes-05-00011-v2.pdf.)
+
 
 - **Recent Developments:**
-    - In 2024, six out of thirteen production areas were given a green light for increased production, five were yellow maintaining current levels, and two were red, where production will be reduced [13](https://hatcheryfm.com/fish/norway-sets-new-aquaculture-traffic-lights/)[14](https://www.salmonbusiness.com/how-does-norways-traffic-light-system-for-salmon-farming-work/).
+    - In June 2026, the Norwegian government set the traffic light  colors for 2026–2027, based on assessments of lice impact on wild salmon in 2024 and 2025. Three production areas were green, nine yellow and one red (PO3, Karmøy to Sotra), which faces a 6% capacity reduction [37](https://weareaquaculture.com/amp/story/news/aquaculture/norway-updates-traffic-light-aquaculture-zones-prompting-industry-backlash).
     - The overall female salmon lice pressure across Norway's production areas did not surpass the 100 million threshold for the first time in six years (2019 - 2024) [11](https://blog.manolinaqua.com/en/norway-sea-lice-traffic-light-2024).
     - However, a new report by Dr. Martin Jaffa challenges the efficacy of the Traffic Light System, asserting that it has failed to show any benefits for wild salmon and is flawed in its scientific basis [10](https://www.salmonbusiness.com/new-report-tears-into-norways-traffic-light-system-for-lice-control-finds-no-benefits-for-wild-fish/).
+    - The Institute of Marine Research has proposed splitting the 13 areas into 28 smaller zones, arguing that a finer geographical division would improve the management of sea lice emissions [38](https://www.salmonbusiness.com/norway-researchers-propose-doubling-salmon-farming-production-areas/)
 
 <div style="padding-top: 50px; padding-bottom: 50px;"><iframe title="Norway Traffic Light &amp;amp; Sea Lice Mortality Exposure" aria-label="Table" id="datawrapper-chart-Oheyp" src="https://datawrapper.dwcdn.net/Oheyp/3/" scrolling="no" frameborder="0" style="border: none;" width="800" height="537" padding-top=”50” padding-bottom=”50” data-external="1"></iframe></div>
 
@@ -205,7 +212,7 @@ Recent studies on salmon lice in salmonids have focused on various aspects of th
     Reference: Boerlage, A. S., et al. (2024). Sea lice management measures for farmed Atlantic salmon (*Salmo salar*) in Scotland: Costs and effectiveness. Aquaculture, 576, 739768.  
     [Link to study](https://www.sciencedirect.com/science/article/pii/S0044848623010487)
 2. **"Considering elements of natural strategies to control salmon lice in aquaculture"**  
-    Authors: Anne Stene1,*, Christina Carrozzo Hellevik2 , Helene Børretzen Fjørtoft1 , Gaspard Philis3
+    Authors: Anne Stene, Christina Carrozzo Hellevik , Helene Børretzen Fjørtoft , Gaspard Philis.
     Reference: (2022). Considering elements of natural strategies to control salmon lice in aquaculture. Aquaculture Environment Interactions, 14, 181-192.  
     [Link to study](https://www.int-res.com/articles/aei2022/14/q014p181.pdf)
 3. **"A gap analysis on modelling of sea lice infection pressure from salmon farms"**  
@@ -213,7 +220,7 @@ Recent studies on salmon lice in salmonids have focused on various aspects of th
     Reference: Murphy, S., et al. (2024). A gap analysis on modelling of sea lice infection pressure from salmon farms. Aquaculture Environment Interactions, 16, 27-42.  
     [Link to study](https://www.int-res.com/articles/aei2024/16/q016p027.pdf)
 
-These studies represent advancements in understanding the prevention, control, and economic impact of sea lice in various regions with significant salmon farming industries[](https://www.sciencedirect.com/science/article/pii/S0044848623010487)[](https://www.int-res.com/articles/aei2022/14/q014p181.pdf).
+These studies represent advancements in understanding the prevention, control, and economic impact of sea lice in various regions with significant salmon farming industries.
 
 
 ## Conclusion
@@ -307,5 +314,11 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [34] https://www.sciencedaily.com/releases/2012/11/121115133531.htm
 
 [35] https://www.forskning.no/fisk-fiskehelse-havforskningsinstituttet/dette-forte-til-eksplosjon-av-lakselus/2544599
+
+[36] https://pure.hw.ac.uk/ws/portalfiles/portal/141561787/fishes-05-00011-v2.pdf
+
+[37] https://weareaquaculture.com/amp/story/news/aquaculture/norway-updates-traffic-light-aquaculture-zones-prompting-industry-backlash.
+
+[38] https://www.salmonbusiness.com/norway-researchers-propose-doubling-salmon-farming-production-areas/
 - - - 
 
