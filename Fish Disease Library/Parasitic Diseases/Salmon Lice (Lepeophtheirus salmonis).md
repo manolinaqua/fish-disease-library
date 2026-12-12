@@ -135,19 +135,10 @@ The clinical progression of salmon lice infestation correlates directly with par
 **Real-World Examples**
 
 - **Notable Outbreaks:**
-	
-    - **Norway:** Salmon lice are a persistent issue in Norwegian salmon farms, prompting ongoing research and management efforts [6](https://www.sciencedirect.com/science/article/pii/S0044848623010487).
-    - **Scotland:** Scottish fish farms have faced challenges with salmon lice, leading to the development of innovative control strategies [2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388) [6](https://www.sciencedirect.com/science/article/pii/S0044848623010487).
-    - **Canada:** Canadian farms, particularly in British Columbia, have implemented various measures to manage salmon lice, including the use of cleaner fish and advanced monitoring technologies [2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388).
+	 - **Northern Norway (August 2024).** In 2024, Northern Norway  experiences a sharp surge in salmon lice driven largely by a late-summer marine heatwave. A 21-day heatwave starting August 5, 2024, pushed sea temperatures in Lofoten to a record 18 °C, which is 4 °C above normal, accelerating lice reproduction and infection pressure across farming sites and wild salmonids [35](https://www.forskning.no/fisk-fiskehelse-havforskningsinstituttet/dette-forte-til-eksplosjon-av-lakselus/2544599). Treatment capacity was stretched in several locations, and animal health staff faced difficult decisions about when and how to treat fish.
+    - **Canada:** **Broughton Archipelago, British Columbia, Canada (2001–2009).** A high prevalence of sea lice was first reported on juvenile wild pink salmon in 2001, and returns of spawners in 2002 were 97% lower than expected. Farmers moved anti-parasite treatments to fall and winter, and researchers estimated that lice-related mortality in migrating juvenile pink salmon fell from about 90% in the early 2000s to under 4% by 2009 [33](https://pmc.ncbi.nlm.nih.gov/articles/PMC3012511/)[34](https://www.sciencedaily.com/releases/2012/11/121115133531.htm)
     - **Chile:** Salmon louse infections on salmon farms are caused by the species *Caligus rogercresseyi*, covered in detail in [[Caligidosis (Caligus rogercresseyi)]] [7](https://nasco.int/document/drug-resistance-in-sea-lice-and-integrated-lice-management-strategies/).
 
-- **Response Strategies and Outcomes:**
-	
-    - **Norway:** Implementation of integrated pest management and advanced monitoring systems, including the use of mechanical methods to reduce medicine use [9](https://thefishsite.com/articles/solving-salmon-aquacultures-1-billion-question-sea-lice-jim-treasurer).
-    - **Scotland:** Development of national guidelines and collaborative research initiatives to combat salmon lice, including policies to minimize salmon lice abundance on cultured salmon in open net pens [6](https://www.sciencedirect.com/science/article/pii/S0044848623010487).
-    - **Canada:** Adoption of best practices for biosecurity, monitoring, and treatment to reduce the impact of salmon lice, including the use of veterinary drugs like Slice [2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388).
-
-- **Lessons Learned:** The importance of early detection, robust biosecurity, and the use of multiple control methods to manage salmon lice effectively. There's a growing emphasis on preventative methods, mechanical treatments, the use of cleaner fish, and exploration of new treatments such as functional feeds, vaccination, and genetic selection of salmon lice resistant salmon families [9](https://thefishsite.com/articles/solving-salmon-aquacultures-1-billion-question-sea-lice-jim-treasurer).
 
 ## Data Insights
 
@@ -163,6 +154,7 @@ The clinical progression of salmon lice infestation correlates directly with par
 
 - **Salmon Lice Incidene in Norway:**
     - Salmon lice infenctions on salmon farms are caused in Norway by the species lepeophtheirus salmonis.
+    - Implementation of integrated pest management and advanced monitoring systems, including the use of mechanical methods to reduce medicine use [9](https://thefishsite.com/articles/solving-salmon-aquacultures-1-billion-question-sea-lice-jim-treasurer).
 
 <div style="padding-top: 50px; padding-bottom: 50px;"><iframe title="Total Female Lice Pressure in Norway" aria-label="Interactive line chart" id="datawrapper-chart-7Nk3w" src="https://datawrapper.dwcdn.net/7Nk3w/2/" scrolling="no" frameborder="0" style="border: none;" width="800" height="672" data-external="1"></iframe></div>
 
@@ -200,6 +192,7 @@ The clinical progression of salmon lice infestation correlates directly with par
 
 - **Treatment Regimes:**
     - Use of emamectin benzoate against infestations of *Lepeophtheirus salmonis* on farmed Atlantic salmon from 2002–2006 [6](https://www.sciencedirect.com/science/article/pii/S0044848623010487).
+    - Development of national guidelines and collaborative research initiatives to combat salmon lice, including policies to minimize salmon lice abundance on cultured salmon in open net pens [6](https://www.sciencedirect.com/science/article/pii/S0044848623010487).
 
 ## Research and References
 
@@ -225,7 +218,7 @@ These studies represent advancements in understanding the prevention, control, a
 
 ## Conclusion
 
-Salmon lice remain a significant challenge for aquaculture, necessitating diligent management and preventive measures. By implementing robust biosecurity protocols, investing in ongoing research, and fostering industry-wide cooperation, fish health managers and veterinarians can mitigate the impact of sea lice and ensure the sustainability of aquaculture operations. This comprehensive guide aims to provide the necessary information and resources to effectively manage sea lice and support the health and welfare of farmed fish.
+Salmon lice remain a significant challenge for aquaculture, necessitating diligent management and preventive measures. By implementing robust biosecurity protocols, investing in ongoing research, and fostering industry-wide cooperation, fish health managers and veterinarians can mitigate the impact of sea lice and ensure the sustainability of aquaculture operations. The importance of early detection, robust biosecurity, and the use of multiple control methods to manage salmon lice effectively is highlighted. There's a growing emphasis on preventative methods, mechanical treatments, the use of cleaner fish, and exploration of new treatments such as functional feeds, vaccination, and genetic selection of salmon lice resistant salmon families [9](https://thefishsite.com/articles/solving-salmon-aquacultures-1-billion-question-sea-lice-jim-treasurer). This comprehensive guide aims to provide the necessary information and resources to effectively manage sea lice and support the health and welfare of farmed fish.
 
 ### Call to Action
 
@@ -308,5 +301,11 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [31] https://www.vetinst.no/fagomrader/dyrevelferd/faktaark/velferdsutfordringer-hos-arter-brukt-som-rensefisk
 
 [32] https://www.gov.scot/publications/welfare-cleaner-fish-used-scottish-salmon-industry-scottish-animal-welfare-commission/pages/3/ 
+
+[33] https://pmc.ncbi.nlm.nih.gov/articles/PMC3012511/
+
+[34] https://www.sciencedaily.com/releases/2012/11/121115133531.htm
+
+[35] https://www.forskning.no/fisk-fiskehelse-havforskningsinstituttet/dette-forte-til-eksplosjon-av-lakselus/2544599
 - - - 
 
