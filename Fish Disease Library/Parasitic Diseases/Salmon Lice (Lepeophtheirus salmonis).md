@@ -225,7 +225,7 @@ These studies represent advancements in understanding the prevention, control, a
 
 ## Conclusion
 
-Salmon lice remain a significant challenge for aquaculture, necessitating diligent management and preventive measures. By implementing robust biosecurity protocols, investing in ongoing research, and fostering industry-wide cooperation, fish health managers and veterinarians can mitigate the impact of sea lice and ensure the sustainability of aquaculture operations. The importance of early detection, robust biosecurity, and the use of multiple control methods to manage salmon lice effectively is highlighted. There's a growing emphasis on preventative methods, mechanical treatments, the use of cleaner fish, and exploration of new treatments such as functional feeds, vaccination, and genetic selection of salmon lice resistant salmon families [9](https://thefishsite.com/articles/solving-salmon-aquacultures-1-billion-question-sea-lice-jim-treasurer). This comprehensive guide aims to provide the necessary information and resources to effectively manage sea lice and support the health and welfare of farmed fish.
+Salmon lice remain a significant challenge for aquaculture, necessitating diligent management and preventive measures. By implementing robust biosecurity protocols, investing in ongoing research, and fostering industry-wide cooperation, fish health managers and veterinarians can mitigate the impact of sea lice and ensure the sustainability of aquaculture operations. The importance of early detection, robust biosecurity, and the use of multiple control methods to manage salmon lice effectively is highlighted. The widespread emergence of parasite drug resistance across conventional chemical therapeutants has forced a fundamental paradigm shift away from reactive medicinal treatments toward non-medicinal delousing and proactive preventative controls. By combining preventative barriers, innovative technologies, and sustainable farming practices, fish health managers can effectively safeguard farmed fish welfare while protecting wild salmonid populations and ensuring the future of marine aquaculture.
 
 ### Call to Action
 
@@ -233,7 +233,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 
 ---
 
-**Last Modified:** 2024-08-15
+**Last Modified:** 2026-12-12
 
 **Tags:**  #SeaLice, #Salmonids, #Trout, #AtlanticSalmon, #Norway, #Scotland, #Chile, #parasiticdisease, #parasite, #lepeophtheirussalmonis, #caligusrogercresseyi
 ##### Other Parasitic Diseases
