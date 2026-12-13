@@ -36,43 +36,41 @@ Gill disease in the marine phase has become one of the most significant health c
 
 ### Common Signs
 
-- **Physical Signs:**
-    - **Gill Proliferation:** Thickened, swollen, and pale gills with excessive mucus production [1](https://doi.org/10.1111/raq.12426) [2](https://doi.org/10.3390/microorganisms9122605).
-    - **Gill Lesions:** White or greyish nodules and lesions on the gills [2](https://doi.org/10.3390/microorganisms9122605).
-    - **Haemorrhages:** Reddened areas in the gill tissues due to bleeding [2](https://doi.org/10.3390/microorganisms9122605).
-    - **Respiratory Distress:** Rapid or labored breathing due to impaired gill function [1](https://doi.org/10.1111/raq.12426).
+- **Behavioural Signs:**
+    - Reduced appetite and lethargy, with increased mortality in some pens. Over time, gill problems can spread to every pen on a site.[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks)
+    - Signs are worst late in the disease and during stressful events such as delousing or transport. Fish with damaged gills tolerate low oxygen poorly and can suffocate, and extreme mortality during delousing has been linked to chronic gill inflammation.[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks)
 
-- **Behavioural Changes:**
-    - **Lethargy:** Reduced activity and slow swimming [1](https://doi.org/10.1111/raq.12426).
-    - **Loss of Appetite:** Decreased feeding behaviour and significant weight loss [1](https://doi.org/10.1111/raq.12426).
-    - **Abnormal Swimming Patterns:** Fish may swim near the surface or close to aeration points to compensate for reduced oxygen uptake [1](https://doi.org/10.1111/raq.12426).
+- **Gross Signs:**
+    - Gills lose their dark red colour and can look pale, patchily discoloured and slimy. Affected fish are often in poor condition.[1](https://doi.org/10.1111/raq.12426)[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks)
+    - Swollen or thickened gill filaments and white streaks or patches on individual filaments.[2](https://doi.org/10.3390/microorganisms9122605)
 
-**Progression of Clinical Signs**
-
-- **Early Stages:** Mild signs such as reduced feed intake and slight lethargy [1](https://doi.org/10.1111/raq.12426).
-
-- **Advanced Stages:** Pronounced physical signs including gill proliferation, lesions, and respiratory distress, leading to high mortality if not managed [1](https://doi.org/10.1111/raq.12426) [2](https://doi.org/10.3390/microorganisms9122605).
-
-- **Impact on Fish Health:** PGD severely compromises respiratory function, leading to stress, reduced growth rates, and higher susceptibility to secondary infections [1](https://doi.org/10.1111/raq.12426).
+- **Histopathology:**
+    - A mix of epithelial cell hyperplasia, inflammation, circulatory changes (such as telangiectasia and haemorrhage) and cell death. These are the four features that define PGI, and epitheliocysts are present in some cases.[1](https://doi.org/10.1111/raq.12426)[3](https://doi.org/10.1371/journal.pone.0222926)
+    - The changes reduce the surface area of the gill available for gas exchange, so affected fish cope less well with stress.[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks)
+    - Gill disease is often detected only in its chronic phase, when the damage is already severe enough to cause serious breathing problems.[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks)
 
 ### Causes of Complex Gill Disease
 
-**Etiology**
+CGD can be caused by one agent alone or by several factors acting at the same time or one after another. Apart from *Neoparamoeba perurans*, none of the main gill agents has been cultured, so controlled infection studies are difficult and the role of each agent is still unclear.[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks)
 
-- **Causative Agents:** Multiple pathogens can be associated with PGD in salmonids, including:
-    - **Parasites:** *Ichthyobodo* spp., *Neoparamoeba* sp. [1](https://doi.org/10.1111/raq.12426) [4](https://doi.org/10.1007/s00705-023-05866-8)
-    - **Bacteria:** *Flexibacter*/*Flavobacterium*, '*Candidatus* Branchiomonas cysticola' [1](https://doi.org/10.1111/raq.12426) [4](https://doi.org/10.1007/s00705-023-05866-8)
-    - **Viruses:** Salmon gill poxvirus (SGPV) [4](https://doi.org/10.1007/s00705-023-05866-8)
+**Infectious Agents**
 
-- **Transmission Methods:**
-    - **Waterborne:** Pathogens spread through water, particularly in conditions of high fish density and poor water quality [1](https://doi.org/10.1111/raq.12426).
-    - **Direct Contact:** Spread between infected and healthy fish through close proximity [1](https://doi.org/10.1111/raq.12426).
+- **'*Candidatus* Branchiomonas cysticola':** A bacterium that forms epitheliocysts (bacteria packed inside gill epithelial cells). It can on its own meet the criteria for CGD and is linked to vascular damage, inflammation, necrosis and epithelial overgrowth, both early in production (including in RAS) and at sea. It can be present without visible epitheliocysts.[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks) In a study of 22 Norwegian sea farms with gill disease, it was found in all but one.[3](https://doi.org/10.1371/journal.pone.0222926)
+- ***Desmozoon lepeophtherii* (syn. *Paranucleospora theridion*):** A microsporidian first described from salmon lice. It is common in gills in southern and mid-Norway, even in healthy fish, but much more abundant in fish with severe gill inflammation, and less common in northern Norway.[3](https://doi.org/10.1371/journal.pone.0222926)[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks) See [[Paranucleospora theridion]].
+- **Salmon gill poxvirus (SGPV):** Causes high mortality in freshwater and has been found at all stages of production.[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks) It damages the gill epithelial barrier and may precede and worsen amoebic gill disease.[1](https://doi.org/10.1111/raq.12426)
+- ***Neoparamoeba perurans*:** The cause of amoebic gill disease. It usually dominates when present, but can also be one of several agents in CGD.[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks) See [[Amoebic Gill Disease (Neoparamoeba perurans)]].
+- **Other agents** detected in CGD cases include *Tenacibaculum maritimum* (formerly *Flexibacter maritimus*), '*Candidatus* Piscichlamydia salmonis', Atlantic salmon paramyxovirus (ASPV), salmonid alphavirus (SAV), *Ichthyobodo* spp., *Trichodina* spp. and *Parvicapsula pseudobranchicola*.[1](https://doi.org/10.1111/raq.12426) ASPV did not cause gill disease on its own in challenge experiments.[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks)
 
-**Risk Factors**
+**Environmental and Management Risk Factors**
 
-- **Environmental Factors:** Poor water quality, high stocking densities, and stress conditions can increase susceptibility to PGD [1](https://doi.org/10.1111/raq.12426).
+- **Gill insults:** Harmful algae, gelatinous zooplankton such as jellyfish, and biofouling organisms released into the pens during in situ net washing.[1](https://doi.org/10.1111/raq.12426)
+- **Treatments and handling:** Formalin and hydrogen peroxide baths can damage gills or worsen existing gill disease. Lice skirts, frequent handling and mechanical delousing have also been suggested as risk factors.[1](https://doi.org/10.1111/raq.12426)
+- **Other factors:** Salmon genetic strain, water eutrophication and pollution, nutritional deficits and concurrent disease.[1](https://doi.org/10.1111/raq.12426)
 
-- **Farm Management Practices:** Ineffective biosecurity measures and lack of routine health monitoring can facilitate the spread of pathogens [1](https://doi.org/10.1111/raq.12426).
+**Seasonality and Geography**
+
+- In Norway and Scotland, CGD occurs mainly from late summer to early winter.[1](https://doi.org/10.1111/raq.12426) In Norway, outbreaks typically hit fish that were put to sea the previous spring.[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks)
+- In Norway, proliferative-type gill disease mainly occurs in the west of the country.[1](https://doi.org/10.1111/raq.12426)
 
 ### Diagnosis
 
@@ -206,3 +204,5 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [3] Gjessing, M. C., Steinum, T., Olsen, A. B., Lie, K. I., Tavornpanich, S., Colquhoun, D. J., & Gjevre, A.-G. (2019). Histopathological investigation of complex gill disease in sea farmed Atlantic salmon. *PLOS ONE*, *14*(10), e0222926. https://doi.org/10.1371/journal.pone.0222926
 
 [4] Nylund, A., Kloster-Jensen, T., Mohammadi, F., Lagadec, E., & Plarre, H. (2023). Genotyping tool for salmonid gill pox virus (SGPV) obtained from farmed and wild Atlantic salmon (*Salmo salar*). *Archives of Virology*, *168*(10), 249. https://doi.org/10.1007/s00705-023-05866-8
+
+[5] Norwegian Veterinary Institute. (2025, March 6). *Kompleks gjellesykdom hos laks* [Complex gill disease in salmon]. https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks
