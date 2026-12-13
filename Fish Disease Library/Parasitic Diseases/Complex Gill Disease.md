@@ -74,36 +74,32 @@ CGD can be caused by one agent alone or by several factors acting at the same ti
 
 ### Diagnosis
 
-**Diagnostic Methods**
+Gill disease needs a complete investigation for an accurate diagnosis: history, clinical signs, gross gill examination, histopathology, parasitology, water samples and molecular tests.[1](https://doi.org/10.1111/raq.12426) Each test answers a different question, so surveillance works best when they are combined.[6](https://doi.org/10.1016/j.prevetmed.2022.105654)
 
-- **Clinical Examination:** Observation of physical and behavioural signs indicative of PGD [1](https://doi.org/10.1111/raq.12426) [2](https://doi.org/10.3390/microorganisms9122605).
-
-- **Laboratory Tests:**
-    - **Histopathology:** Microscopic examination of gill tissues to identify characteristic lesions and pathogens [2](https://doi.org/10.3390/microorganisms9122605).
-    - **PCR (Polymerase Chain Reaction):** Detects specific pathogens associated with PGD, such as SGPV [4](https://doi.org/10.1007/s00705-023-05866-8).
-    - **Gross Pathological Scoring:** A novel total gill scoring system has been developed to assess gross pathological changes [2](https://doi.org/10.3390/microorganisms9122605).
+- **Gross gill scoring:** A low-cost presumptive diagnosis on the farm. In Scotland, a total gill score detected CGD better (sensitivity about 0.81) than the older gross PGD score (about 0.53), and both rarely flagged healthy fish as diseased.[6](https://doi.org/10.1016/j.prevetmed.2022.105654) In a Chilean case study, a scoring system that counted both AGD-type and other gill lesions matched histopathology better than the AGD score alone, which missed many affected fish.[2](https://doi.org/10.3390/microorganisms9122605)
+- **Histopathology:** Shows the type, extent, severity and chronology of gill damage, and is the routine gill examination at the Norwegian Veterinary Institute.[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks)[6](https://doi.org/10.1016/j.prevetmed.2022.105654) Because co-infections are common, interpreting the lesions is difficult.[3](https://doi.org/10.1371/journal.pone.0222926) In the Scottish study its sensitivity was low, possibly because a fixed gill arch was sampled rather than the worst affected one.[6](https://doi.org/10.1016/j.prevetmed.2022.105654)
+- **PCR and in situ methods:** Confirm which agents are present, such as SGPV, *Desmozoon lepeophtherii*, '*Candidatus* Branchiomonas cysticola' and *Neoparamoeba perurans*.[3](https://doi.org/10.1371/journal.pone.0222926)[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks) A molecular test is needed to confirm SGPV, because its typical lesion (death of gill epithelial cells) is not always seen.[1](https://doi.org/10.1111/raq.12426) In situ hybridisation can show '*Ca.* B. cysticola' even when no epitheliocysts are visible.[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks)
 
 **Differential Diagnosis**
 
-- **Distinguishing PGD from Other Gill Diseases:** It is crucial to differentiate PGD from other gill diseases, such as amoebic gill disease (AGD) and complex gill disease (CGD) [1](https://doi.org/10.1111/raq.12426) [2](https://doi.org/10.3390/microorganisms9122605) [1](https://doi.org/10.1111/raq.12426).
+- **Amoebic gill disease (AGD):** *N. perurans* produces a recognisable lesion pattern, but finding typical AGD does not rule out simultaneous infection with other gill agents.[3](https://doi.org/10.1371/journal.pone.0222926) See [[Amoebic Gill Disease (Neoparamoeba perurans)]].
+- **Non-infectious gill damage:** Harmful algae, jellyfish, chemical treatments and handling can all damage gills on their own.[1](https://doi.org/10.1111/raq.12426)[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks)
 
 ### Treatment and Prevention
 
-**Treatment Options**
+There is no specific treatment for CGD.[3](https://doi.org/10.1371/journal.pone.0222926) Little is known about why salmon develop it or how it progresses, which makes prevention and control difficult.[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks)
 
-- **Current Treatments:** There are no specific treatments for PGD. Management focuses on preventing the spread and mitigating the impact through biosecurity measures and supportive care [1](https://doi.org/10.1111/raq.12426).
-- **Experimental Treatments:** Research is ongoing into potential antiparasitic agents and other therapeutic approaches [1](https://doi.org/10.1111/raq.12426).
+**Management of Outbreaks**
+
+- Measures used in CGD cases include extra oxygen or aeration in the pens, freshwater baths, short tarpaulin skirts or booms against surface algae and jellyfish, functional feeds, and in rare cases oral broad-spectrum antibiotics.[1](https://doi.org/10.1111/raq.12426)
+- Avoid moving, handling or otherwise stressing fish with gill disease.[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks) For SGPV, the effects of an outbreak can be reduced by stopping feeding, raising dissolved oxygen and avoiding stress.[1](https://doi.org/10.1111/raq.12426)
 
 **Preventive Measures**
 
-- **Biosecurity Protocols:**
-    - Implementing strict quarantine measures for new stock to prevent the introduction of pathogens [1](https://doi.org/10.1111/raq.12426).
-    - Regular disinfection of equipment and facilities to minimize the risk of contamination [1](https://doi.org/10.1111/raq.12426).
-
-- **Farm Management Practices:**
-    - Reducing stocking densities to decrease the risk of pathogen transmission [1](https://doi.org/10.1111/raq.12426).
-    - Regular health monitoring and early detection programs to identify and manage outbreaks promptly [1](https://doi.org/10.1111/raq.12426) [2](https://doi.org/10.3390/microorganisms9122605) [1](https://doi.org/10.1111/raq.12426).
-    - Implementing all-in/all-out stocking practices to reduce the risk of spreading infections [1](https://doi.org/10.1111/raq.12426).
+- Check gills regularly so that gill disease is diagnosed early and operations can be planned around it.[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks)
+- Investigate gill bleeding seen during routine handling, for example at lice counts.[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks)
+- Follow good husbandry and biosecurity practice, which is the current recommendation for SGPV.[1](https://doi.org/10.1111/raq.12426)
+- There is no vaccine. Vaccination could become an option if specific bacteria or viruses are confirmed as key causes.[1](https://doi.org/10.1111/raq.12426)
 
 ### Case Studies
 
@@ -206,3 +202,5 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [4] Nylund, A., Kloster-Jensen, T., Mohammadi, F., Lagadec, E., & Plarre, H. (2023). Genotyping tool for salmonid gill pox virus (SGPV) obtained from farmed and wild Atlantic salmon (*Salmo salar*). *Archives of Virology*, *168*(10), 249. https://doi.org/10.1007/s00705-023-05866-8
 
 [5] Norwegian Veterinary Institute. (2025, March 6). *Kompleks gjellesykdom hos laks* [Complex gill disease in salmon]. https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks
+
+[6] Boerlage, A. S., Ashby, A., Eze, J. I., Gunn, G. J., & Reeves, A. (2022). Field evaluation of diagnostic sensitivity (DSe) and specificity (DSp) of common tests for amoebic gill disease (AGD) and complex gill disease (CGD) in cultured Atlantic salmon (*Salmo salar*) in Scotland using Bayesian latent class models. *Preventive Veterinary Medicine*, *204*, 105654. https://doi.org/10.1016/j.prevetmed.2022.105654
