@@ -43,7 +43,7 @@ Gill disease in the marine phase has become one of the most significant health c
 ### Common Signs
 
 - **Behavioural Signs:**
-    - Reduced appetite and lethargy, with increased mortality in some pens. Over time, gill problems can spread to every pen on a site.[3](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks)
+    - Reduced appetite and lethargy, with increased mortality in some pens. Over time, gill problems can affect fish in every pen on a site.[3](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks)
     - Signs are worst late in the disease and during stressful events such as delousing or transport. Fish with damaged gills tolerate low oxygen poorly and can suffocate, and extreme mortality during delousing has been linked to chronic gill inflammation.[3](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks)
 
 - **Gross Signs:**
@@ -57,11 +57,11 @@ Gill disease in the marine phase has become one of the most significant health c
 
 ### Causes of Complex Gill Disease
 
-CGD can be caused by one agent alone or by several factors acting at the same time or one after another. Apart from *Neoparamoeba perurans*, none of the main gill agents has been cultured, so controlled infection studies are difficult and the role of each agent is still unclear.[3](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks)
+CGD can be caused by one agent alone or by several factors acting at the same time or one after another. Apart from *Neoparamoeba perurans* and *Tenacibaculum* spp., most gill pathogens have not been cultured, so controlled infection studies are difficult and the role of each agent is still unclear.[3](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks)[5](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025)
 
 **Infectious Agents**
 
-- **'*Candidatus* Branchiomonas cysticola':** A bacterium that forms epitheliocysts (bacteria packed inside gill epithelial cells). It can on its own meet the criteria for CGD and is linked to vascular damage, inflammation, necrosis and epithelial overgrowth, both early in production (including in RAS) and at sea. It can be present without visible epitheliocysts.[3](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks) In a study of 22 Norwegian sea farms with gill disease, it was found in all but one.[2](https://doi.org/10.1371/journal.pone.0222926)
+- **'*Candidatus* Branchiomonas cysticola':** A bacterium that forms epitheliocysts (bacteria packed inside gill epithelial cells). It can on its own meet the criteria for CGD and is linked to vascular damage, inflammation, necrosis and epithelial overgrowth, both early in production (including in RAS) and at sea. It can be present without visible epitheliocysts.[3](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks) In a study of 22 Norwegian sea farms with suspected gill disease, it was found in all but one.[2](https://doi.org/10.1371/journal.pone.0222926)
 - ***Desmozoon lepeophtherii* (syn. *Paranucleospora theridion*):** A microsporidian first described from salmon lice. It is common in gills in southern and mid-Norway, even in healthy fish, but much more abundant in fish with severe gill inflammation, and less common in northern Norway.[2](https://doi.org/10.1371/journal.pone.0222926)[3](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks) See [[Paranucleospora theridion]].
 - **Salmon gill poxvirus (SGPV):** Causes high mortality in freshwater and has been found at all stages of production.[3](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks) It damages the gill epithelial barrier and may precede and worsen amoebic gill disease.[1](https://doi.org/10.1111/raq.12426) Infected populations can show no signs, and outbreaks can be triggered when the fish's immune response is weakened, for example by stress.[5](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025)
 - ***Neoparamoeba perurans*:** The cause of amoebic gill disease. It usually dominates when present, but can also be one of several agents in CGD.[3](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks) See [[Amoebic Gill Disease (Neoparamoeba perurans)]].
@@ -75,8 +75,8 @@ CGD can be caused by one agent alone or by several factors acting at the same ti
 
 **Seasonality and Geography**
 
-- In Norway and Scotland, CGD occurs mainly from late summer to early winter.[1](https://doi.org/10.1111/raq.12426) In Norway, outbreaks typically hit fish that were put to sea the previous spring.[3](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks)
-- In Norway, proliferative-type gill disease mainly occurs in the west of the country.[1](https://doi.org/10.1111/raq.12426)
+- In Norway and Scotland, CGD occurs mainly from late summer to early winter.[1](https://doi.org/10.1111/raq.12426) In Norway, outbreaks often hit fish that were put to sea in the spring of the same year.[3](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks)
+- Older Norwegian studies found proliferative-type gill disease mainly in the west of the country.[1](https://doi.org/10.1111/raq.12426) In recent surveys it is the top health problem for salmon at sea from the south to mid-Norway, and it is seen as a growing problem in the north.[5](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025)
 
 ### Diagnosis
 
@@ -97,7 +97,7 @@ There is no specific treatment for CGD.[2](https://doi.org/10.1371/journal.pone.
 
 **Management of Outbreaks**
 
-- Measures used in CGD cases include extra oxygen or aeration in the pens, freshwater baths, short tarpaulin skirts or booms against surface algae and jellyfish, functional feeds, and in rare cases oral broad-spectrum antibiotics.[1](https://doi.org/10.1111/raq.12426) In a Norwegian field trial in fish with CGD, three weeks on a functional feed slowed disease progression, lowered pathogen load and improved gill histology.[7](https://doi.org/10.1371/journal.pone.0304112)
+- Measures used in CGD cases include extra oxygen or aeration in the pens, freshwater baths, short tarpaulin skirts or booms against surface algae and jellyfish, functional feeds, and in rare cases oral broad-spectrum antibiotics.[1](https://doi.org/10.1111/raq.12426) In a field trial in fish with CGD, three weeks on a functional feed slowed disease progression, lowered pathogen load and improved gill histology.[7](https://doi.org/10.1371/journal.pone.0304112)
 - Avoid moving, handling or otherwise stressing fish with gill disease.[3](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks) For SGPV, the effects of an outbreak can be reduced by stopping feeding, raising dissolved oxygen and avoiding stress.[1](https://doi.org/10.1111/raq.12426)
 
 **Preventive Measures**
@@ -113,7 +113,7 @@ There is no specific treatment for CGD.[2](https://doi.org/10.1371/journal.pone.
 - **Co-infections in 22 Norwegian sea farms (2012 to 2013):** Fish from farms with suspected gill disease were tested for four gill agents. '*Candidatus* Branchiomonas cysticola' was found in all but one farm, and two or more agents in the same fish were common, which made the lesions hard to interpret.[2](https://doi.org/10.1371/journal.pone.0222926)
 - **Harvest-size salmon in Aysén, Chile (2019):** In 42 Atlantic salmon of about 7.7 kg from the Cupquelan fjord, gills showed a mix of lesions. *Tenacibaculum maritimum* was detected in 39 fish and '*Candidatus* Piscichlamydia salmonis' in 32, with low levels of '*Ca.* B. cysticola' and *Neoparamoeba perurans*. A total gill score agreed with histopathology much better than the AGD score alone (correlation 0.64 versus 0.24).[4](https://doi.org/10.3390/microorganisms9122605)
 
-- **Lessons Learned:** Gill disease in the field is rarely caused by a single agent. Tests aimed at one agent, or a gill score built for AGD, can miss much of the damage, so gross scoring, histopathology and PCR should be used together.[4](https://doi.org/10.3390/microorganisms9122605)[2](https://doi.org/10.1371/journal.pone.0222926)[6](https://doi.org/10.1016/j.prevetmed.2022.105654)
+- **Lessons Learned:** Gill disease in the field is rarely caused by a single agent. Tests aimed at one agent, or a gill score built for AGD, can miss much of the damage, so gross scoring, histopathology and PCR should be used together.[2](https://doi.org/10.1371/journal.pone.0222926)[4](https://doi.org/10.3390/microorganisms9122605)[6](https://doi.org/10.1016/j.prevetmed.2022.105654)
 
 ## Data Insights
 ### Disease Impact by Country
@@ -136,7 +136,7 @@ There is no specific treatment for CGD.[2](https://doi.org/10.1371/journal.pone.
 
 #### Chile
 
-- **Case report:** The only published study of multifactorial gill disease in Chilean Atlantic salmon found in this review is the 2019 Aysén case described under Case Studies.[4](https://doi.org/10.3390/microorganisms9122605) For national amoebic gill disease data, see [[Amoebic Gill Disease (Neoparamoeba perurans)]].
+- **Published studies:** Research on complex gill disease in Chilean Atlantic salmon comes from Aysén: the 2019 Cupquelan case described under Case Studies,[4](https://doi.org/10.3390/microorganisms9122605) and a gene-expression study of CGD-affected gills from a sea farm in the same region.[9](https://doi.org/10.1016/j.fsi.2025.110605) No national data on complex gill disease were found. For national amoebic gill disease data, see [[Amoebic Gill Disease (Neoparamoeba perurans)]].
 
 ## Research and References
 
@@ -145,7 +145,7 @@ There is no specific treatment for CGD.[2](https://doi.org/10.1371/journal.pone.
 1. **"Investigating the genetic basis of susceptibility to amoebic gill disease and idiopathic gill lesions in Atlantic salmon populations using field data"**  
     Authors: Ajasa, A. A., Boison, S. A., Aslam, M. L., Lillehammer, M., & Gjøen, H. M.  
     Reference: Ajasa, A. A., Boison, S. A., Aslam, M. L., Lillehammer, M., & Gjøen, H. M. (2026). Investigating the genetic basis of susceptibility to amoebic gill disease and idiopathic gill lesions in Atlantic salmon populations using field data. *Genetics Selection Evolution*, *58*(1), 10. https://doi.org/10.1186/s12711-025-01025-6  
-    Key finding: Gill scores taken at harvest in Canada (idiopathic gill lesions) and during AGD outbreaks in Norway were linked to regions on chromosomes 2 and 12, and the chromosome 12 region overlapped between the two traits. Gill lesions of mixed or unknown cause are therefore partly heritable, which can support breeding for gill health.  
+    Key finding: Gill scores taken at harvest in Canada (idiopathic gill lesions) and during AGD outbreaks in Norway were linked to regions on chromosomes 2 and 12, and the chromosome 12 region overlapped between the two traits. This suggests that susceptibility to gill lesions of unknown cause has a genetic component, partly shared with AGD, which could support breeding for gill health.  
     [Link to study](https://doi.org/10.1186/s12711-025-01025-6)
 2. **"Fish poxviruses on the rise: Prospects for aquatic health"**  
     Authors: Adamek, M., Matras, M., Ojelade, O. C., Sano, M., Gjessing, M. C., Korytar, T., Falco, A., Rakus, K., Jung-Schroers, V., & Doszpoly, A.  
@@ -160,7 +160,7 @@ There is no specific treatment for CGD.[2](https://doi.org/10.1371/journal.pone.
 4. **"Effectiveness of functional ingredients to enhance gill disease in Atlantic salmon (*Salmo salar*, L.)"**  
     Authors: Vitale, M., Hoel, E., Yousaf, M. N., Kambestad, M. A., Mullins, J., Lagos, L., Berge, K., McGurk, C., & Pampanin, D. M.  
     Reference: Vitale, M., Hoel, E., Yousaf, M. N., Kambestad, M. A., Mullins, J., Lagos, L., Berge, K., McGurk, C., & Pampanin, D. M. (2024). Effectiveness of functional ingredients to enhance gill disease in Atlantic salmon (*Salmo salar*, L.). *PLOS ONE*, *19*(6), e0304112. https://doi.org/10.1371/journal.pone.0304112  
-    Key finding: Arginine and two plant-based additives killed *Paramoeba perurans* in culture, and three weeks on a commercial feed containing them slowed the progression of complex gill disease in a field trial, with lower pathogen load and better gill histology.  
+    Key finding: Arginine and two plant-based additives killed *Neoparamoeba perurans* in culture, and three weeks on a commercial feed containing them slowed the progression of complex gill disease in a field trial, with lower pathogen load and better gill histology.  
     [Link to study](https://doi.org/10.1371/journal.pone.0304112)
 
 ## Conclusion
@@ -207,3 +207,5 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [7] Vitale, M., Hoel, E., Yousaf, M. N., Kambestad, M. A., Mullins, J., Lagos, L., Berge, K., McGurk, C., & Pampanin, D. M. (2024). Effectiveness of functional ingredients to enhance gill disease in Atlantic salmon (*Salmo salar*, L.). *PLOS ONE*, *19*(6), e0304112. https://doi.org/10.1371/journal.pone.0304112
 
 [8] Nylund, A., Kloster-Jensen, T., Mohammadi, F., Lagadec, E., & Plarre, H. (2023). Genotyping tool for salmonid gill pox virus (SGPV) obtained from farmed and wild Atlantic salmon (*Salmo salar*). *Archives of Virology*, *168*(10), 249. https://doi.org/10.1007/s00705-023-05866-8
+
+[9] Vidal, M., Santillán-Araneda, M. J., Rivera, A., Goldstein, M., Reyes-Cerpa, S., Mancilla, M., Bustos, P., Vallejos-Vidal, E., & Reyes-López, F. E. (2025). Modulation of immune response and tissue repair mechanisms in the gill filaments of Atlantic salmon (*Salmo salar*) affected by complex gill disease (CGD) in a marine open sea-cage environment. *Fish & Shellfish Immunology*, *166*, 110605. https://doi.org/10.1016/j.fsi.2025.110605
