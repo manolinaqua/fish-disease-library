@@ -57,7 +57,7 @@ CGD can be caused by one agent alone or by several factors acting at the same ti
 
 - **'*Candidatus* Branchiomonas cysticola':** A bacterium that forms epitheliocysts (bacteria packed inside gill epithelial cells). It can on its own meet the criteria for CGD and is linked to vascular damage, inflammation, necrosis and epithelial overgrowth, both early in production (including in RAS) and at sea. It can be present without visible epitheliocysts.[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks) In a study of 22 Norwegian sea farms with gill disease, it was found in all but one.[3](https://doi.org/10.1371/journal.pone.0222926)
 - ***Desmozoon lepeophtherii* (syn. *Paranucleospora theridion*):** A microsporidian first described from salmon lice. It is common in gills in southern and mid-Norway, even in healthy fish, but much more abundant in fish with severe gill inflammation, and less common in northern Norway.[3](https://doi.org/10.1371/journal.pone.0222926)[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks) See [[Paranucleospora theridion]].
-- **Salmon gill poxvirus (SGPV):** Causes high mortality in freshwater and has been found at all stages of production.[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks) It damages the gill epithelial barrier and may precede and worsen amoebic gill disease.[1](https://doi.org/10.1111/raq.12426)
+- **Salmon gill poxvirus (SGPV):** Causes high mortality in freshwater and has been found at all stages of production.[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks) It damages the gill epithelial barrier and may precede and worsen amoebic gill disease.[1](https://doi.org/10.1111/raq.12426) Infected populations can show no signs, and outbreaks can be triggered when the fish's immune response is weakened, for example by stress.[7](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025)
 - ***Neoparamoeba perurans*:** The cause of amoebic gill disease. It usually dominates when present, but can also be one of several agents in CGD.[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks) See [[Amoebic Gill Disease (Neoparamoeba perurans)]].
 - **Other agents** detected in CGD cases include *Tenacibaculum maritimum* (formerly *Flexibacter maritimus*), '*Candidatus* Piscichlamydia salmonis', Atlantic salmon paramyxovirus (ASPV), salmonid alphavirus (SAV), *Ichthyobodo* spp., *Trichodina* spp. and *Parvicapsula pseudobranchicola*.[1](https://doi.org/10.1111/raq.12426) ASPV did not cause gill disease on its own in challenge experiments.[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks)
 
@@ -103,38 +103,34 @@ There is no specific treatment for CGD.[3](https://doi.org/10.1371/journal.pone.
 
 ### Case Studies
 
-**Real-World Examples**
+- **First salmon gill poxvirus outbreaks, Norway (2005 to 2006):** In November 2005, salmon at a freshwater smolt site in northern Norway became lethargic, stopped eating and showed clear breathing problems, and about 20% died. Electron microscopy linked the disease to a new virus, salmon gill poxvirus (SGPV). In 2006 the same virus was found at a marine site in western Norway where mortality reached almost 90%, but several other gill pathogens were also present there and the official diagnosis was amoebic gill disease.[4](https://doi.org/10.1007/s00705-023-05866-8)
+- **Co-infections in 22 Norwegian sea farms (2012 to 2013):** Fish from farms with suspected gill disease were tested for four gill agents. '*Candidatus* Branchiomonas cysticola' was found in all but one farm, and two or more agents in the same fish were common, which made the lesions hard to interpret.[3](https://doi.org/10.1371/journal.pone.0222926)
+- **Harvest-size salmon in Aysén, Chile (2019):** In 42 Atlantic salmon of about 7.7 kg from the Cupquelan fjord, gills showed a mix of lesions. *Tenacibaculum maritimum* was detected in 39 fish and '*Candidatus* Piscichlamydia salmonis' in 32, with low levels of '*Ca.* B. cysticola' and *Neoparamoeba perurans*. A total gill score agreed with histopathology much better than the AGD score alone (correlation 0.64 versus 0.24).[2](https://doi.org/10.3390/microorganisms9122605)
 
-- **Notable Outbreaks:**
-    - **Norway (2006):** Discovery of salmon gill poxvirus (SGPV) in Atlantic salmon suffering from PGD in freshwater and marine sites [4](https://doi.org/10.1007/s00705-023-05866-8).
-    - **Norway and Ireland:** Identification of '*Candidatus* Branchiomonas cysticola' as a common agent of epitheliocysts in seawater-farmed Atlantic salmon [1](https://doi.org/10.1111/raq.12426).
-    - **Global:** Increasing reports of complex gill disease (CGD) in Atlantic salmon aquaculture [1](https://doi.org/10.1111/raq.12426).
-
-- **Response Strategies and Outcomes:**
-    - **Norway:** Development of genotyping tools for SGPV to better understand its epidemiology and spread [4](https://doi.org/10.1007/s00705-023-05866-8).
-    - **Chile:** Implementation of improved diagnostic methods, including gross pathological scoring systems [2](https://doi.org/10.3390/microorganisms9122605).
-    - **Industry-wide:** Increased focus on multifactorial approaches to understanding and managing gill diseases in salmon aquaculture [1](https://doi.org/10.1111/raq.12426).
-
-- **Lessons Learned:** The importance of considering multiple pathogens and environmental factors in the etiology and management of PGD in salmonids [1](https://doi.org/10.1111/raq.12426).
+- **Lessons Learned:** Gill disease in the field is rarely caused by a single agent. Tests aimed at one agent, or a gill score built for AGD, can miss much of the damage, so gross scoring, histopathology and PCR should be used together.[2](https://doi.org/10.3390/microorganisms9122605)[3](https://doi.org/10.1371/journal.pone.0222926)[6](https://doi.org/10.1016/j.prevetmed.2022.105654)
 
 ## Data Insights
 ### Disease Impact by Country
 #### Norway
 
-- **PGD Incidence in Norway:**
-    - Proliferative gill disease (PGD) is an emerging problem in Norwegian culture of Atlantic salmon (*Salmo salar*) [1](https://doi.org/10.1111/raq.12426) [4](https://doi.org/10.1007/s00705-023-05866-8).
-    - A new poxvirus, salmon gill poxvirus (SGPV), was identified in 2006 on the gills of salmon from a gill disease outbreak that began in November 2005 at a freshwater smolt production site in northern Norway [4](https://doi.org/10.1007/s00705-023-05866-8).
+- **Importance:** In the 2025 Fish Health Report survey, gill disease was again ranked the single most important health problem for Atlantic salmon in marine grow-out farms, and 62 of 114 respondents reported that gill problems were increasing. It was rated the top problem in production areas PA1 to PA9, and below delousing injuries, HSMI and wounds in the north (PA10 to PA13), although it was seen as a bigger problem there than in 2024. It was also the top health problem in broodstock farms.[7](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025)
+- **Mortality:** Gill disease is not notifiable, so its true extent on farms is hard to assess.[5](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks) In the national mortality registrations, "complex gill disease with unknown cause" made up about 20% of the dead fish registered with an unknown cause in 2025, up from 3 to 14% in 2021 to 2024.[7](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025)
+- **Agents in 2025:** Epitheliocysts were found by histopathology at 83 marine sites (65 in 2024), now in every production area, and at 65% of farms with gill diagnoses examined by the Norwegian Veterinary Institute (50% in 2024). '*Ca.* B. cysticola' was detected by PCR at 240 sites and SGPV at 191 sites in fresh and sea water, both similar to 2024, although salmon gill poxvirus disease was diagnosed at only a few sites.[7](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025)
+- **Seasonality:** In 2025, 72% of marine submissions with gill diagnoses arrived in the first half of the year, a marked change from 2024, when most came from June to November.[7](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025)
 
-- **Geographical Spread:**
-    - SGPV was found on gills of salmon at two marine sites in western Norway later in 2006 [4](https://doi.org/10.1007/s00705-023-05866-8).
-    - PGD is particularly common in farmed Atlantic salmon in Norway [1](https://doi.org/10.1111/raq.12426).
+#### Scotland
 
-- **Economic Impact:**
-    - Mortality reached about 20% at the first affected freshwater site and close to 90% at a marine site in western Norway [4](https://doi.org/10.1007/s00705-023-05866-8).
-    - PGD can lead to elevated mortality rates, reduced growth rates, and reduced food conversion in salmon [1](https://doi.org/10.1111/raq.12426).
+- **Importance:** Amoebic gill disease and complex gill disease are the most significant marine gill diseases in Scottish salmon farming.[6](https://doi.org/10.1016/j.prevetmed.2022.105654)
+- **History and seasonality:** Gill conditions similar to Norwegian PGI were reported as proliferative gill disease (PGD) in the past. CGD occurs mainly from late summer to early winter.[1](https://doi.org/10.1111/raq.12426)
 
-- **Treatment & Management:**
-    - Management focuses on identifying and monitoring potential pathogens associated with gill disease [3](https://doi.org/10.1371/journal.pone.0222926).
+#### Ireland
+
+- **History:** As in Scotland, PGI-like conditions were called PGD, and cases have been reported in summer.[1](https://doi.org/10.1111/raq.12426)
+- **Agents:** Epitheliocystis has been detected in Irish salmon, and SGPV was found in archived samples dating back to 1995.[1](https://doi.org/10.1111/raq.12426)
+
+#### Chile
+
+- **Case report:** The only published study of multifactorial gill disease in Chilean Atlantic salmon found in this review is the 2019 Aysén case described under Case Studies.[2](https://doi.org/10.3390/microorganisms9122605) For national amoebic gill disease data, see [[Amoebic Gill Disease (Neoparamoeba perurans)]].
 
 ## Research and References
 
@@ -204,3 +200,5 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [5] Norwegian Veterinary Institute. (2025, March 6). *Kompleks gjellesykdom hos laks* [Complex gill disease in salmon]. https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks
 
 [6] Boerlage, A. S., Ashby, A., Eze, J. I., Gunn, G. J., & Reeves, A. (2022). Field evaluation of diagnostic sensitivity (DSe) and specificity (DSp) of common tests for amoebic gill disease (AGD) and complex gill disease (CGD) in cultured Atlantic salmon (*Salmo salar*) in Scotland using Bayesian latent class models. *Preventive Veterinary Medicine*, *204*, 105654. https://doi.org/10.1016/j.prevetmed.2022.105654
+
+[7] Moldal, T., Wiik-Nielsen, J., Oliveira, V. H. S., Svendsen, J. C., & Sommerset, I. (Eds.). (2026). *Norwegian fish health report 2025* (Norwegian Veterinary Institute Report Series No. 5b/2025). Norwegian Veterinary Institute. https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fish-health-report-2025
