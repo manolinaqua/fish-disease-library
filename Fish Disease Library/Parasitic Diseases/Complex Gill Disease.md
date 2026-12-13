@@ -24,7 +24,13 @@ tags:
 ## Overview
 
 ### What is Complex Gill Disease?
-Proliferative Gill Disease (PGD) is an emerging problem in salmonid aquaculture, particularly affecting Atlantic salmon (*Salmo salar*) in both freshwater and marine environments [1](https://doi.org/10.1111/raq.12426) [4](https://doi.org/10.1007/s00705-023-05866-8). It is characterized by proliferative changes in gill tissue and can be associated with various pathogens, including parasites, bacteria, and viruses [1](https://doi.org/10.1111/raq.12426) [4](https://doi.org/10.1007/s00705-023-05866-8). PGD leads to significant economic losses due to high mortality rates, impaired respiratory function, and reduced growth performance in farmed salmon [1](https://doi.org/10.1111/raq.12426).
+Complex gill disease (CGD) is the current umbrella term for gill disease in farmed Atlantic salmon (*Salmo salar*) in which the main lesions are non-specific (proliferation and inflammation of the gill tissue) and no single primary cause stands out. "Multifactorial gill disease" is often used with the same meaning.[1](https://doi.org/10.1111/raq.12426)
+
+CGD covers two older terms. Proliferative gill inflammation (PGI) is a histopathological diagnosis first described in Norway, where it has been present since at least the 1980s. Proliferative gill disease (PGD) was used in Scotland and Ireland for similar conditions, and more generally as a field term for gills with proliferative changes.[1](https://doi.org/10.1111/raq.12426)[3](https://doi.org/10.1371/journal.pone.0222926) The name PGD is also used for an unrelated parasitic disease of farmed channel catfish (*Ictalurus punctatus*) in the United States, which this chapter does not cover.[1](https://doi.org/10.1111/raq.12426)
+
+Several agents are usually found together in affected gills: epitheliocyst-forming bacteria, microsporidians, amoebae and viruses, often alongside environmental insults such as harmful algae and jellyfish. Because co-infections are common, the role of each agent is hard to establish.[1](https://doi.org/10.1111/raq.12426)[3](https://doi.org/10.1371/journal.pone.0222926)
+
+Gill disease in the marine phase has become one of the most significant health challenges for salmon farming in Norway, Scotland and Ireland.[1](https://doi.org/10.1111/raq.12426) Proliferative-type gill disease can cause elevated mortality, reduced growth, runting and poorer feed conversion.[1](https://doi.org/10.1111/raq.12426) Apart from amoebic gill disease (AGD), there are no efficient treatments.[3](https://doi.org/10.1371/journal.pone.0222926)
 
 ## Clinical Signs of Complex Gill Disease
 
