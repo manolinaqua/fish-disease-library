@@ -1,7 +1,9 @@
 ---
-title: Proliferative Gill Disease
+title: Complex Gill Disease
 type: disease
 aliases:
+  - CGD
+  - Proliferative Gill Disease
   - PGD
   - Proliferative Gill Inflammation
   - PGI

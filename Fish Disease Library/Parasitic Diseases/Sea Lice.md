@@ -89,7 +89,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [[Caligidosis (Caligus rogercresseyi)]]
 [[Paranucleospora theridion]]
 [[Parvicapsulosis (Parvicapsula pseudobranchicola)]]
-[[Proliferative Gill Disease]]
+[[Complex Gill Disease]]
 
 **Citations:**
 

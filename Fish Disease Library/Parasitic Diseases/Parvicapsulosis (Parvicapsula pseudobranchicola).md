@@ -188,7 +188,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [[Caligidosis (Caligus rogercresseyi)]]
 [[Gyrodactylus salaris]]
 [[Paranucleospora theridion]]
-[[Proliferative Gill Disease]]
+[[Complex Gill Disease]]
 [[Saprolegniasis]]
 [[Sea Lice]]
 [[Spironucleosis salmonicida]]

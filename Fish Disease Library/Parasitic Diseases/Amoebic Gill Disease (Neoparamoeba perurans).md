@@ -79,7 +79,7 @@ Each method answers a different question, so gill health surveillance usually co
 
 **Differential Diagnosis**
 
-AGD lesions can look like those of other chronic proliferative gill conditions. Complex gill disease (CGD) is the current term for multifactorial proliferative and inflammatory gill disease in Atlantic salmon, and *Neoparamoeba perurans* is often one of several agents involved.[1](https://doi.org/10.3390/ani11040991) A confirmed AGD diagnosis therefore needs the amoeba to be identified, ideally by PCR, together with the typical lesions. See [[Proliferative Gill Disease]].
+AGD lesions can look like those of other chronic proliferative gill conditions. Complex gill disease (CGD) is the current term for multifactorial proliferative and inflammatory gill disease in Atlantic salmon, and *Neoparamoeba perurans* is often one of several agents involved.[1](https://doi.org/10.3390/ani11040991) A confirmed AGD diagnosis therefore needs the amoeba to be identified, ideally by PCR, together with the typical lesions. See [[Complex Gill Disease]].
 
 ### Treatment and Prevention
 
@@ -141,7 +141,7 @@ There is no commercial vaccine against AGD. Functional feeds that support the im
 - **First confirmed outbreak (2007):** Between May and November 2007, three Atlantic salmon farms around Chiloé Island reported mortality with gross gill lesions typical of AGD. Histology, PCR and in situ hybridisation confirmed *Neoparamoeba perurans*, the first confirmed AGD outbreak in Chile; earlier records were only incidental findings of amoebae on gills. Cumulative mortality from May to November was 11%, 38% and 54% at the three farms, but the fish also carried heavy *Caligus rogercresseyi* infestations (prevalence 100%; see [[Caligidosis (Caligus rogercresseyi)]]), so AGD may not have been the only cause. The outbreak followed unusually low rainfall and high salinity, at a relatively low water temperature of 9 to 12 °C.[35](https://doi.org/10.1016/j.aquaculture.2010.11.001)
 - **Surveillance (2013 to 2022):** In Sernapesca's passive surveillance data, AGD went from reports at 5 farms in 2013 to 496 reports in 2022, together with a sharp increase in complex gill disease. Outbreaks were discontinuous, lasted from 1 to 37 weeks per farm in a year, and affected almost only adult fish.[34](https://doi.org/10.20935/AcadBiol7703)
 - **Gill disease outbreak in Aysén (2019):** In harvest-size Atlantic salmon in the Cupquelan fjord, gills showed healed AGD-type lesions together with other proliferative lesions. *Neoparamoeba perurans* was present only at low levels, alongside *Candidatus* Piscichlamydia salmonis, *Candidatus* Branchiomonas cysticola and high loads of *Tenacibaculum maritimum*. The standard AGD gill score classified many affected fish as score 0, so the authors proposed a total gill score that also captures non-AGD lesions.[36](https://doi.org/10.3390/microorganisms9122605)
-- **Diagnostic implication:** In Chile, as elsewhere, AGD often appears within multifactorial (complex) gill disease, so gill scoring for AGD alone can underestimate gill damage.[1](https://doi.org/10.3390/ani11040991)[36](https://doi.org/10.3390/microorganisms9122605) See [[Proliferative Gill Disease]].
+- **Diagnostic implication:** In Chile, as elsewhere, AGD often appears within multifactorial (complex) gill disease, so gill scoring for AGD alone can underestimate gill damage.[1](https://doi.org/10.3390/ani11040991)[36](https://doi.org/10.3390/microorganisms9122605) See [[Complex Gill Disease]].
 
 ## Research and References
 
@@ -188,7 +188,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [[Gyrodactylus salaris]]
 [[Paranucleospora theridion]]
 [[Parvicapsulosis (Parvicapsula pseudobranchicola)]]
-[[Proliferative Gill Disease]]
+[[Complex Gill Disease]]
 [[Salmon Lice (Lepeophtheirus salmonis)]]
 [[Saprolegniasis]]
 [[Sea Lice]]

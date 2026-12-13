@@ -229,7 +229,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [[Gyrodactylus salaris]]
 [[Paranucleospora theridion]]
 [[Parvicapsulosis (Parvicapsula pseudobranchicola)]]
-[[Proliferative Gill Disease]]
+[[Complex Gill Disease]]
 [[Sea Lice]]
 [[Spironucleosis salmonicida]]
 

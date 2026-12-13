@@ -59,7 +59,7 @@ It needs both a louse and a fish to complete its life cycle [1](https://doi.org/
 - **Behavioural Changes:**
     - **Lethargy:** Reduced activity [3](https://www.vetinst.no/sykdom-og-agens/kronisk-gjellebetennelse-hos-laks)though fled when netted, and had stopped eating [6](https://doi.org/10.1186/s13071-017-2303-5)
     - **Increased jumping:** In one farm in September, fish jumped much more and showed skin irritation with extra mucus. No cause was found, but skin samples from 7 fish had high parasite numbers [7](https://doi.org/10.3354/dao02464). The authors say spore exposure may possibly be responsible [7](https://doi.org/10.3354/dao02464).
-    - For [[Proliferative Gill Disease|Proliferative Gill Inflammation]], fish can have open mouth, distended gill covers and fish 'standing' against the current near the net edge, trying to maximise oxygen exchange [9](https://akvademiet.no/fiskesykdommer/infeksjonssykdommer/pgi-proliferativ-gjellebetennelse/)
+    - For [[Complex Gill Disease|Proliferative Gill Inflammation]], fish can have open mouth, distended gill covers and fish 'standing' against the current near the net edge, trying to maximise oxygen exchange [9](https://akvademiet.no/fiskesykdommer/infeksjonssykdommer/pgi-proliferativ-gjellebetennelse/)
 
 
 **Progression of Clinical Signs**
@@ -226,7 +226,7 @@ Have pictures, research, or insights to share? Spotted something incorrect? [Get
 ##### Other Parasitic Diseases
 [[Amoebic Gill Disease (Neoparamoeba perurans)]]
 [[Parvicapsulosis (Parvicapsula pseudobranchicola)]]
-[[Proliferative Gill Disease]]
+[[Complex Gill Disease]]
 [[Sea Lice]]
 
 **Citations:**
