@@ -12,6 +12,8 @@ description: Amoebic Gill Disease (AGD) is a gill disease of marine-farmed Atlan
 tags:
   - AmoebicGillDisease
   - NeoparamoebaPerurans
+  - Salmonids
+  - Salmon
   - AtlanticSalmon
   - RainbowTrout
   - Norway
@@ -20,6 +22,7 @@ tags:
   - Australia
   - Chile
   - ParasiticDiseases
+  - Parasite
 ---
 ## Overview
 
@@ -181,7 +184,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 
 **Last Modified:** 2026-12-10
 
-**Tags:** #AmoebicGillDisease, #NeoparamoebaPerurans, #AtlanticSalmon, #RainbowTrout, #Norway, #Scotland, #Ireland, #Australia, #Chile, #ParasiticDiseases
+**Tags:** #AmoebicGillDisease, #NeoparamoebaPerurans, #Salmonids, #Salmon, #AtlanticSalmon, #RainbowTrout, #Norway, #Scotland, #Ireland, #Australia, #Chile, #ParasiticDiseases, #Parasite
 
 ##### Other Parasitic Diseases
 [[Caligidosis (Caligus rogercresseyi)]]

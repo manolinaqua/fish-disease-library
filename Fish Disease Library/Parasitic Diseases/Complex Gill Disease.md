@@ -8,22 +8,25 @@ aliases:
   - Proliferative Gill Inflammation
   - PGI
 category: Parasitic
-description: Learn about Proliferative Gill Disease (PGD) in aquaculture fish like Atlantic salmon. Characterized by gill proliferation, lesions, and respiratory distress, PGD is caused by various pathogens including parasites, bacteria, and viruses. Discover clinical signs, causes, diagnosis, treatment, and prevention strategies for better fish health.
+description: Complex Gill Disease (CGD), also known as proliferative gill disease (PGD) or proliferative gill inflammation (PGI), is a multifactorial gill disease of farmed Atlantic salmon. Learn about the agents involved, clinical signs, diagnosis, management and its impact by country.
 tags:
+  - ComplexGillDisease
   - ProliferativeGillDisease
-  - ParasiticDiseases
-  - Parasite
+  - SalmonGillPoxvirus
+  - CandidatusBranchiomonasCysticola
   - Salmonids
   - Salmon
   - AtlanticSalmon
   - Norway
+  - ParasiticDiseases
+  - Parasite
 ---
 ## Overview
 
-### What is Proliferative Gill Disease (PGD)?
+### What is Complex Gill Disease?
 Proliferative Gill Disease (PGD) is an emerging problem in salmonid aquaculture, particularly affecting Atlantic salmon (*Salmo salar*) in both freshwater and marine environments [1](https://doi.org/10.1111/raq.12426) [4](https://doi.org/10.1007/s00705-023-05866-8). It is characterized by proliferative changes in gill tissue and can be associated with various pathogens, including parasites, bacteria, and viruses [1](https://doi.org/10.1111/raq.12426) [4](https://doi.org/10.1007/s00705-023-05866-8). PGD leads to significant economic losses due to high mortality rates, impaired respiratory function, and reduced growth performance in farmed salmon [1](https://doi.org/10.1111/raq.12426).
 
-## Clinical Signs of Proliferative Gill Disease
+## Clinical Signs of Complex Gill Disease
 
 ### Common Signs
 
@@ -46,7 +49,7 @@ Proliferative Gill Disease (PGD) is an emerging problem in salmonid aquaculture,
 
 - **Impact on Fish Health:** PGD severely compromises respiratory function, leading to stress, reduced growth rates, and higher susceptibility to secondary infections [1](https://doi.org/10.1111/raq.12426).
 
-### Causes of Proliferative Gill Disease
+### Causes of Complex Gill Disease
 
 **Etiology**
 
@@ -175,13 +178,18 @@ For more information on managing fish diseases and enhancing fish health, subscr
 
 **Last Modified:** 2026-11-26
 
-**Tags:** #ProliferativeGillDisease, #Salmonids, #Salmon, #AtlanticSalmon, #Norway, #ParasiticDiseases, #Parasite
+**Tags:** #ComplexGillDisease, #ProliferativeGillDisease, #SalmonGillPoxvirus, #CandidatusBranchiomonasCysticola, #Salmonids, #Salmon, #AtlanticSalmon, #Norway, #ParasiticDiseases, #Parasite
 
 ##### Other Parasitic Diseases
 [[Amoebic Gill Disease (Neoparamoeba perurans)]]
+[[Caligidosis (Caligus rogercresseyi)]]
+[[Gyrodactylus salaris]]
 [[Paranucleospora theridion]]
 [[Parvicapsulosis (Parvicapsula pseudobranchicola)]]
+[[Salmon Lice (Lepeophtheirus salmonis)]]
+[[Saprolegniasis]]
 [[Sea Lice]]
+[[Spironucleosis salmonicida]]
 
 **Citations:**
 
