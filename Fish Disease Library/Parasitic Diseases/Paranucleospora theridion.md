@@ -225,6 +225,7 @@ Have pictures, research, or insights to share? Spotted something incorrect? [Get
 
 ##### Other Parasitic Diseases
 [[Amoebic Gill Disease (Neoparamoeba perurans)]]
+[[Microsporidial Gill Disease (Loma salmonae)]]
 [[Parvicapsulosis (Parvicapsula pseudobranchicola)]]
 [[Complex Gill Disease]]
 [[Sea Lice]]

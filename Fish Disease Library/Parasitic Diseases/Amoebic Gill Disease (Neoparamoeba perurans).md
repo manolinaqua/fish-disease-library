@@ -189,6 +189,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 ##### Other Parasitic Diseases
 [[Caligidosis (Caligus rogercresseyi)]]
 [[Gyrodactylus salaris]]
+[[Microsporidial Gill Disease (Loma salmonae)]]
 [[Paranucleospora theridion]]
 [[Parvicapsulosis (Parvicapsula pseudobranchicola)]]
 [[Complex Gill Disease]]
