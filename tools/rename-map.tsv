@@ -3,7 +3,6 @@ Fish Disease Library/Bacterial Diseases/Moritella Viscosa.md	Fish Disease Librar
 Fish Disease Library/Bacterial Diseases/Winter Wounds.md	(delete after merge)	MERGE SOURCE: content folds into Moritella Viscosa.md target above; add "Winter Wounds", "Winter Ulcer" as aliases on the merged page
 Fish Disease Library/Vintersår.md	(delete)	0-byte orphan file, no inbound links; add "Vintersår" as alias on the merged page instead
 Fish Disease Library/Bacterial Diseases/Pasteurellosis.md	Fish Disease Library/Bacterial Diseases/Pasteurellosis (Photobacterium damselae subsp. piscicida).md	also: add missing tags: key
-Fish Disease Library/Bacterial Diseases/Salmonid Rickettsial Septicaemia (SRS).md	Fish Disease Library/Bacterial Diseases/Salmonid Rickettsial Septicaemia (Piscirickettsia salmonis).md	add alias SRS
 Fish Disease Library/Bacterial Diseases/Vibriosis (Vibrio spp.).md	(done)	renamed 2026-11-18 from Vibriosis.md; A. salmonicida split out to Cold-Water Vibriosis (Aliivibrio salmonicida).md (#77)
 Fish Disease Library/Bacterial Diseases/Yersiniosis (enteric redmouth disease).md	(unchanged)	kept as named by chapter author (PR #86)
 Fish Disease Library/Viral Diseases/Cardiomyopathy Syndrome (CMS).md	Fish Disease Library/Viral Diseases/Cardiomyopathy Syndrome (Piscine myocarditis virus).md	add alias CMS
@@ -11,13 +10,13 @@ Fish Disease Library/Viral Diseases/Heart and Muscle Inflammation (HSMI).md	Fish
 Fish Disease Library/Viral Diseases/Infectious Pancreatic Necrosis (IPN).md	(unchanged)	exception 2 in CONVENTIONS.md
 Fish Disease Library/Viral Diseases/Infectious Salmon Anemia (ISA).md	(unchanged, pending locale decision)	exception 2 in CONVENTIONS.md
 Fish Disease Library/Viral Diseases/Pancreas Disease (PD).md	Fish Disease Library/Viral Diseases/Pancreas Disease (Salmonid alphavirus).md	add alias PD
-Fish Disease Library/Viral Diseases/Piscine Reovirus (PRV).md	(split, do not rename directly)	SPLIT: becomes a type:pathogen "Piscine orthoreovirus" page plus rescued Jaundice Syndrome and EIBS chapters; fix sea-lice-treatment error and off-topic research section during the split, not after
-Fish Disease Library/Parasitic Diseases/Amoebic Gill Disease (AGD).md	Fish Disease Library/Parasitic Diseases/Amoebic Gill Disease (Neoparamoeba perurans).md	VERIFY current genus (Neoparamoeba vs Paramoeba) before renaming
+Fish Disease Library/Viral Diseases/Piscine orthoreovirus.md	(done)	renamed 2026-12-01 from Piscine Reovirus (PRV).md as type:pathogen page (#126); Jaundice Syndrome and EIBS chapters still to be created
+Fish Disease Library/Parasitic Diseases/Amoebic Gill Disease (Neoparamoeba perurans).md	(done)	renamed 2026-12-09 from Amoebic Gill Disease (AGD).md; genus verified: Neoparamoeba (Adl et al. 2019 keeps Neoparamoeba and Paramoeba separate; majority usage 2022+) (#131)
 Fish Disease Library/Parasitic Diseases/Gyrodactylus salaris.md	Fish Disease Library/Parasitic Diseases/Gyrodactylosis (Gyrodactylus salaris).md	also fix 2 broken wikilinks in this file (Salmon Lice -> Sea Lice, remove/replace Proliferative Kidney Disease (PKD))
 Fish Disease Library/Parasitic Diseases/Paranucleosporosis.md	Fish Disease Library/Parasitic Diseases/Paranucleospora theridion.md	done in PR #120; titled after the agent because "Paranucleosporosis" is not a term in use; Paranucleosporosis kept as alias
 Fish Disease Library/Parasitic Diseases/Parvicapsulosis (Parvicapsula pseudobranchicola).md	(done)	renamed 2026-11-26 from Parvicapsulosis.md
-Fish Disease Library/Parasitic Diseases/Proliferative Gill Disease.md	(unchanged)	exception 3 in CONVENTIONS.md, own text says "various pathogens"
-Fish Disease Library/Parasitic Diseases/Saprolegniasis.md	Fish Disease Library/Fungal & Oomycete Diseases/Saprolegniasis (Saprolegnia spp.).md	also moves category: Saprolegnia is an oomycete, not a parasite
+Fish Disease Library/Parasitic Diseases/Proliferative Gill Disease.md	Fish Disease Library/Parasitic Diseases/Complex Gill Disease.md	done (#134): CGD is the current umbrella term; exception 3 in CONVENTIONS.md (multifactorial, no parenthetical); PGD, PGI kept as aliases
+Fish Disease Library/Parasitic Diseases/Saprolegniasis (Saprolegnia spp.).md	Fish Disease Library/Fungal & Oomycete Diseases/Saprolegniasis (Saprolegnia spp.).md	renamed 2026-12-13 from Saprolegniasis.md; folder move still pending: Saprolegnia is an oomycete, not a parasite (needs the Fungal & Oomycete category tag in CONVENTIONS §4)
 Fish Disease Library/Parasitic Diseases/Sea Lice.md	Fish Disease Library/Parasitic Diseases/Sea Lice Infestation (Lepeophtheirus salmonis, Caligus spp.).md
 Fish Disease Library/Environmental & Physical Conditions/Gas Bubble Disease.md	(unchanged)	exception 1 in CONVENTIONS.md
 Fish Disease Library/Environmental & Physical Conditions/Hemorrhagic Diathesis.md	(unchanged)	exception 1 in CONVENTIONS.md

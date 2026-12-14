@@ -181,15 +181,15 @@ For more information on managing fish diseases and enhancing fish health, subscr
 
 **Last Modified:** 2026-11-26
 
-**Tags:** #Parvicapsulosis, #Parvicapsulapseudobranchicola, #Salmonids, #Salmon, #AtlanticSalmon, #Norway, #Canada, #parasiticdisease, #parasite
+**Tags:** #Parvicapsulosis, #ParasiticDiseases, #Parasite, #Myxozoa, #ParvicapsulaPseudobranchicola, #Salmonids, #Salmon, #AtlanticSalmon, #ArcticChar, #BrownTrout, #RainbowTrout, #ChinookSalmon, #ChumSalmon, #PinkSalmon, #SockeyeSalmon, #Norway, #Canada
 
 ##### Other Parasitic Diseases
-[[Amoebic Gill Disease (AGD)]]
+[[Amoebic Gill Disease (Neoparamoeba perurans)]]
 [[Caligidosis (Caligus rogercresseyi)]]
 [[Gyrodactylus salaris]]
 [[Paranucleospora theridion]]
-[[Proliferative Gill Disease]]
-[[Saprolegniasis]]
+[[Complex Gill Disease]]
+[[Saprolegniasis (Saprolegnia spp.)]]
 [[Sea Lice]]
 [[Spironucleosis salmonicida]]
 

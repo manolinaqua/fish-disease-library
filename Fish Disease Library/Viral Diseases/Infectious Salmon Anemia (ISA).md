@@ -99,7 +99,7 @@ Clinical disease is essentially limited to Atlantic salmon. Other salmonids can 
 
 **Differential Diagnosis**
 
-- **Concurrent diseases:** In the first Chilean outbreak, the affected fish were recovering from [[Salmonid Rickettsial Septicaemia (SRS)]], and high mortalities from [[Amoebic Gill Disease (AGD)]] and flexibacteriosis ([[Tenacibaculosis (Tenacibaculum spp.)]]) at nearby sites added to the diagnostic confusion. Infectious haematopoietic necrosis and viral haemorrhagic septicaemia were ruled out by ELISA [6](https://doi.org/10.1186/1746-6148-4-28).
+- **Concurrent diseases:** In the first Chilean outbreak, the affected fish were recovering from [[Salmonid Rickettsial Septicaemia (Piscirickettsia salmonis)]], and high mortalities from [[Amoebic Gill Disease (Neoparamoeba perurans)]] and flexibacteriosis ([[Tenacibaculosis (Tenacibaculum spp.)]]) at nearby sites added to the diagnostic confusion. Infectious haematopoietic necrosis and viral haemorrhagic septicaemia were ruled out by ELISA [6](https://doi.org/10.1186/1746-6148-4-28).
 
 ### Treatment and Prevention
 
@@ -254,7 +254,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 
 **Last Modified:** 2026-11-20
 
-**Tags:** #InfectiousSalmonAnemia, #ISA, #ISAV, #AtlanticSalmon, #RainbowTrout, #BrownTrout, #Norway, #Chile, #Canada, #Scotland, #FaroeIslands, #UnitedStates, #ViralDiseases
+**Tags:** #InfectiousSalmonAnemia, #InfectiousSalmonAnemiaVirus, #AtlanticSalmon, #RainbowTrout, #BrownTrout, #Norway, #Chile, #Scotland, #Canada, #FaroeIslands, #UnitedStates, #ViralDiseases
 
 ##### Other Viral Diseases
 
@@ -262,7 +262,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [[Heart and Muscle Inflammation (HSMI)]]
 [[Infectious Pancreatic Necrosis (IPN)]]
 [[Pancreas Disease (PD)]]
-[[Piscine Reovirus (PRV)]]
+[[Piscine orthoreovirus]]
 
 **Citations:**
 
