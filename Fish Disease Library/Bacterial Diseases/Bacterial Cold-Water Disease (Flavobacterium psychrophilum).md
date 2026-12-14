@@ -113,7 +113,7 @@ The disease has other names. Low-temperature disease was an early North American
     - **Furunculosis** ([[Furunculosis (Aeromonas salmonicida)]]): lethargy, darkened skin, exophthalmia, haemorrhages at the base of the fins, enlarged spleen, and skin lesions and ulcers [27](https://doi.org/10.3390/ani11010125).
     - **Viral diseases of fry:** infectious pancreatic necrosis ([[Infectious Pancreatic Necrosis (IPN)]]) and infectious haematopoietic necrosis (IHN) both cause darkened skin and exophthalmia, with irregular swimming in IPN and lethargy in IHN [27](https://doi.org/10.3390/ani11010125).
     - **Whirling disease** (*Myxobolus cerebralis*): causes black tail, spinal and cranial deformities, and exophthalmia in young rainbow trout. BCWD can also produce black tail, spiral swimming, and spinal deformities, and both pathogens can be present in the same hatchery [29](https://doi.org/10.1111/jfd.13605).
-    - **Saprolegniasis** ([[Saprolegniasis]]): a frequent cause of skin lesions in fresh water. In Chile, mycosis was the leading infectious cause of freshwater mortality in Atlantic salmon in 2025 [3](https://www.sernapesca.cl/app/uploads/2026/03/Informe-Situacion-Sanitaria-Salmonicultura-Ano-2025.pdf).
+    - **Saprolegniasis** ([[Saprolegniasis (Saprolegnia spp.)]]): a frequent cause of skin lesions in fresh water. In Chile, mycosis was the leading infectious cause of freshwater mortality in Atlantic salmon in 2025 [3](https://www.sernapesca.cl/app/uploads/2026/03/Informe-Situacion-Sanitaria-Salmonicultura-Ano-2025.pdf).
 - **Confirming the Diagnosis:** Because these signs overlap, diagnosis relies on culture on low-nutrient media and PCR (see Laboratory Tests above).
 
 ### Treatment and Prevention

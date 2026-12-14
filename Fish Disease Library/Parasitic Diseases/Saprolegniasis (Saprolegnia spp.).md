@@ -1,7 +1,9 @@
 ---
-title: Saprolegniasis
+title: Saprolegniasis (Saprolegnia spp.)
 type: disease
 aliases:
+  - Saprolegniasis
+  - Saprolegniosis
   - Water mould disease
   - Cotton wool disease
   - Winter disease
@@ -26,7 +28,7 @@ tags:
 
 ## Overview
 
-### What is Saprolegniasis?
+### What is Saprolegniasis (*Saprolegnia* spp.)?
 
 Saprolegniasis (also known as water mould disease, cotton wool disease, or winter disease) is a destructive infectious disease of freshwater fish and fish eggs caused by oomycetes of the genus *Saprolegnia* [12](https://doi.org/10.1111/jfd.12923). The primary causative agents are *Saprolegnia parasitica*, *S. diclina*, and *S. ferax*, with *S. parasitica* widely regarded as the most virulent species in salmonid aquaculture [1](https://doi.org/10.3390/jof10010057) [3](https://doi.org/10.1111/jfd.12368) [7](https://doi.org/10.3390/microorganisms12081733). Although traditionally grouped with fungal diseases, *Saprolegnia* species are oomycetes (heterokonts), more closely related to diatoms and brown algae than to true fungi. Their cell walls are composed mainly of cellulose and β-glucans, with only about 2% chitin in *S. parasitica* [21](https://doi.org/10.3389/fmicb.2019.02873).
 
@@ -34,7 +36,7 @@ Saprolegniasis affects a broad range of farmed and wild freshwater fish, includi
 
 The economic significance of saprolegniasis increased after malachite green, previously the cornerstone treatment, was banned internationally in 2002 because of its carcinogenic and toxicological effects, which led to a resurgence of the disease [21](https://doi.org/10.3389/fmicb.2019.02873). Its use in fish destined for human consumption is not authorised in the European Union [12](https://doi.org/10.1111/jfd.12923), and its removal prompted an urgent search for alternative treatments [13](https://doi.org/10.1371/journal.pone.0091878) [15](https://doi.org/10.1016/j.sjbs.2020.04.008). In the major salmon-producing countries, saprolegniasis causes losses of tens of millions of euros per year, and in the United States *S. parasitica* has caused financial losses of up to 50% in catfish farming [21](https://doi.org/10.3389/fmicb.2019.02873).
 
-## Clinical Signs of Saprolegniasis
+## Clinical Signs of Saprolegniasis (*Saprolegnia* spp.)
 
 ### Common Signs
 
@@ -53,7 +55,7 @@ The economic significance of saprolegniasis increased after malachite green, pre
 - **Advanced Stages:** Mycelial colonies expand and coalesce. Hyphae destroy the epidermis and can reach the underlying tissues and blood vessels, impairing osmoregulation; gill infection can cause respiratory failure, and untreated saprolegniasis may lead to death [12](https://doi.org/10.1111/jfd.12923).
 - **Impact on Fish Health:** Infection is associated with changes in the skin and egg microbiome, including reduced bacterial diversity on infected eggs and increased abundance of opportunistic taxa such as *Aeromonas* on injured skin, which may further predispose fish and eggs to secondary infections [7](https://doi.org/10.3390/microorganisms12081733). Several *Saprolegnia* isolates have caused more than 90% mortality in fish and eggs [13](https://doi.org/10.1371/journal.pone.0091878).
 
-### Causes of Saprolegniasis
+### Causes of Saprolegniasis (*Saprolegnia* spp.)
 
 **Aetiology**
 
@@ -226,10 +228,11 @@ For more information on managing fish diseases and enhancing fish health, subscr
 ##### Other Parasitic Diseases
 [[Amoebic Gill Disease (Neoparamoeba perurans)]]
 [[Caligidosis (Caligus rogercresseyi)]]
+[[Complex Gill Disease]]
 [[Gyrodactylus salaris]]
 [[Paranucleospora theridion]]
 [[Parvicapsulosis (Parvicapsula pseudobranchicola)]]
-[[Complex Gill Disease]]
+[[Salmon Lice (Lepeophtheirus salmonis)]]
 [[Sea Lice]]
 [[Spironucleosis salmonicida]]
 

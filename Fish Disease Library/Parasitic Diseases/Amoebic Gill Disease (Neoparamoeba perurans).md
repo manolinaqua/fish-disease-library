@@ -193,7 +193,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [[Parvicapsulosis (Parvicapsula pseudobranchicola)]]
 [[Complex Gill Disease]]
 [[Salmon Lice (Lepeophtheirus salmonis)]]
-[[Saprolegniasis]]
+[[Saprolegniasis (Saprolegnia spp.)]]
 [[Sea Lice]]
 [[Spironucleosis salmonicida]]
 

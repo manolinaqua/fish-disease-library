@@ -207,7 +207,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [[Paranucleospora theridion]]
 [[Parvicapsulosis (Parvicapsula pseudobranchicola)]]
 [[Complex Gill Disease]]
-[[Saprolegniasis]]
+[[Saprolegniasis (Saprolegnia spp.)]]
 [[Sea Lice]]
 
 **Citations:**
