@@ -35,7 +35,7 @@ Winter Ulcer Disease (Moritella viscosa)
 3. **Multi-species aetiologies use a genus-level or dual agent.**
    `Vibriosis (Vibrio spp.)`, `Tenacibaculosis (Tenacibaculum spp.)`,
    `Sea Lice Infestation (Lepeophtheirus salmonis, Caligus spp.)`. If the chapter's own
-   text says the cause is "various pathogens" (e.g. Proliferative Gill Disease), use no
+   text says the cause is "various pathogens" (e.g. Complex Gill Disease), use no
    parenthetical rather than a false-precision one.
 
 ### Preserving searchability

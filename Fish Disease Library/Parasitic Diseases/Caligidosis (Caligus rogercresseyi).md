@@ -202,12 +202,12 @@ For more information on managing fish diseases and enhancing fish health, subscr
 **Last Modified:** 2026-11-02
 
 ##### Other Parasitic Diseases
-[[Amoebic Gill Disease (AGD)]]
+[[Amoebic Gill Disease (Neoparamoeba perurans)]]
 [[Gyrodactylus salaris]]
 [[Microsporidial Gill Disease (Loma salmonae)]]
 [[Paranucleospora theridion]]
 [[Parvicapsulosis (Parvicapsula pseudobranchicola)]]
-[[Proliferative Gill Disease]]
+[[Complex Gill Disease]]
 [[Saprolegniasis]]
 [[Sea Lice]]
 

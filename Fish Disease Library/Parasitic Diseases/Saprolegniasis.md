@@ -224,13 +224,13 @@ For more information on managing fish diseases and enhancing fish health, subscr
 **Tags:** #Saprolegniasis, #Saprolegnia, #Oomycete, #AtlanticSalmon, #CohoSalmon, #RainbowTrout, #BrownTrout, #StripedCatfish, #Scotland, #Norway, #Chile, #India, #ParasiticDiseases
 
 ##### Other Parasitic Diseases
-[[Amoebic Gill Disease (AGD)]]
+[[Amoebic Gill Disease (Neoparamoeba perurans)]]
 [[Caligidosis (Caligus rogercresseyi)]]
 [[Gyrodactylus salaris]]
 [[Microsporidial Gill Disease (Loma salmonae)]]
 [[Paranucleospora theridion]]
 [[Parvicapsulosis (Parvicapsula pseudobranchicola)]]
-[[Proliferative Gill Disease]]
+[[Complex Gill Disease]]
 [[Sea Lice]]
 [[Spironucleosis salmonicida]]
 

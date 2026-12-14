@@ -183,8 +183,8 @@ For more information on managing fish diseases and enhancing fish health, subscr
 ##### Other Parasitic Diseases
 
 [[Sea Lice]]
-[[Amoebic Gill Disease (AGD)]]
-[[Proliferative Gill Disease]]
+[[Amoebic Gill Disease (Neoparamoeba perurans)]]
+[[Complex Gill Disease]]
 [[Microsporidial Gill Disease (Loma salmonae)]]
 
 **Citations:**
