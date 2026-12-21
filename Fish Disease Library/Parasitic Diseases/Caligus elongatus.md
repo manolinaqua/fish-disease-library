@@ -76,33 +76,26 @@ The clinical progression of sea lice infestation correlates directly with the pa
 **Diagnostic Methods**
 
 - **Routine On-Farm Inspection & Sampling:** Physical inspection and counting performed on a representative sample of fish per pen (e.g., 20 fish per net-pen). Counting for _C. elongatus_ is conducted in parallel with mandatory weekly salmon lice (_Lepeophtheirus salmonis_), but _C. elongatus_ is not reportable [7](https://www.vetinst.no/en/diseases/salmon-lice).
-- **Visual features:** Adults are readily distinguished from _L. salmonis_ by their much smaller size. _Caligus_ have two lunules, accessory sucker cups on the front of the cephalothorax, which _Lepeophtheirus_ lacks [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). Larval colour also differs: _L. salmonis_ larvae are black and brown, while _C. elongatus_ larvae are red [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download).
+- **Visual features:** Adults are readily distinguished from _L. salmonis_ by their much smaller size, and lighter, more translucent body shield [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download)._Caligus_ have two lunules, accessory sucker cups on the front of the cephalothorax, which _Lepeophtheirus_ lacks [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). Larval colour also differs: _L. salmonis_ larvae are black and brown, while _C. elongatus_ larvae are red [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download).
 - **Laboratory confirmation:** Microscopic examination of sampled lice. Molecular sequencing is also used to differentiate between distinct genetic lineages [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download).
 
 **Differential Diagnosis**
 
-- **Distinguishing _C. elongatus_  from Other Conditions:** The main differential is _L. salmonis_, especially its mobile stages. Skin erosion and ulcerations can be produced by secondary bacterial infections (e.g., _Moritella viscosa_, _Tenacibaculum_ spp.) or mechanical trauma from net collisions and delousing equipment. Confirming parasite presence during manual counting ensures skin damage is correctly attributed to lice feeding rather than primary bacterial ulcers or mechanical injury
+- **Distinguishing _C. elongatus_  from Other Conditions:** The main differential is _L. salmonis_, especially its mobile stages. Skin erosion and ulcerations can be produced by secondary bacterial infections (e.g., _Moritella viscosa_, _Tenacibaculum_ spp.) or mechanical trauma from net collisions and delousing equipment. Confirming parasite presence during manual counting ensures skin damage is correctly attributed to lice feeding rather than primary bacterial ulcers or mechanical injury.
 ### Treatment and Prevention
 
 **Treatment Options**
+Measures to control _C. elongatus_ have been used for a shorter time than those for salmon lice, so it is still unclear which approach works best [2](https://hdl.handle.net/11250/3113208). The Norwegian Fish Health Report states that _C. elongatus_ is usually treated at the same time as salmon lice, and that all medicines against _L. salmonis_ are reported to work well against it [8](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fiskehelserapporten-2025/). Check the methods at the [[Sea Lice|Salmon Lice]] page. 
 
 - **Current Treatments:**
-    - **Chemical Treatments:** Use of chemotherapeutants such as emamectin benzoate (Slice) and hydrogen peroxide to kill lice [2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388)[4](https://thefishsite.com/disease-guide/sea-lice).
-    - **Mechanical Removal:** Technologies such as underwater, roofed spaces and snorkel-like tubes to reduce lice exposure [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html).
-    - **Biological Control:** Introduction of cleaner fish, such as wrasse and lumpfish, that feed on salmon lice [4](https://thefishsite.com/disease-guide/sea-lice).
+    - **Chemical Treatments:** Oral administration of emamectin benzoate (SLICE) is the most effective and widely used chemical treatment against _C. elongatus_ in northern aquaculture regions: It inhibits infestation for up to 55 days after treatment, with no documented drug resistance reported for _C. elongatus_ to date [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download).
+    - **Cleaner fish (biological control):** Lumpfish graze on _C. elongatus_, and Norway, Iceland, the Faroe Islands and Scotland report lower infestations [9](https://akvaplan.no/no/dokument/jouc-19-11331139-mini-review-lumpfish-and-c-elongatus-dot-pdf-101335?download). They seem to work best when _C. elongatus_ numbers are low or moderate [9](https://akvaplan.no/no/dokument/jouc-19-11331139-mini-review-lumpfish-and-c-elongatus-dot-pdf-101335?download). The risk is that lumpfish are a favoured host of _C. elongatus_ and could carry it into the pen [9](https://akvaplan.no/no/dokument/jouc-19-11331139-mini-review-lumpfish-and-c-elongatus-dot-pdf-101335?download).
 
-- **Experimental Treatments:** Research into novel treatment methods, such as vaccines, is ongoing but with limited success so far [5](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3675643/).
 
 **Preventive Measures**
+No vaccine is available for _C. elongatus_, and prevention relies mainly on the barrier methods used against sea lice in general. Check the methods at the [[Sea Lice|Salmon Lice]] page. 
 
-- **Biosecurity Protocols:**
-    - Implementing strict biosecurity measures to prevent the introduction and spread of salmon lice.
-    - Regular monitoring of lice levels and fish health to detect and address early signs of infestation [4](https://thefishsite.com/disease-guide/sea-lice).
-
-- **Farm Management Practices:**
-    - Reducing stocking densities to decrease the risk of lice transmission [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html).
-    - Rotating and fallowing farm sites to break the life cycle of salmon lice [4](https://thefishsite.com/disease-guide/sea-lice).
-    - Implementing integrated pest management strategies that combine chemical, mechanical, and biological control methods [1](https://www.nhm.ac.uk/discover/the-problem-of-sea-lice-in-salmon-farms.html)[4](https://thefishsite.com/disease-guide/sea-lice).
+- **Enclosed & Land-Based Systems:** Semi-closed sea systems with deep water intakes and land-based Recirculating Aquaculture Systems (RAS) provide near-complete protection by eliminating host-parasite interactions [10](https://www.havbrukslare.no/lakselus)
 
 ### Case Studies
 
@@ -233,5 +226,8 @@ For more information on managing fish diseases and enhancing fish health, subscr
 
 [7] Norwegian Veterinary Institute. (2026, June 23). _Salmon lice (Lepeophtheirus salmonis)_. [https://www.vetinst.no/en/diseases/salmon-lice](https://www.vetinst.no/en/diseases/salmon-lice)
 
-- - - 
+[8] Moldal, T., Wiik-Nielsen, J., Oliveira, V. H. S., Svendsen, J. C., & Sommerset, I. (2026). _Fiskehelserapporten 2025_ (Veterinærinstituttets rapportserie nr. 5a/2026). Veterinærinstituttet. https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fiskehelserapporten-2025/
 
+[9] Imsland, A. K., Remen, M., Bloch-Hansen, K., Sagerup, K., Mathisen, R., Myklebust, E. A., & Reynolds, P. (2020). Possible use of lumpfish to control _Caligus elongatus_ infestation on farmed Atlantic salmon: A mini review. _Journal of Ocean University of China, 19_(5), 1133–1139. https://doi.org/10.1007/s11802-020-4466-5
+
+[10] Havbrukslære. (n.d.). _Lær mer om lakselus, forebygging og behandling_. Norges miljø- og biovitenskapelige universitet (NMBU). https://www.havbrukslare.no/lakselus
