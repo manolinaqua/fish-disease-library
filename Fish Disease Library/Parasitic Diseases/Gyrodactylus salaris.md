@@ -188,6 +188,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [[Sea Lice]]
 [[Amoebic Gill Disease (Neoparamoeba perurans)]]
 [[Complex Gill Disease]]
+[[Microsporidial Gill Disease (Loma salmonae)]]
 
 **Citations:**
 

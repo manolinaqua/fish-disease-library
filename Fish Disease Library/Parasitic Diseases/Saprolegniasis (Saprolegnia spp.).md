@@ -243,6 +243,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [[Caligidosis (Caligus rogercresseyi)]]
 [[Complex Gill Disease]]
 [[Gyrodactylus salaris]]
+[[Microsporidial Gill Disease (Loma salmonae)]]
 [[Paranucleospora theridion]]
 [[Parvicapsulosis (Parvicapsula pseudobranchicola)]]
 [[Salmon Lice (Lepeophtheirus salmonis)]]
