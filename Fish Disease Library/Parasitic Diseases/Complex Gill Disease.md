@@ -187,7 +187,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [[Paranucleospora theridion]]
 [[Parvicapsulosis (Parvicapsula pseudobranchicola)]]
 [[Salmon Lice (Lepeophtheirus salmonis)]]
-[[Saprolegniasis]]
+[[Saprolegniasis (Saprolegnia spp.)]]
 [[Sea Lice]]
 [[Spironucleosis salmonicida]]
 

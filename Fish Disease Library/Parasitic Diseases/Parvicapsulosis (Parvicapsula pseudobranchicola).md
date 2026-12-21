@@ -190,7 +190,7 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [[Microsporidial Gill Disease (Loma salmonae)]]
 [[Paranucleospora theridion]]
 [[Complex Gill Disease]]
-[[Saprolegniasis]]
+[[Saprolegniasis (Saprolegnia spp.)]]
 [[Sea Lice]]
 [[Spironucleosis salmonicida]]
 
