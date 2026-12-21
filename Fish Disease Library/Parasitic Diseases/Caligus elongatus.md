@@ -103,18 +103,7 @@ No vaccine is available for _C. elongatus_, and prevention relies mainly on the 
 
 - **Notable Outbreaks:**
 	
-    - **Norway:** Salmon lice are a persistent issue in Norwegian salmon farms, prompting ongoing research and management efforts [6](https://www.sciencedirect.com/science/article/pii/S0044848623010487).
-    - **Scotland:** Scottish fish farms have faced challenges with salmon lice, leading to the development of innovative control strategies [2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388) [6](https://www.sciencedirect.com/science/article/pii/S0044848623010487).
-    - **Canada:** Canadian farms, particularly in British Columbia, have implemented various measures to manage salmon lice, including the use of cleaner fish and advanced monitoring technologies [2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388).
-    - **Chile:** Salmon louse infections on salmon farms are caused by the species *Caligus rogercresseyi*, covered in detail in [[Caligidosis (Caligus rogercresseyi)]] [7](https://nasco.int/document/drug-resistance-in-sea-lice-and-integrated-lice-management-strategies/).
-
-- **Response Strategies and Outcomes:**
-	
-    - **Norway:** Implementation of integrated pest management and advanced monitoring systems, including the use of mechanical methods to reduce medicine use [9](https://thefishsite.com/articles/solving-salmon-aquacultures-1-billion-question-sea-lice-jim-treasurer).
-    - **Scotland:** Development of national guidelines and collaborative research initiatives to combat salmon lice, including policies to minimize salmon lice abundance on cultured salmon in open net pens [6](https://www.sciencedirect.com/science/article/pii/S0044848623010487).
-    - **Canada:** Adoption of best practices for biosecurity, monitoring, and treatment to reduce the impact of salmon lice, including the use of veterinary drugs like Slice [2](https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=388).
-
-- **Lessons Learned:** The importance of early detection, robust biosecurity, and the use of multiple control methods to manage salmon lice effectively. There's a growing emphasis on preventative methods, mechanical treatments, the use of cleaner fish, and exploration of new treatments such as functional feeds, vaccination, and genetic selection of salmon lice resistant salmon families [9](https://thefishsite.com/articles/solving-salmon-aquacultures-1-billion-question-sea-lice-jim-treasurer).
+    - **Northern Norway (Finnmark, Troms)**: Northern Norway, reported by about 2019, on farmed Atlantic salmon. Reports of unusually large numbers of caligid copepods tentatively identified as _C. elongatus_ on farmed salmon in North Norway. It has become a more severe problem in Troms and Finnmark than in the rest of Norway, most likely because those regions have larger stocks of non-salmonid wild fish [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). A survey of fish health personnel in Northern Norway, Iceland and the Faroe Islands found that _C. elongatus_ is a welfare challenge even at light infestation levels when fish are small [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). 
 
 ## Data Insights
 
