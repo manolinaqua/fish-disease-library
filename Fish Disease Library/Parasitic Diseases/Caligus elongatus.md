@@ -113,7 +113,7 @@ No vaccine is available for _C. elongatus_, and prevention relies mainly on the 
 
 - **_C. elongatus_  Incidene in Norway:**
     - Sea louse infestations on Norwegian salmon farms are primarily driven by the salmon louse, _Lepeophtheirus salmonis_ [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). The smaller copepod, _C. elongatus_, frequently co-occurs alongside _L. salmonis_, especially in northern Norway [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). 
-    - According to the Norwegian Veterinary Institute's annual fish  health report for 2025, _C. elongatus_ did not seem to cause major challenges overall [8](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fiskehelserapporten-2025/). However, in production areas 10–13, respondents ranked it as the fifth most important problem, mostly because of reduced welfare and increasing occurrence  [8](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fiskehelserapporten-2025/).
+    - According to the Norwegian Veterinary Institute's annual fish  health report for 2025, _C. elongatus_ did not seem to cause major challenges overall [8](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fiskehelserapporten-2025/). However, in production areas 10–13, respondents ranked it as the fifth most important problem, mostly because of reduced welfare and increasing occurrence [8](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fiskehelserapporten-2025/).
 
 
 - **Economic Impact:**
@@ -126,14 +126,26 @@ No vaccine is available for _C. elongatus_, and prevention relies mainly on the 
     - Emamectin benzoate in feed is reported as the preferred and most effective chemical treatment in northern Norway, Iceland and the Faroe Islands [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). '
 
 
+#### Faroe Islands
 
+- **_C. elongatus_  Incidene in Faroe Island:**
+    - _C. elongatus_  is a recurring parasite on Faroese salmon farms, co-occurring alongside the salmon louse, _Lepeophtheirus salmonis_ [6](https://framsenteret.no/skottelus-the-smaller-relative-of-the-salmon-sea-louse/).
+    - It has a large reservoir of wild hosts. A study of the Faroese farming network found host transfer of adult _C. elongatus_ at 88% of farming sites, and transfer accounted for about 44% of total infections [12](https://firum.fo/media/v5cnrpat/the-contribution-of-host-transfer-in-the-infection-dynamics-of-caligus-elongatur-and-salmon-lice-in-a-salmon-farming-network-gunnvoer-%C3%A1-nor%C3%B0i.pdf).
+
+
+- **Economic Impact:**
+    - No data currently available. Want to edit this section? [Start here](https://github.com/manolinaqua/fish-disease-library)
+
+- **Treatment & Management:**
+    - No data currently available. Want to edit this section? [Start here](https://github.com/manolinaqua/fish-disease-library)
+   
 #### Scotland
 
-
-#### Faroe Islands
+- No data currently available. Want to edit this section? [Start here](https://github.com/manolinaqua/fish-disease-library)
 
 #### Iceland
 
+- No data currently available. Want to edit this section? [Start here](https://github.com/manolinaqua/fish-disease-library)
 
 ## Research and References
 
@@ -200,3 +212,5 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [10] Havbrukslære. (n.d.). _Lær mer om lakselus, forebygging og behandling_. Norges miljø- og biovitenskapelige universitet (NMBU). https://www.havbrukslare.no/lakselus
 
 [11] Abolofia, J., Asche, F., & Wilen, J. E. (2017). The cost of lice: Quantifying the impacts of parasitic sea lice on farmed salmon. _Marine Resource Economics, 32_(3), 329–349. https://doi.org/10.1086/691981
+
+á Norði, G., Andreasen, B., Eliasen, K., Kragesteen, T. J., Dam, S. P., & Hamre, L. A. (2026). The contribution of host transfer in the infection dynamics of _Caligus elongatus_ and salmon lice (_Lepeophtheirus salmonis_) in a salmon farming network. _Aquaculture, 616_, Article 743683. https://doi.org/10.1016/j.aquaculture.2026.743683
