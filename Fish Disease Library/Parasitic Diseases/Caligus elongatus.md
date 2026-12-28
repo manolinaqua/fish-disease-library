@@ -108,54 +108,32 @@ No vaccine is available for _C. elongatus_, and prevention relies mainly on the 
 ## Data Insights
 
 ### Disease Impact by Country
-#### Chile
 
-- **Salmon Lice Incidence in Chile:**
-    - Salmon louse infections on salmon farms in Chile are caused by the species *Caligus rogercresseyi* [7](https://nasco.int/document/drug-resistance-in-sea-lice-and-integrated-lice-management-strategies/).
-
-- **Treatment & Management:**
-    - Chile has implemented synchronized sea lice treatments [6](https://www.sciencedirect.com/science/article/pii/S0044848623010487).
 #### Norway
 
-- **Salmon Lice Incidene in Norway:**
-    - Salmon lice infenctions on salmon farms are caused in Norway by the species lepeophtheirus salmonis.
-
-<div style="padding-top: 50px; padding-bottom: 50px;"><iframe title="Total Female Lice Pressure in Norway" aria-label="Interactive line chart" id="datawrapper-chart-7Nk3w" src="https://datawrapper.dwcdn.net/7Nk3w/2/" scrolling="no" frameborder="0" style="border: none;" width="800" height="672" data-external="1"></iframe></div>
+- **_C. elongatus_  Incidene in Norway:**
+    - Sea louse infestations on Norwegian salmon farms are primarily driven by the salmon louse, _Lepeophtheirus salmonis_ [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). The smaller copepod, _C. elongatus_, frequently co-occurs alongside _L. salmonis_, especially in northern Norway [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). 
+    - According to the Norwegian Veterinary Institute's annual fish  health report for 2025, _C. elongatus_ did not seem to cause major challenges overall [8](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fiskehelserapporten-2025/). However, in production areas 10–13, respondents ranked it as the fifth most important problem, mostly because of reduced welfare and increasing occurrence  [8](https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/fiskehelserapporten-2025/).
 
 
 - **Economic Impact:**
-    - The economic impact includes treatment costs, reduced appetite, loss in biomass, and shortfall in production.
-    - The new traffic light system designations for 2024 could potentially provide 21,000 metric tons of growth in green zones [12](https://www.intrafish.com/salmon/norways-new-traffic-light-system-could-provide-21-000-metric-tons-of-growth/2-1-1608570?zephr_sso_ott=lwkxiH).
+    - The economic impact includes treatment costs, reduced  appetite, loss in biomass, and shortfall in production [11](https://ideas.repec.org/a/ucp/mresec/doi10.1086-691981.html). 
+    - There is no cost figures specific to _C. elongatus_. Lice costs in Norwegian salmon farming concern sea lice in general, mainly _L. salmonis_.
+    
 
 - **Treatment & Management:**
-    -  Norway implements a unique "[traffic light system](https://blog.manolinaqua.com/en/norway-sea-lice-traffic-light-2024)" to regulate Atlantic salmon production along its coast, aiming for predictable and sustainable growth in the aquaculture industry [14](https://www.salmonbusiness.com/how-does-norways-traffic-light-system-for-salmon-farming-work/).
-    - The system categorizes the Norwegian coastline into thirteen production zones, managed based on environmental indicators, primarily salmon lice infestation levels [14](https://www.salmonbusiness.com/how-does-norways-traffic-light-system-for-salmon-farming-work/).
-    - Each zone is assigned one of three colors – green, yellow, or red – which determine production regulations [14](https://www.salmonbusiness.com/how-does-norways-traffic-light-system-for-salmon-farming-work/):
-        
-        - Green: Farmers permitted to expand production due to minimal impact on wild salmon from salmon lice.
-        - Yellow: Production levels maintained, indicating moderate impact on wild salmon.
-        - Red: Production reductions due to high salmon lice levels adversely affecting wild salmon.
-        
-    - Combination of preventative methods, mechanical treatments, use of cleaner fish, and exploration of new treatments such as functional feeds and potentially vaccination.
-    - The government employs various sampling methods to evaluate salmon lice impact, including bait & net sampling, salmon trawling, and strategically placed cages [11](https://blog.manolinaqua.com/en/norway-sea-lice-traffic-light-2024).
+    -  _C. elongatus_ is not part of the Norwegian lice-counting rules, so there is no legal treatment threshold for it .
+    - Emamectin benzoate in feed is reported as the preferred and most effective chemical treatment in northern Norway, Iceland and the Faroe Islands [1](https://akvaplan.no/no/dokument/aquaculture-522-735160-caligus-review-dot-pdf-101339?download). '
 
-- **Recent Developments:**
-    - In 2024, six out of thirteen production areas were given a green light for increased production, five were yellow maintaining current levels, and two were red, where production will be reduced [13](https://hatcheryfm.com/fish/norway-sets-new-aquaculture-traffic-lights/)[14](https://www.salmonbusiness.com/how-does-norways-traffic-light-system-for-salmon-farming-work/).
-    - The overall female salmon lice pressure across Norway's production areas did not surpass the 100 million threshold for the first time in six years (2019 - 2024) [11](https://blog.manolinaqua.com/en/norway-sea-lice-traffic-light-2024).
-    - However, a new report by Dr. Martin Jaffa challenges the efficacy of the Traffic Light System, asserting that it has failed to show any benefits for wild salmon and is flawed in its scientific basis [10](https://www.salmonbusiness.com/new-report-tears-into-norways-traffic-light-system-for-lice-control-finds-no-benefits-for-wild-fish/).
 
-<div style="padding-top: 50px; padding-bottom: 50px;"><iframe title="Norway Traffic Light &amp;amp; Sea Lice Mortality Exposure" aria-label="Table" id="datawrapper-chart-Oheyp" src="https://datawrapper.dwcdn.net/Oheyp/3/" scrolling="no" frameborder="0" style="border: none;" width="800" height="537" padding-top=”50” padding-bottom=”50” data-external="1"></iframe></div>
 
 #### Scotland
 
-- **Sea Lice Incidence in Scotland:**
-    - Changes in epidemiological patterns of sea lice infestation on farmed Atlantic salmon were observed between 1996 and 2006 [6](https://www.sciencedirect.com/science/article/pii/S0044848623010487).
 
-- **Economic Impact:**
-    - The global cost of sea lice control is estimated at around $1 billion US annually, including treatment costs, health input, medicines, and impact on salmon growth rates [9](https://thefishsite.com/articles/solving-salmon-aquacultures-1-billion-question-sea-lice-jim-treasurer).
+#### Faroe Islands
 
-- **Treatment Regimes:**
-    - Use of emamectin benzoate against infestations of *Lepeophtheirus salmonis* on farmed Atlantic salmon from 2002–2006 [6](https://www.sciencedirect.com/science/article/pii/S0044848623010487).
+#### Iceland
+
 
 ## Research and References
 
@@ -220,3 +198,5 @@ For more information on managing fish diseases and enhancing fish health, subscr
 [9] Imsland, A. K., Remen, M., Bloch-Hansen, K., Sagerup, K., Mathisen, R., Myklebust, E. A., & Reynolds, P. (2020). Possible use of lumpfish to control _Caligus elongatus_ infestation on farmed Atlantic salmon: A mini review. _Journal of Ocean University of China, 19_(5), 1133–1139. https://doi.org/10.1007/s11802-020-4466-5
 
 [10] Havbrukslære. (n.d.). _Lær mer om lakselus, forebygging og behandling_. Norges miljø- og biovitenskapelige universitet (NMBU). https://www.havbrukslare.no/lakselus
+
+[11] Abolofia, J., Asche, F., & Wilen, J. E. (2017). The cost of lice: Quantifying the impacts of parasitic sea lice on farmed salmon. _Marine Resource Economics, 32_(3), 329–349. https://doi.org/10.1086/691981
