@@ -153,41 +153,48 @@ No vaccine is available for _C. elongatus_, and prevention relies mainly on the 
 
 Recent studies on salmon lice in salmonids have focused on various aspects of the disease, including its prevention, control, and economic impact. Here are some notable recent research findings:
 
-1. **"Sea lice management measures for farmed Atlantic salmon (*Salmo salar*) in Scotland: Costs and effectiveness"**  
-    Authors: Boerlage, A. S., et al.  
-    Reference: Boerlage, A. S., et al. (2024). Sea lice management measures for farmed Atlantic salmon (*Salmo salar*) in Scotland: Costs and effectiveness. Aquaculture, 576, 739768.  
-    [Link to study](https://www.sciencedirect.com/science/article/pii/S0044848623010487)
-2. **"Considering elements of natural strategies to control salmon lice in aquaculture"**  
-    Authors: Anne Stene1,*, Christina Carrozzo Hellevik2 , Helene Børretzen Fjørtoft1 , Gaspard Philis3
-    Reference: (2022). Considering elements of natural strategies to control salmon lice in aquaculture. Aquaculture Environment Interactions, 14, 181-192.  
-    [Link to study](https://www.int-res.com/articles/aei2022/14/q014p181.pdf)
-3. **"A gap analysis on modelling of sea lice infection pressure from salmon farms"**  
-    Authors: Murphy, S., et al.  
-    Reference: Murphy, S., et al. (2024). A gap analysis on modelling of sea lice infection pressure from salmon farms. Aquaculture Environment Interactions, 16, 27-42.  
-    [Link to study](https://www.int-res.com/articles/aei2024/16/q016p027.pdf)
-
-These studies represent advancements in understanding the prevention, control, and economic impact of sea lice in various regions with significant salmon farming industries[](https://www.sciencedirect.com/science/article/pii/S0044848623010487)[](https://www.int-res.com/articles/aei2022/14/q014p181.pdf).
+1. **"The contribution of host transfer in the infection dynamics of _Caligus elongatus_ and salmon lice (_Lepeophtheirus salmonis_) in a salmon farming network"**  
+    Authors: á Norði, G., et al.
+    Reference: á Norði, G., Andreasen, B., Eliasen, K., Kragesteen, T. J., Dam, S. P., & Hamre, L. A. (2026). The contribution of host transfer in the infection dynamics of _Caligus elongatus_ and salmon lice (_Lepeophtheirus salmonis_) in a salmon farming network. _Aquaculture, 616_, Article 743683.
+    [Link to study](https://www.sciencedirect.com/science/article/pii/S0044848626000669?via%3Dihub)
+2. **"Salmon louse _Lepeophtheirus salmonis_ predominates over _Caligus elongatus_ on Atlantic salmon post-smolts in central and western Norway"**  
+    Authors: Strøm, J. F., et al.
+    Reference: Strøm, J. F., Dalvin, S., Karlsen, Ø., Nilsen, R., Mæhle, S., & Serra-Llinares, R. M. (2026). Salmon louse _Lepeophtheirus salmonis_ predominates over _Caligus elongatus_ on Atlantic salmon post-smolts in central and western Norway. _Aquaculture Environment and Interactions_, Article aei00511.
+    [Link to study](https://doi.org/10.3354/aei00511)
+3. **"Effect of temperature on development rate and egg production in _Caligus elongatus_ and other sea louse species"**  
+    Authors: Hamre, L. A., et al. 
+    Reference: Hamre, L. A., Dalvin, S., Myhre, G., & Bui, S. (2024). Effect of temperature on development rate and egg production in _Caligus elongatus_ and other sea louse species. _Aquaculture Environment and Interactions, 16_, 227–240.
+    [Link to study](https://doi.org/10.3354/aei00486)
+4. **"Possible use of lumpfish to control _Caligus elongatus_ infestation on farmed Atlantic salmon: A mini review"**
+    Authors: Imsland, A. K. D., et al.
+    Reference: Imsland, A. K. D., Remen, M., Bloch-Hansen, K., Sagerup, K., Mathisen, R., Myklebust, E. A., & Reynolds, P. (2020). Possible use of lumpfish to control _Caligus elongatus_ infestation on farmed Atlantic salmon: A mini review. _Journal of Ocean University of China, 19_, 1133–1139.
+    [Link to study](https://akvaplan.no/no/dokument/jouc-19-11331139-mini-review-lumpfish-and-c-elongatus-dot-pdf-101335?download)
+5. **"Caligus elongatus and other sea lice of the genus Caligus as parasites of farmed salmonids: A review"**
+    Authors: Hemmingsen, W., et al.
+    Reference: Hemmingsen, W., MacKenzie, K., Sagerup, K., Remen, M., Bloch-Hansen, K., & Imsland, A. K. D. (2020). _Caligus elongatus_ and other sea lice of the genus _Caligus_ as parasites of farmed salmonids: A review. _Aquaculture, 522_, Article 735160.
+    [Link to study](https://www.sciencedirect.com/science/article/abs/pii/S0044848619331680?via%3Dihub)
+    
 
 
 ## Conclusion
-
-Salmon lice remain a significant challenge for aquaculture, necessitating diligent management and preventive measures. By implementing robust biosecurity protocols, investing in ongoing research, and fostering industry-wide cooperation, fish health managers and veterinarians can mitigate the impact of sea lice and ensure the sustainability of aquaculture operations. This comprehensive guide aims to provide the necessary information and resources to effectively manage sea lice and support the health and welfare of farmed fish.
-
+_Caligus elongatus_ is a secondary but regionally important sea louse in North Atlantic salmon farming. It is usually less damaging than _Lepeophtheirus salmonis_, but it has caused welfare problems, especially in northern Norway, the Faroe Islands and Iceland. Its many wild hosts make it hard to keep out of farms, because it transmits easily between wild and farmed fish. Treatment relies mainly on in-feed emamectin benzoate, and other chemical treatments used against _L. salmonis_ also appear effective in sensitivity tests, but there is no vaccine and there are few species-specific management tools. Therefore _C. elongatus_ is often treated at the same time as _L. salmonis_. Research is small compared with that on _L. salmonis_, and recent work has focused on host transfer from wild fish, temperature-dependent development and chemical sensitivity. Future challenges include possible drug resistance, the wild reservoir, the effect of warming waters, and the lack of data on the disease's economic impact and its effects on fish.
 ### Call to Action
 
 For more information on managing fish diseases and enhancing fish health, subscribe to our [newsletter](https://content.manolinaqua.com/manolin-newsletter-sign-up) and follow our latest research updates.
 
 ---
 
-**Last Modified:** 2024-08-15
+**Last Modified:** 2026-12-29
 
-**Tags:**  #SeaLice, #Salmonids, #Trout, #AtlanticSalmon, #Norway, #Scotland, #Chile, #parasiticdisease, #parasite, #lepeophtheirussalmonis, #caligusrogercresseyi
+**Tags:**  #SeaLice, #Salmonids, #Trout, #AtlanticSalmon, #Norway, #Scotland, #FaroeIslands , #Iceland , #parasiticdisease, #parasite, #lepeophtheirussalmonis, #caligusrogercresseyi , #CaligusElongatus 
 ##### Other Parasitic Diseases
 [[Amoebic Gill Disease (Neoparamoeba perurans)]]
 [[Caligidosis (Caligus rogercresseyi)]]
 [[Paranucleospora theridion]]
 [[Parvicapsulosis (Parvicapsula pseudobranchicola)]]
 [[Proliferative Gill Disease]]
+[[Sea Lice|Salmon Lice]]
+
 
 **Citations:**
 
@@ -213,4 +220,4 @@ For more information on managing fish diseases and enhancing fish health, subscr
 
 [11] Abolofia, J., Asche, F., & Wilen, J. E. (2017). The cost of lice: Quantifying the impacts of parasitic sea lice on farmed salmon. _Marine Resource Economics, 32_(3), 329–349. https://doi.org/10.1086/691981
 
-á Norði, G., Andreasen, B., Eliasen, K., Kragesteen, T. J., Dam, S. P., & Hamre, L. A. (2026). The contribution of host transfer in the infection dynamics of _Caligus elongatus_ and salmon lice (_Lepeophtheirus salmonis_) in a salmon farming network. _Aquaculture, 616_, Article 743683. https://doi.org/10.1016/j.aquaculture.2026.743683
+[12] á Norði, G., Andreasen, B., Eliasen, K., Kragesteen, T. J., Dam, S. P., & Hamre, L. A. (2026). The contribution of host transfer in the infection dynamics of _Caligus elongatus_ and salmon lice (_Lepeophtheirus salmonis_) in a salmon farming network. _Aquaculture, 616_, Article 743683. https://doi.org/10.1016/j.aquaculture.2026.743683
